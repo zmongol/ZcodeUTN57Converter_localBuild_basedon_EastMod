@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-03-19T04:49:16.208788100Z",
+  "forward_entry_count": 871,
+  "reverse_entry_count": 440,
+  "forward_declared_internal_mismatches": 864,
+  "reverse_declared_internal_mismatches": 378,
+  "files": {
+    "dump_json": "data/eastmod_mapping_dump.json",
+    "forward_csv": "data/eastmod_utn57_to_z52_mapping.csv",
+    "forward_csv_normalized": "data/eastmod_utn57_to_z52_mapping_normalized.csv",
+    "reverse_csv": "data/eastmod_z52_to_utn57_mapping.csv",
+    "reverse_csv_normalized": "data/eastmod_z52_to_utn57_mapping_normalized.csv"
+  }
+}

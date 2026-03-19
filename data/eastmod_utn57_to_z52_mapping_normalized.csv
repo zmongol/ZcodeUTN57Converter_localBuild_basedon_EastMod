@@ -1,0 +1,872 @@
+﻿mapper,context,source_display,source_uplus,source_core,source_core_uplus,z52_display,z52_uplus
+mapper,head,␠᠊,U+0020 U+180A,᠊,U+180A,,
+mapper,isolated_or_bounded,␠᠊␠,U+0020 U+180A U+0020,᠊,U+180A,,
+mapper,head,␠᠋,U+0020 U+180B,᠋,U+180B,␠᠋,U+0020 U+180B
+mapper,isolated_or_bounded,␠᠋␠,U+0020 U+180B U+0020,᠋,U+180B,␠᠋␠,U+0020 U+180B U+0020
+mapper,head,␠᠌,U+0020 U+180C,᠌,U+180C,␠᠌,U+0020 U+180C
+mapper,isolated_or_bounded,␠᠌␠,U+0020 U+180C U+0020,᠌,U+180C,␠᠌␠,U+0020 U+180C U+0020
+mapper,head,␠᠍,U+0020 U+180D,᠍,U+180D,␠᠍,U+0020 U+180D
+mapper,isolated_or_bounded,␠᠍␠,U+0020 U+180D U+0020,᠍,U+180D,␠᠍␠,U+0020 U+180D U+0020
+mapper,head,␠᠎,U+0020 U+180E,᠎,U+180E,␠᠎,U+0020 U+180E
+mapper,isolated_or_bounded,␠᠎␠,U+0020 U+180E U+0020,᠎,U+180E,␠᠎␠,U+0020 U+180E U+0020
+mapper,isolated_or_bounded,␠᠎ᠠ␠,U+0020 U+180E U+1820 U+0020,᠎ᠠ,U+180E U+1820,␠ᡨ␠,U+0020 U+1868 U+0020
+mapper,isolated_or_bounded,␠᠎ᠡ␠,U+0020 U+180E U+1821 U+0020,᠎ᠡ,U+180E U+1821,␠ᡨ␠,U+0020 U+1868 U+0020
+mapper,head,␠ᠠ,U+0020 U+1820,ᠠ,U+1820,␠ᡥᡧ,U+0020 U+1865 U+1867
+mapper,isolated_or_bounded,␠ᠠ␠,U+0020 U+1820 U+0020,ᠠ,U+1820,␠ᡥᡧ␠,U+0020 U+1865 U+1867 U+0020
+mapper,head,␠ᠠ᠋,U+0020 U+1820 U+180B,ᠠ᠋,U+1820 U+180B,␠ᡥᡪ᠋,U+0020 U+1865 U+186A U+180B
+mapper,head,␠ᠡ,U+0020 U+1821,ᠡ,U+1821,␠ᡥᡨ,U+0020 U+1865 U+1868
+mapper,isolated_or_bounded,␠ᠡ␠,U+0020 U+1821 U+0020,ᠡ,U+1821,␠ᡥᡨ␠,U+0020 U+1865 U+1868 U+0020
+mapper,head,␠ᠢ,U+0020 U+1822,ᠢ,U+1822,␠ᡥᡫ,U+0020 U+1865 U+186B
+mapper,isolated_or_bounded,␠ᠢ␠,U+0020 U+1822 U+0020,ᠢ,U+1822,␠ᡥᡫ␠,U+0020 U+1865 U+186B U+0020
+mapper,head,␠ᠢ᠋,U+0020 U+1822 U+180B,ᠢ᠋,U+1822 U+180B,␠ᡫ,U+0020 U+186B
+mapper,isolated_or_bounded,␠ᠢ᠋␠,U+0020 U+1822 U+180B U+0020,ᠢ᠋,U+1822 U+180B,␠ᡫ␠,U+0020 U+186B U+0020
+mapper,head,␠ᠣ,U+0020 U+1823,ᠣ,U+1823,␠ᡥᡭ,U+0020 U+1865 U+186D
+mapper,isolated_or_bounded,␠ᠣ␠,U+0020 U+1823 U+0020,ᠣ,U+1823,␠ᡥᡭ␠,U+0020 U+1865 U+186D U+0020
+mapper,head,␠ᠣ᠋,U+0020 U+1823 U+180B,ᠣ᠋,U+1823 U+180B,␠ᡳ,U+0020 U+1873
+mapper,isolated_or_bounded,␠ᠣ᠋␠,U+0020 U+1823 U+180B U+0020,ᠣ᠋,U+1823 U+180B,␠ᡳ␠,U+0020 U+1873 U+0020
+mapper,head,␠ᠤ,U+0020 U+1824,ᠤ,U+1824,␠ᡥᡭ,U+0020 U+1865 U+186D
+mapper,isolated_or_bounded,␠ᠤ␠,U+0020 U+1824 U+0020,ᠤ,U+1824,␠ᡥᡭ␠,U+0020 U+1865 U+186D U+0020
+mapper,head,␠ᠤ᠋,U+0020 U+1824 U+180B,ᠤ᠋,U+1824 U+180B,␠ᡳ,U+0020 U+1873
+mapper,isolated_or_bounded,␠ᠤ᠋␠,U+0020 U+1824 U+180B U+0020,ᠤ᠋,U+1824 U+180B,␠ᡳ␠,U+0020 U+1873 U+0020
+mapper,head,␠ᠥ,U+0020 U+1825,ᠥ,U+1825,␠ᡥᡭᡦ,U+0020 U+1865 U+186D U+1866
+mapper,isolated_or_bounded,␠ᠥ␠,U+0020 U+1825 U+0020,ᠥ,U+1825,␠ᡥᡭᡦ␠,U+0020 U+1865 U+186D U+1866 U+0020
+mapper,head,␠ᠥ᠋,U+0020 U+1825 U+180B,ᠥ᠋,U+1825 U+180B,␠ᡳ,U+0020 U+1873
+mapper,isolated_or_bounded,␠ᠥ᠋␠,U+0020 U+1825 U+180B U+0020,ᠥ᠋,U+1825 U+180B,␠ᡳ␠,U+0020 U+1873 U+0020
+mapper,head,␠ᠦ,U+0020 U+1826,ᠦ,U+1826,␠ᡥᡭᡦ,U+0020 U+1865 U+186D U+1866
+mapper,isolated_or_bounded,␠ᠦ␠,U+0020 U+1826 U+0020,ᠦ,U+1826,␠ᡥᡭᡦ␠,U+0020 U+1865 U+186D U+1866 U+0020
+mapper,head,␠ᠦ᠋,U+0020 U+1826 U+180B,ᠦ᠋,U+1826 U+180B,␠ᡥᡳ,U+0020 U+1865 U+1873
+mapper,isolated_or_bounded,␠ᠦ᠋␠,U+0020 U+1826 U+180B U+0020,ᠦ᠋,U+1826 U+180B,␠ᡥᡳ␠,U+0020 U+1865 U+1873 U+0020
+mapper,head,␠ᠧ,U+0020 U+1827,ᠧ,U+1827,␠ᡥᢟᡦ,U+0020 U+1865 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠧ␠,U+0020 U+1827 U+0020,ᠧ,U+1827,␠ᡥᢟᡦ␠,U+0020 U+1865 U+189F U+1866 U+0020
+mapper,head,␠ᠨ,U+0020 U+1828,ᠨ,U+1828,␠ᡯ,U+0020 U+186F
+mapper,isolated_or_bounded,␠ᠨ␠,U+0020 U+1828 U+0020,ᠨ,U+1828,␠ᡯ␠,U+0020 U+186F U+0020
+mapper,head,␠ᠨ᠋,U+0020 U+1828 U+180B,ᠨ᠋,U+1828 U+180B,␠ᡥ,U+0020 U+1865
+mapper,isolated_or_bounded,␠ᠨ᠋␠,U+0020 U+1828 U+180B U+0020,ᠨ᠋,U+1828 U+180B,␠ᡥ␠,U+0020 U+1865 U+0020
+mapper,isolated_or_bounded,␠ᠨᠣ␠,U+0020 U+1828 U+1823 U+0020,ᠨᠣ,U+1828 U+1823,␠ᡯᡳ␠,U+0020 U+186F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠨᠣ᠋␠,U+0020 U+1828 U+1823 U+180B U+0020,ᠨᠣ᠋,U+1828 U+1823 U+180B,␠ᡯᡭ␠,U+0020 U+186F U+186D U+0020
+mapper,isolated_or_bounded,␠ᠨᠤ␠,U+0020 U+1828 U+1824 U+0020,ᠨᠤ,U+1828 U+1824,␠ᡯᡳ␠,U+0020 U+186F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠨᠤ᠋␠,U+0020 U+1828 U+1824 U+180B U+0020,ᠨᠤ᠋,U+1828 U+1824 U+180B,␠ᡯᡭ␠,U+0020 U+186F U+186D U+0020
+mapper,head,␠ᠨᠥ,U+0020 U+1828 U+1825,ᠨᠥ,U+1828 U+1825,␠ᡯᡳ,U+0020 U+186F U+1873
+mapper,isolated_or_bounded,␠ᠨᠥ␠,U+0020 U+1828 U+1825 U+0020,ᠨᠥ,U+1828 U+1825,␠ᡯᡳ␠,U+0020 U+186F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠨᠥ᠋␠,U+0020 U+1828 U+1825 U+180B U+0020,ᠨᠥ᠋,U+1828 U+1825 U+180B,␠ᡯᡭᡦ␠,U+0020 U+186F U+186D U+1866 U+0020
+mapper,head,␠ᠨᠦ,U+0020 U+1828 U+1826,ᠨᠦ,U+1828 U+1826,␠ᡯᡳ,U+0020 U+186F U+1873
+mapper,isolated_or_bounded,␠ᠨᠦ␠,U+0020 U+1828 U+1826 U+0020,ᠨᠦ,U+1828 U+1826,␠ᡯᡳ␠,U+0020 U+186F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠨᠦ᠋␠,U+0020 U+1828 U+1826 U+180B U+0020,ᠨᠦ᠋,U+1828 U+1826 U+180B,␠ᡯᡭᡦ␠,U+0020 U+186F U+186D U+1866 U+0020
+mapper,head,␠ᠩ,U+0020 U+1829,ᠩ,U+1829,␠ᡪᢊ,U+0020 U+186A U+188A
+mapper,isolated_or_bounded,␠ᠩ␠,U+0020 U+1829 U+0020,ᠩ,U+1829,␠ᡪᢊ␠,U+0020 U+186A U+188A U+0020
+mapper,head,␠ᠪ,U+0020 U+182A,ᠪ,U+182A,␠ᡳ,U+0020 U+1873
+mapper,isolated_or_bounded,␠ᠪ␠,U+0020 U+182A U+0020,ᠪ,U+182A,␠ᡳ␠,U+0020 U+1873 U+0020
+mapper,head,␠ᠪᠠ,U+0020 U+182A U+1820,ᠪᠠ,U+182A U+1820,␠ᡳᡪᡨ,U+0020 U+1873 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠪᠠ␠,U+0020 U+182A U+1820 U+0020,ᠪᠠ,U+182A U+1820,␠ᡳᡪᡨ␠,U+0020 U+1873 U+186A U+1868 U+0020
+mapper,head,␠ᠪᠡ,U+0020 U+182A U+1821,ᠪᠡ,U+182A U+1821,␠ᡳᡪᡨ,U+0020 U+1873 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠪᠡ␠,U+0020 U+182A U+1821 U+0020,ᠪᠡ,U+182A U+1821,␠ᡳᡪᡨ␠,U+0020 U+1873 U+186A U+1868 U+0020
+mapper,head,␠ᠪᠢ,U+0020 U+182A U+1822,ᠪᠢ,U+182A U+1822,␠ᡳᡬᡦ,U+0020 U+1873 U+186C U+1866
+mapper,isolated_or_bounded,␠ᠪᠢ␠,U+0020 U+182A U+1822 U+0020,ᠪᠢ,U+182A U+1822,␠ᡳᡬᡦ␠,U+0020 U+1873 U+186C U+1866 U+0020
+mapper,head,␠ᠪᠣ,U+0020 U+182A U+1823,ᠪᠣ,U+182A U+1823,␠ᡴᡭ,U+0020 U+1874 U+186D
+mapper,isolated_or_bounded,␠ᠪᠣ␠,U+0020 U+182A U+1823 U+0020,ᠪᠣ,U+182A U+1823,␠ᡴᡭ␠,U+0020 U+1874 U+186D U+0020
+mapper,head,␠ᠪᠤ,U+0020 U+182A U+1824,ᠪᠤ,U+182A U+1824,␠ᡴᡭ,U+0020 U+1874 U+186D
+mapper,isolated_or_bounded,␠ᠪᠤ␠,U+0020 U+182A U+1824 U+0020,ᠪᠤ,U+182A U+1824,␠ᡴᡭ␠,U+0020 U+1874 U+186D U+0020
+mapper,head,␠ᠪᠥ,U+0020 U+182A U+1825,ᠪᠥ,U+182A U+1825,␠ᡴᡭ,U+0020 U+1874 U+186D
+mapper,isolated_or_bounded,␠ᠪᠥ␠,U+0020 U+182A U+1825 U+0020,ᠪᠥ,U+182A U+1825,␠ᡴᡭ␠,U+0020 U+1874 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠪᠥ᠋␠,U+0020 U+182A U+1825 U+180B U+0020,ᠪᠥ᠋,U+182A U+1825 U+180B,␠ᡴᡭᡦ␠,U+0020 U+1874 U+186D U+1866 U+0020
+mapper,head,␠ᠪᠦ,U+0020 U+182A U+1826,ᠪᠦ,U+182A U+1826,␠ᡴᡭ,U+0020 U+1874 U+186D
+mapper,isolated_or_bounded,␠ᠪᠦ␠,U+0020 U+182A U+1826 U+0020,ᠪᠦ,U+182A U+1826,␠ᡴᡭ␠,U+0020 U+1874 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠪᠦ᠋␠,U+0020 U+182A U+1826 U+180B U+0020,ᠪᠦ᠋,U+182A U+1826 U+180B,␠ᡴᡭᡦ␠,U+0020 U+1874 U+186D U+1866 U+0020
+mapper,head,␠ᠪᠧ,U+0020 U+182A U+1827,ᠪᠧ,U+182A U+1827,␠ᡳᢟᡦ,U+0020 U+1873 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠪᠧ␠,U+0020 U+182A U+1827 U+0020,ᠪᠧ,U+182A U+1827,␠ᡳᢟᡦ␠,U+0020 U+1873 U+189F U+1866 U+0020
+mapper,head,␠ᠫ,U+0020 U+182B,ᠫ,U+182B,␠ᡶ,U+0020 U+1876
+mapper,isolated_or_bounded,␠ᠫ␠,U+0020 U+182B U+0020,ᠫ,U+182B,␠ᡶ␠,U+0020 U+1876 U+0020
+mapper,head,␠ᠫᠠ,U+0020 U+182B U+1820,ᠫᠠ,U+182B U+1820,␠ᡶᡪᡨ,U+0020 U+1876 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠫᠠ␠,U+0020 U+182B U+1820 U+0020,ᠫᠠ,U+182B U+1820,␠ᡶᡪᡨ␠,U+0020 U+1876 U+186A U+1868 U+0020
+mapper,head,␠ᠫᠡ,U+0020 U+182B U+1821,ᠫᠡ,U+182B U+1821,␠ᡶᡪᡨ,U+0020 U+1876 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠫᠡ␠,U+0020 U+182B U+1821 U+0020,ᠫᠡ,U+182B U+1821,␠ᡶᡪᡨ␠,U+0020 U+1876 U+186A U+1868 U+0020
+mapper,head,␠ᠫᠢ,U+0020 U+182B U+1822,ᠫᠢ,U+182B U+1822,␠ᡶᡬᡦ,U+0020 U+1876 U+186C U+1866
+mapper,isolated_or_bounded,␠ᠫᠢ␠,U+0020 U+182B U+1822 U+0020,ᠫᠢ,U+182B U+1822,␠ᡶᡬᡦ␠,U+0020 U+1876 U+186C U+1866 U+0020
+mapper,head,␠ᠫᠣ,U+0020 U+182B U+1823,ᠫᠣ,U+182B U+1823,␠ᡷᡭ,U+0020 U+1877 U+186D
+mapper,isolated_or_bounded,␠ᠫᠣ␠,U+0020 U+182B U+1823 U+0020,ᠫᠣ,U+182B U+1823,␠ᡷᡭ␠,U+0020 U+1877 U+186D U+0020
+mapper,head,␠ᠫᠤ,U+0020 U+182B U+1824,ᠫᠤ,U+182B U+1824,␠ᡷᡭ,U+0020 U+1877 U+186D
+mapper,isolated_or_bounded,␠ᠫᠤ␠,U+0020 U+182B U+1824 U+0020,ᠫᠤ,U+182B U+1824,␠ᡷᡭ␠,U+0020 U+1877 U+186D U+0020
+mapper,head,␠ᠫᠥ,U+0020 U+182B U+1825,ᠫᠥ,U+182B U+1825,␠ᡷᡭ,U+0020 U+1877 U+186D
+mapper,isolated_or_bounded,␠ᠫᠥ␠,U+0020 U+182B U+1825 U+0020,ᠫᠥ,U+182B U+1825,␠ᡷᡭ␠,U+0020 U+1877 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠫᠥ᠋␠,U+0020 U+182B U+1825 U+180B U+0020,ᠫᠥ᠋,U+182B U+1825 U+180B,␠ᡷᡭᡦ␠,U+0020 U+1877 U+186D U+1866 U+0020
+mapper,head,␠ᠫᠦ,U+0020 U+182B U+1826,ᠫᠦ,U+182B U+1826,␠ᡷᡭ,U+0020 U+1877 U+186D
+mapper,isolated_or_bounded,␠ᠫᠦ␠,U+0020 U+182B U+1826 U+0020,ᠫᠦ,U+182B U+1826,␠ᡷᡭ␠,U+0020 U+1877 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠫᠦ᠋␠,U+0020 U+182B U+1826 U+180B U+0020,ᠫᠦ᠋,U+182B U+1826 U+180B,␠ᡷᡭᡦ␠,U+0020 U+1877 U+186D U+1866 U+0020
+mapper,head,␠ᠫᠧ,U+0020 U+182B U+1827,ᠫᠧ,U+182B U+1827,␠ᡶᢟᡦ,U+0020 U+1876 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠫᠧ␠,U+0020 U+182B U+1827 U+0020,ᠫᠧ,U+182B U+1827,␠ᡶᢟᡦ␠,U+0020 U+1876 U+189F U+1866 U+0020
+mapper,head,␠ᠬ,U+0020 U+182C,ᠬ,U+182C,␠ᡸ,U+0020 U+1878
+mapper,isolated_or_bounded,␠ᠬ␠,U+0020 U+182C U+0020,ᠬ,U+182C,␠ᡸ␠,U+0020 U+1878 U+0020
+mapper,head,␠ᠬ᠍,U+0020 U+182C U+180D,ᠬ᠍,U+182C U+180D,␠ᢊ᠍,U+0020 U+188A U+180D
+mapper,head,␠ᠬᠠ,U+0020 U+182C U+1820,ᠬᠠ,U+182C U+1820,␠ᡸᡧ,U+0020 U+1878 U+1867
+mapper,isolated_or_bounded,␠ᠬᠠ␠,U+0020 U+182C U+1820 U+0020,ᠬᠠ,U+182C U+1820,␠ᡸᡧ␠,U+0020 U+1878 U+1867 U+0020
+mapper,head,␠ᠬᠡ,U+0020 U+182C U+1821,ᠬᠡ,U+182C U+1821,␠ᢊᡪᡨ,U+0020 U+188A U+186A U+1868
+mapper,isolated_or_bounded,␠ᠬᠡ␠,U+0020 U+182C U+1821 U+0020,ᠬᠡ,U+182C U+1821,␠ᢊᡪᡨ␠,U+0020 U+188A U+186A U+1868 U+0020
+mapper,head,␠ᠬᠢ,U+0020 U+182C U+1822,ᠬᠢ,U+182C U+1822,␠ᢊᡬᡦ,U+0020 U+188A U+186C U+1866
+mapper,isolated_or_bounded,␠ᠬᠢ␠,U+0020 U+182C U+1822 U+0020,ᠬᠢ,U+182C U+1822,␠ᢊᡬᡦ␠,U+0020 U+188A U+186C U+1866 U+0020
+mapper,head,␠ᠬᠣ,U+0020 U+182C U+1823,ᠬᠣ,U+182C U+1823,␠ᡸᡳ,U+0020 U+1878 U+1873
+mapper,isolated_or_bounded,␠ᠬᠣ␠,U+0020 U+182C U+1823 U+0020,ᠬᠣ,U+182C U+1823,␠ᡸᡳ␠,U+0020 U+1878 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠬᠣ᠋␠,U+0020 U+182C U+1823 U+180B U+0020,ᠬᠣ᠋,U+182C U+1823 U+180B,␠ᡸᡭ␠,U+0020 U+1878 U+186D U+0020
+mapper,head,␠ᠬᠤ,U+0020 U+182C U+1824,ᠬᠤ,U+182C U+1824,␠ᡸᡳ,U+0020 U+1878 U+1873
+mapper,isolated_or_bounded,␠ᠬᠤ␠,U+0020 U+182C U+1824 U+0020,ᠬᠤ,U+182C U+1824,␠ᡸᡳ␠,U+0020 U+1878 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠬᠤ᠋␠,U+0020 U+182C U+1824 U+180B U+0020,ᠬᠤ᠋,U+182C U+1824 U+180B,␠ᡸᡭ␠,U+0020 U+1878 U+186D U+0020
+mapper,head,␠ᠬᠥ,U+0020 U+182C U+1825,ᠬᠥ,U+182C U+1825,␠ᢋᡭ,U+0020 U+188B U+186D
+mapper,isolated_or_bounded,␠ᠬᠥ␠,U+0020 U+182C U+1825 U+0020,ᠬᠥ,U+182C U+1825,␠ᢋᡭ␠,U+0020 U+188B U+186D U+0020
+mapper,isolated_or_bounded,␠ᠬᠥ᠋␠,U+0020 U+182C U+1825 U+180B U+0020,ᠬᠥ᠋,U+182C U+1825 U+180B,␠ᢋᡭᡦ␠,U+0020 U+188B U+186D U+1866 U+0020
+mapper,head,␠ᠬᠦ,U+0020 U+182C U+1826,ᠬᠦ,U+182C U+1826,␠ᢋᡭ,U+0020 U+188B U+186D
+mapper,isolated_or_bounded,␠ᠬᠦ␠,U+0020 U+182C U+1826 U+0020,ᠬᠦ,U+182C U+1826,␠ᢋᡭ␠,U+0020 U+188B U+186D U+0020
+mapper,isolated_or_bounded,␠ᠬᠦ᠋␠,U+0020 U+182C U+1826 U+180B U+0020,ᠬᠦ᠋,U+182C U+1826 U+180B,␠ᢋᡭᡦ␠,U+0020 U+188B U+186D U+1866 U+0020
+mapper,head,␠ᠬᠧ,U+0020 U+182C U+1827,ᠬᠧ,U+182C U+1827,␠ᢊᢟᡦ,U+0020 U+188A U+189F U+1866
+mapper,isolated_or_bounded,␠ᠬᠧ␠,U+0020 U+182C U+1827 U+0020,ᠬᠧ,U+182C U+1827,␠ᢊᢟᡦ␠,U+0020 U+188A U+189F U+1866 U+0020
+mapper,head,␠ᠭ,U+0020 U+182D,ᠭ,U+182D,␠ᢈ,U+0020 U+1888
+mapper,isolated_or_bounded,␠ᠭ␠,U+0020 U+182D U+0020,ᠭ,U+182D,␠ᢈ␠,U+0020 U+1888 U+0020
+mapper,head,␠ᠭ᠍,U+0020 U+182D U+180D,ᠭ᠍,U+182D U+180D,␠ᢊ᠍,U+0020 U+188A U+180D
+mapper,head,␠ᠭᠠ,U+0020 U+182D U+1820,ᠭᠠ,U+182D U+1820,␠ᢈᡧ,U+0020 U+1888 U+1867
+mapper,isolated_or_bounded,␠ᠭᠠ␠,U+0020 U+182D U+1820 U+0020,ᠭᠠ,U+182D U+1820,␠ᢈᡧ␠,U+0020 U+1888 U+1867 U+0020
+mapper,head,␠ᠭᠡ,U+0020 U+182D U+1821,ᠭᠡ,U+182D U+1821,␠ᢊᡪᡨ,U+0020 U+188A U+186A U+1868
+mapper,isolated_or_bounded,␠ᠭᠡ␠,U+0020 U+182D U+1821 U+0020,ᠭᠡ,U+182D U+1821,␠ᢊᡪᡨ␠,U+0020 U+188A U+186A U+1868 U+0020
+mapper,head,␠ᠭᠢ,U+0020 U+182D U+1822,ᠭᠢ,U+182D U+1822,␠ᢊᡬᡦ,U+0020 U+188A U+186C U+1866
+mapper,isolated_or_bounded,␠ᠭᠢ␠,U+0020 U+182D U+1822 U+0020,ᠭᠢ,U+182D U+1822,␠ᢊᡬᡦ␠,U+0020 U+188A U+186C U+1866 U+0020
+mapper,head,␠ᠭᠣ,U+0020 U+182D U+1823,ᠭᠣ,U+182D U+1823,␠ᢈᡳ,U+0020 U+1888 U+1873
+mapper,isolated_or_bounded,␠ᠭᠣ␠,U+0020 U+182D U+1823 U+0020,ᠭᠣ,U+182D U+1823,␠ᢈᡳ␠,U+0020 U+1888 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠭᠣ᠋␠,U+0020 U+182D U+1823 U+180B U+0020,ᠭᠣ᠋,U+182D U+1823 U+180B,␠ᢈᡭ␠,U+0020 U+1888 U+186D U+0020
+mapper,head,␠ᠭᠤ,U+0020 U+182D U+1824,ᠭᠤ,U+182D U+1824,␠ᢈᡳ,U+0020 U+1888 U+1873
+mapper,isolated_or_bounded,␠ᠭᠤ␠,U+0020 U+182D U+1824 U+0020,ᠭᠤ,U+182D U+1824,␠ᢈᡳ␠,U+0020 U+1888 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠭᠤ᠋␠,U+0020 U+182D U+1824 U+180B U+0020,ᠭᠤ᠋,U+182D U+1824 U+180B,␠ᢈᡭ␠,U+0020 U+1888 U+186D U+0020
+mapper,head,␠ᠭᠥ,U+0020 U+182D U+1825,ᠭᠥ,U+182D U+1825,␠ᢋᡭ,U+0020 U+188B U+186D
+mapper,isolated_or_bounded,␠ᠭᠥ␠,U+0020 U+182D U+1825 U+0020,ᠭᠥ,U+182D U+1825,␠ᢋᡭ␠,U+0020 U+188B U+186D U+0020
+mapper,isolated_or_bounded,␠ᠭᠥ᠋␠,U+0020 U+182D U+1825 U+180B U+0020,ᠭᠥ᠋,U+182D U+1825 U+180B,␠ᢋᡭᡦ␠,U+0020 U+188B U+186D U+1866 U+0020
+mapper,head,␠ᠭᠦ,U+0020 U+182D U+1826,ᠭᠦ,U+182D U+1826,␠ᢋᡭ,U+0020 U+188B U+186D
+mapper,isolated_or_bounded,␠ᠭᠦ␠,U+0020 U+182D U+1826 U+0020,ᠭᠦ,U+182D U+1826,␠ᢋᡭ␠,U+0020 U+188B U+186D U+0020
+mapper,isolated_or_bounded,␠ᠭᠦ᠋␠,U+0020 U+182D U+1826 U+180B U+0020,ᠭᠦ᠋,U+182D U+1826 U+180B,␠ᢋᡭᡦ␠,U+0020 U+188B U+186D U+1866 U+0020
+mapper,head,␠ᠭᠧ,U+0020 U+182D U+1827,ᠭᠧ,U+182D U+1827,␠ᢊᢟᡦ,U+0020 U+188A U+189F U+1866
+mapper,isolated_or_bounded,␠ᠭᠧ␠,U+0020 U+182D U+1827 U+0020,ᠭᠧ,U+182D U+1827,␠ᢊᢟᡦ␠,U+0020 U+188A U+189F U+1866 U+0020
+mapper,head,␠ᠮ,U+0020 U+182E,ᠮ,U+182E,␠ᢌ,U+0020 U+188C
+mapper,isolated_or_bounded,␠ᠮ␠,U+0020 U+182E U+0020,ᠮ,U+182E,␠ᢌ␠,U+0020 U+188C U+0020
+mapper,isolated_or_bounded,␠ᠮᠣ␠,U+0020 U+182E U+1823 U+0020,ᠮᠣ,U+182E U+1823,␠ᢌᡳ␠,U+0020 U+188C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠮᠣ᠋␠,U+0020 U+182E U+1823 U+180B U+0020,ᠮᠣ᠋,U+182E U+1823 U+180B,␠ᢌᡭ␠,U+0020 U+188C U+186D U+0020
+mapper,isolated_or_bounded,␠ᠮᠤ␠,U+0020 U+182E U+1824 U+0020,ᠮᠤ,U+182E U+1824,␠ᢌᡳ␠,U+0020 U+188C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠮᠤ᠋␠,U+0020 U+182E U+1824 U+180B U+0020,ᠮᠤ᠋,U+182E U+1824 U+180B,␠ᢌᡭ␠,U+0020 U+188C U+186D U+0020
+mapper,head,␠ᠮᠥ,U+0020 U+182E U+1825,ᠮᠥ,U+182E U+1825,␠ᢌᡳ,U+0020 U+188C U+1873
+mapper,isolated_or_bounded,␠ᠮᠥ␠,U+0020 U+182E U+1825 U+0020,ᠮᠥ,U+182E U+1825,␠ᢌᡳ␠,U+0020 U+188C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠮᠥ᠋␠,U+0020 U+182E U+1825 U+180B U+0020,ᠮᠥ᠋,U+182E U+1825 U+180B,␠ᢌᡭᡦ␠,U+0020 U+188C U+186D U+1866 U+0020
+mapper,head,␠ᠮᠦ,U+0020 U+182E U+1826,ᠮᠦ,U+182E U+1826,␠ᢌᡳ,U+0020 U+188C U+1873
+mapper,isolated_or_bounded,␠ᠮᠦ␠,U+0020 U+182E U+1826 U+0020,ᠮᠦ,U+182E U+1826,␠ᢌᡳ␠,U+0020 U+188C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠮᠦ᠋␠,U+0020 U+182E U+1826 U+180B U+0020,ᠮᠦ᠋,U+182E U+1826 U+180B,␠ᢌᡭᡦ␠,U+0020 U+188C U+186D U+1866 U+0020
+mapper,head,␠ᠯ,U+0020 U+182F,ᠯ,U+182F,␠ᢏ,U+0020 U+188F
+mapper,isolated_or_bounded,␠ᠯ␠,U+0020 U+182F U+0020,ᠯ,U+182F,␠ᢏ␠,U+0020 U+188F U+0020
+mapper,isolated_or_bounded,␠ᠯ᠎␠,U+0020 U+182F U+180E U+0020,ᠯ᠎,U+182F U+180E,␠ᢏ␠,U+0020 U+188F U+0020
+mapper,isolated_or_bounded,␠ᠯᠣ␠,U+0020 U+182F U+1823 U+0020,ᠯᠣ,U+182F U+1823,␠ᢏᡳ␠,U+0020 U+188F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠯᠣ᠋␠,U+0020 U+182F U+1823 U+180B U+0020,ᠯᠣ᠋,U+182F U+1823 U+180B,␠ᢏᡭ␠,U+0020 U+188F U+186D U+0020
+mapper,isolated_or_bounded,␠ᠯᠤ␠,U+0020 U+182F U+1824 U+0020,ᠯᠤ,U+182F U+1824,␠ᢏᡳ␠,U+0020 U+188F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠯᠤ᠋␠,U+0020 U+182F U+1824 U+180B U+0020,ᠯᠤ᠋,U+182F U+1824 U+180B,␠ᢏᡭ␠,U+0020 U+188F U+186D U+0020
+mapper,head,␠ᠯᠥ,U+0020 U+182F U+1825,ᠯᠥ,U+182F U+1825,␠ᢏᡳ,U+0020 U+188F U+1873
+mapper,isolated_or_bounded,␠ᠯᠥ␠,U+0020 U+182F U+1825 U+0020,ᠯᠥ,U+182F U+1825,␠ᢏᡳ␠,U+0020 U+188F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠯᠥ᠋␠,U+0020 U+182F U+1825 U+180B U+0020,ᠯᠥ᠋,U+182F U+1825 U+180B,␠ᢏᡭᡦ␠,U+0020 U+188F U+186D U+1866 U+0020
+mapper,head,␠ᠯᠦ,U+0020 U+182F U+1826,ᠯᠦ,U+182F U+1826,␠ᢏᡳ,U+0020 U+188F U+1873
+mapper,isolated_or_bounded,␠ᠯᠦ␠,U+0020 U+182F U+1826 U+0020,ᠯᠦ,U+182F U+1826,␠ᢏᡳ␠,U+0020 U+188F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠯᠦ᠋␠,U+0020 U+182F U+1826 U+180B U+0020,ᠯᠦ᠋,U+182F U+1826 U+180B,␠ᢏᡭᡦ␠,U+0020 U+188F U+186D U+1866 U+0020
+mapper,head,␠ᠰ,U+0020 U+1830,ᠰ,U+1830,␠ᢔ,U+0020 U+1894
+mapper,isolated_or_bounded,␠ᠰ␠,U+0020 U+1830 U+0020,ᠰ,U+1830,␠ᢔ␠,U+0020 U+1894 U+0020
+mapper,isolated_or_bounded,␠ᠰᠣ␠,U+0020 U+1830 U+1823 U+0020,ᠰᠣ,U+1830 U+1823,␠ᢔᡳ␠,U+0020 U+1894 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠰᠣ᠋␠,U+0020 U+1830 U+1823 U+180B U+0020,ᠰᠣ᠋,U+1830 U+1823 U+180B,␠ᢔᡭ␠,U+0020 U+1894 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠰᠤ␠,U+0020 U+1830 U+1824 U+0020,ᠰᠤ,U+1830 U+1824,␠ᢔᡳ␠,U+0020 U+1894 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠰᠤ᠋␠,U+0020 U+1830 U+1824 U+180B U+0020,ᠰᠤ᠋,U+1830 U+1824 U+180B,␠ᢔᡭ␠,U+0020 U+1894 U+186D U+0020
+mapper,head,␠ᠰᠥ,U+0020 U+1830 U+1825,ᠰᠥ,U+1830 U+1825,␠ᢔᡳ,U+0020 U+1894 U+1873
+mapper,isolated_or_bounded,␠ᠰᠥ␠,U+0020 U+1830 U+1825 U+0020,ᠰᠥ,U+1830 U+1825,␠ᢔᡳ␠,U+0020 U+1894 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠰᠥ᠋␠,U+0020 U+1830 U+1825 U+180B U+0020,ᠰᠥ᠋,U+1830 U+1825 U+180B,␠ᢔᡭᡦ␠,U+0020 U+1894 U+186D U+1866 U+0020
+mapper,head,␠ᠰᠦ,U+0020 U+1830 U+1826,ᠰᠦ,U+1830 U+1826,␠ᢔᡳ,U+0020 U+1894 U+1873
+mapper,isolated_or_bounded,␠ᠰᠦ␠,U+0020 U+1830 U+1826 U+0020,ᠰᠦ,U+1830 U+1826,␠ᢔᡳ␠,U+0020 U+1894 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠰᠦ᠋␠,U+0020 U+1830 U+1826 U+180B U+0020,ᠰᠦ᠋,U+1830 U+1826 U+180B,␠ᢔᡭᡦ␠,U+0020 U+1894 U+186D U+1866 U+0020
+mapper,head,␠ᠱ,U+0020 U+1831,ᠱ,U+1831,␠ᢗ,U+0020 U+1897
+mapper,isolated_or_bounded,␠ᠱ␠,U+0020 U+1831 U+0020,ᠱ,U+1831,␠ᢗ␠,U+0020 U+1897 U+0020
+mapper,isolated_or_bounded,␠ᠱᠣ␠,U+0020 U+1831 U+1823 U+0020,ᠱᠣ,U+1831 U+1823,␠ᢗᡳ␠,U+0020 U+1897 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠱᠣ᠋␠,U+0020 U+1831 U+1823 U+180B U+0020,ᠱᠣ᠋,U+1831 U+1823 U+180B,␠ᢗᡭ␠,U+0020 U+1897 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠱᠤ␠,U+0020 U+1831 U+1824 U+0020,ᠱᠤ,U+1831 U+1824,␠ᢗᡳ␠,U+0020 U+1897 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠱᠤ᠋␠,U+0020 U+1831 U+1824 U+180B U+0020,ᠱᠤ᠋,U+1831 U+1824 U+180B,␠ᢗᡭ␠,U+0020 U+1897 U+186D U+0020
+mapper,head,␠ᠱᠥ,U+0020 U+1831 U+1825,ᠱᠥ,U+1831 U+1825,␠ᢗᡳ,U+0020 U+1897 U+1873
+mapper,isolated_or_bounded,␠ᠱᠥ␠,U+0020 U+1831 U+1825 U+0020,ᠱᠥ,U+1831 U+1825,␠ᢗᡳ␠,U+0020 U+1897 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠱᠥ᠋␠,U+0020 U+1831 U+1825 U+180B U+0020,ᠱᠥ᠋,U+1831 U+1825 U+180B,␠ᢗᡭᡦ␠,U+0020 U+1897 U+186D U+1866 U+0020
+mapper,head,␠ᠱᠦ,U+0020 U+1831 U+1826,ᠱᠦ,U+1831 U+1826,␠ᢗᡳ,U+0020 U+1897 U+1873
+mapper,isolated_or_bounded,␠ᠱᠦ␠,U+0020 U+1831 U+1826 U+0020,ᠱᠦ,U+1831 U+1826,␠ᢗᡳ␠,U+0020 U+1897 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠱᠦ᠋␠,U+0020 U+1831 U+1826 U+180B U+0020,ᠱᠦ᠋,U+1831 U+1826 U+180B,␠ᢗᡭᡦ␠,U+0020 U+1897 U+186D U+1866 U+0020
+mapper,head,␠ᠲ,U+0020 U+1832,ᠲ,U+1832,␠ᢘ,U+0020 U+1898
+mapper,isolated_or_bounded,␠ᠲ␠,U+0020 U+1832 U+0020,ᠲ,U+1832,␠ᢘ␠,U+0020 U+1898 U+0020
+mapper,isolated_or_bounded,␠ᠲᠣ␠,U+0020 U+1832 U+1823 U+0020,ᠲᠣ,U+1832 U+1823,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠲᠣ᠋␠,U+0020 U+1832 U+1823 U+180B U+0020,ᠲᠣ᠋,U+1832 U+1823 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠲᠤ␠,U+0020 U+1832 U+1824 U+0020,ᠲᠤ,U+1832 U+1824,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠲᠤ᠋␠,U+0020 U+1832 U+1824 U+180B U+0020,ᠲᠤ᠋,U+1832 U+1824 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,head,␠ᠲᠥ,U+0020 U+1832 U+1825,ᠲᠥ,U+1832 U+1825,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠲᠥ␠,U+0020 U+1832 U+1825 U+0020,ᠲᠥ,U+1832 U+1825,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠲᠥ᠋␠,U+0020 U+1832 U+1825 U+180B U+0020,ᠲᠥ᠋,U+1832 U+1825 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠲᠦ,U+0020 U+1832 U+1826,ᠲᠦ,U+1832 U+1826,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠲᠦ␠,U+0020 U+1832 U+1826 U+0020,ᠲᠦ,U+1832 U+1826,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠲᠦ᠋␠,U+0020 U+1832 U+1826 U+180B U+0020,ᠲᠦ᠋,U+1832 U+1826 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠳ,U+0020 U+1833,ᠳ,U+1833,␠ᢙ,U+0020 U+1899
+mapper,isolated_or_bounded,␠ᠳ␠,U+0020 U+1833 U+0020,ᠳ,U+1833,␠ᢙ␠,U+0020 U+1899 U+0020
+mapper,head,␠ᠳ᠋,U+0020 U+1833 U+180B,ᠳ᠋,U+1833 U+180B,␠ᢘ᠋,U+0020 U+1898 U+180B
+mapper,head,␠ᠳ᠋ᠠ,U+0020 U+1833 U+180B U+1820,ᠳ᠋ᠠ,U+1833 U+180B U+1820,␠ᢙᡧ,U+0020 U+1899 U+1867
+mapper,isolated_or_bounded,␠ᠳ᠋ᠠ␠,U+0020 U+1833 U+180B U+1820 U+0020,ᠳ᠋ᠠ,U+1833 U+180B U+1820,␠ᢙᡧ␠,U+0020 U+1899 U+1867 U+0020
+mapper,head,␠ᠳ᠋ᠡ,U+0020 U+1833 U+180B U+1821,ᠳ᠋ᠡ,U+1833 U+180B U+1821,␠ᢙᡧ,U+0020 U+1899 U+1867
+mapper,isolated_or_bounded,␠ᠳ᠋ᠡ␠,U+0020 U+1833 U+180B U+1821 U+0020,ᠳ᠋ᠡ,U+1833 U+180B U+1821,␠ᢙᡧ␠,U+0020 U+1899 U+1867 U+0020
+mapper,head,␠ᠳ᠋ᠢ,U+0020 U+1833 U+180B U+1822,ᠳ᠋ᠢ,U+1833 U+180B U+1822,␠ᢙᡫ,U+0020 U+1899 U+186B
+mapper,isolated_or_bounded,␠ᠳ᠋ᠢ␠,U+0020 U+1833 U+180B U+1822 U+0020,ᠳ᠋ᠢ,U+1833 U+180B U+1822,␠ᢙᡫ␠,U+0020 U+1899 U+186B U+0020
+mapper,head,␠ᠳ᠋ᠣ,U+0020 U+1833 U+180B U+1823,ᠳ᠋ᠣ,U+1833 U+180B U+1823,␠ᢙᡳ,U+0020 U+1899 U+1873
+mapper,isolated_or_bounded,␠ᠳ᠋ᠣ␠,U+0020 U+1833 U+180B U+1823 U+0020,ᠳ᠋ᠣ,U+1833 U+180B U+1823,␠ᢙᡳ␠,U+0020 U+1899 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳ᠋ᠣ᠋␠,U+0020 U+1833 U+180B U+1823 U+180B U+0020,ᠳ᠋ᠣ᠋,U+1833 U+180B U+1823 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,head,␠ᠳ᠋ᠤ,U+0020 U+1833 U+180B U+1824,ᠳ᠋ᠤ,U+1833 U+180B U+1824,␠ᢙᡳ,U+0020 U+1899 U+1873
+mapper,isolated_or_bounded,␠ᠳ᠋ᠤ␠,U+0020 U+1833 U+180B U+1824 U+0020,ᠳ᠋ᠤ,U+1833 U+180B U+1824,␠ᢙᡳ␠,U+0020 U+1899 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳ᠋ᠤ᠋␠,U+0020 U+1833 U+180B U+1824 U+180B U+0020,ᠳ᠋ᠤ᠋,U+1833 U+180B U+1824 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,head,␠ᠳ᠋ᠥ,U+0020 U+1833 U+180B U+1825,ᠳ᠋ᠥ,U+1833 U+180B U+1825,␠ᢙᡳ,U+0020 U+1899 U+1873
+mapper,isolated_or_bounded,␠ᠳ᠋ᠥ␠,U+0020 U+1833 U+180B U+1825 U+0020,ᠳ᠋ᠥ,U+1833 U+180B U+1825,␠ᢙᡳ␠,U+0020 U+1899 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳ᠋ᠥ᠋␠,U+0020 U+1833 U+180B U+1825 U+180B U+0020,ᠳ᠋ᠥ᠋,U+1833 U+180B U+1825 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠳ᠋ᠦ,U+0020 U+1833 U+180B U+1826,ᠳ᠋ᠦ,U+1833 U+180B U+1826,␠ᢙᡳ,U+0020 U+1899 U+1873
+mapper,isolated_or_bounded,␠ᠳ᠋ᠦ␠,U+0020 U+1833 U+180B U+1826 U+0020,ᠳ᠋ᠦ,U+1833 U+180B U+1826,␠ᢙᡳ␠,U+0020 U+1899 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳ᠋ᠦ᠋␠,U+0020 U+1833 U+180B U+1826 U+180B U+0020,ᠳ᠋ᠦ᠋,U+1833 U+180B U+1826 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠳᠠ,U+0020 U+1833 U+1820,ᠳᠠ,U+1833 U+1820,␠ᢘᡧ,U+0020 U+1898 U+1867
+mapper,isolated_or_bounded,␠ᠳᠠ␠,U+0020 U+1833 U+1820 U+0020,ᠳᠠ,U+1833 U+1820,␠ᢘᡧ␠,U+0020 U+1898 U+1867 U+0020
+mapper,head,␠ᠳᠡ,U+0020 U+1833 U+1821,ᠳᠡ,U+1833 U+1821,␠ᢘᡧ,U+0020 U+1898 U+1867
+mapper,isolated_or_bounded,␠ᠳᠡ␠,U+0020 U+1833 U+1821 U+0020,ᠳᠡ,U+1833 U+1821,␠ᢘᡧ␠,U+0020 U+1898 U+1867 U+0020
+mapper,head,␠ᠳᠢ,U+0020 U+1833 U+1822,ᠳᠢ,U+1833 U+1822,␠ᢘᡫ,U+0020 U+1898 U+186B
+mapper,isolated_or_bounded,␠ᠳᠢ␠,U+0020 U+1833 U+1822 U+0020,ᠳᠢ,U+1833 U+1822,␠ᢘᡫ␠,U+0020 U+1898 U+186B U+0020
+mapper,head,␠ᠳᠣ,U+0020 U+1833 U+1823,ᠳᠣ,U+1833 U+1823,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠳᠣ␠,U+0020 U+1833 U+1823 U+0020,ᠳᠣ,U+1833 U+1823,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳᠣ᠋␠,U+0020 U+1833 U+1823 U+180B U+0020,ᠳᠣ᠋,U+1833 U+1823 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,head,␠ᠳᠤ,U+0020 U+1833 U+1824,ᠳᠤ,U+1833 U+1824,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠳᠤ␠,U+0020 U+1833 U+1824 U+0020,ᠳᠤ,U+1833 U+1824,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳᠤ᠋␠,U+0020 U+1833 U+1824 U+180B U+0020,ᠳᠤ᠋,U+1833 U+1824 U+180B,␠ᢘᡭ␠,U+0020 U+1898 U+186D U+0020
+mapper,head,␠ᠳᠥ,U+0020 U+1833 U+1825,ᠳᠥ,U+1833 U+1825,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠳᠥ␠,U+0020 U+1833 U+1825 U+0020,ᠳᠥ,U+1833 U+1825,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳᠥ᠋␠,U+0020 U+1833 U+1825 U+180B U+0020,ᠳᠥ᠋,U+1833 U+1825 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠳᠦ,U+0020 U+1833 U+1826,ᠳᠦ,U+1833 U+1826,␠ᢘᡳ,U+0020 U+1898 U+1873
+mapper,isolated_or_bounded,␠ᠳᠦ␠,U+0020 U+1833 U+1826 U+0020,ᠳᠦ,U+1833 U+1826,␠ᢘᡳ␠,U+0020 U+1898 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠳᠦ᠋␠,U+0020 U+1833 U+1826 U+180B U+0020,ᠳᠦ᠋,U+1833 U+1826 U+180B,␠ᢘᡭᡦ␠,U+0020 U+1898 U+186D U+1866 U+0020
+mapper,head,␠ᠴ,U+0020 U+1834,ᠴ,U+1834,␠ᢚ,U+0020 U+189A
+mapper,isolated_or_bounded,␠ᠴ␠,U+0020 U+1834 U+0020,ᠴ,U+1834,␠ᢚ␠,U+0020 U+189A U+0020
+mapper,isolated_or_bounded,␠ᠴᠣ␠,U+0020 U+1834 U+1823 U+0020,ᠴᠣ,U+1834 U+1823,␠ᢚᡳ␠,U+0020 U+189A U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠴᠣ᠋␠,U+0020 U+1834 U+1823 U+180B U+0020,ᠴᠣ᠋,U+1834 U+1823 U+180B,␠ᢚᡭ␠,U+0020 U+189A U+186D U+0020
+mapper,isolated_or_bounded,␠ᠴᠤ␠,U+0020 U+1834 U+1824 U+0020,ᠴᠤ,U+1834 U+1824,␠ᢚᡳ␠,U+0020 U+189A U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠴᠤ᠋␠,U+0020 U+1834 U+1824 U+180B U+0020,ᠴᠤ᠋,U+1834 U+1824 U+180B,␠ᢚᡭ␠,U+0020 U+189A U+186D U+0020
+mapper,head,␠ᠴᠥ,U+0020 U+1834 U+1825,ᠴᠥ,U+1834 U+1825,␠ᢚᡳ,U+0020 U+189A U+1873
+mapper,isolated_or_bounded,␠ᠴᠥ␠,U+0020 U+1834 U+1825 U+0020,ᠴᠥ,U+1834 U+1825,␠ᢚᡳ␠,U+0020 U+189A U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠴᠥ᠋␠,U+0020 U+1834 U+1825 U+180B U+0020,ᠴᠥ᠋,U+1834 U+1825 U+180B,␠ᢚᡭᡦ␠,U+0020 U+189A U+186D U+1866 U+0020
+mapper,head,␠ᠴᠦ,U+0020 U+1834 U+1826,ᠴᠦ,U+1834 U+1826,␠ᢚᡳ,U+0020 U+189A U+1873
+mapper,isolated_or_bounded,␠ᠴᠦ␠,U+0020 U+1834 U+1826 U+0020,ᠴᠦ,U+1834 U+1826,␠ᢚᡳ␠,U+0020 U+189A U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠴᠦ᠋␠,U+0020 U+1834 U+1826 U+180B U+0020,ᠴᠦ᠋,U+1834 U+1826 U+180B,␠ᢚᡭᡦ␠,U+0020 U+189A U+186D U+1866 U+0020
+mapper,head,␠ᠵ,U+0020 U+1835,ᠵ,U+1835,␠ᡬ,U+0020 U+186C
+mapper,isolated_or_bounded,␠ᠵ␠,U+0020 U+1835 U+0020,ᠵ,U+1835,␠ᡬ␠,U+0020 U+186C U+0020
+mapper,head,␠ᠵ᠎,U+0020 U+1835 U+180E,ᠵ᠎,U+1835 U+180E,␠ᡫ,U+0020 U+186B
+mapper,isolated_or_bounded,␠ᠵ᠎␠,U+0020 U+1835 U+180E U+0020,ᠵ᠎,U+1835 U+180E,␠ᡫ␠,U+0020 U+186B U+0020
+mapper,isolated_or_bounded,␠ᠵ᠎ᠠ␠,U+0020 U+1835 U+180E U+1820 U+0020,ᠵ᠎ᠠ,U+1835 U+180E U+1820,␠ᡫᡨ␠,U+0020 U+186B U+1868 U+0020
+mapper,isolated_or_bounded,␠ᠵ᠎ᠡ␠,U+0020 U+1835 U+180E U+1821 U+0020,ᠵ᠎ᠡ,U+1835 U+180E U+1821,␠ᡫᡨ␠,U+0020 U+186B U+1868 U+0020
+mapper,isolated_or_bounded,␠ᠵᠣ␠,U+0020 U+1835 U+1823 U+0020,ᠵᠣ,U+1835 U+1823,␠ᡬᡳ␠,U+0020 U+186C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠵᠣ᠋␠,U+0020 U+1835 U+1823 U+180B U+0020,ᠵᠣ᠋,U+1835 U+1823 U+180B,␠ᡬᡭ␠,U+0020 U+186C U+186D U+0020
+mapper,isolated_or_bounded,␠ᠵᠤ␠,U+0020 U+1835 U+1824 U+0020,ᠵᠤ,U+1835 U+1824,␠ᡬᡳ␠,U+0020 U+186C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠵᠤ᠋␠,U+0020 U+1835 U+1824 U+180B U+0020,ᠵᠤ᠋,U+1835 U+1824 U+180B,␠ᡬᡭ␠,U+0020 U+186C U+186D U+0020
+mapper,head,␠ᠵᠥ,U+0020 U+1835 U+1825,ᠵᠥ,U+1835 U+1825,␠ᡬᡳ,U+0020 U+186C U+1873
+mapper,isolated_or_bounded,␠ᠵᠥ␠,U+0020 U+1835 U+1825 U+0020,ᠵᠥ,U+1835 U+1825,␠ᡬᡳ␠,U+0020 U+186C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠵᠥ᠋␠,U+0020 U+1835 U+1825 U+180B U+0020,ᠵᠥ᠋,U+1835 U+1825 U+180B,␠ᡬᡭᡦ␠,U+0020 U+186C U+186D U+1866 U+0020
+mapper,head,␠ᠵᠦ,U+0020 U+1835 U+1826,ᠵᠦ,U+1835 U+1826,␠ᡬᡳ,U+0020 U+186C U+1873
+mapper,isolated_or_bounded,␠ᠵᠦ␠,U+0020 U+1835 U+1826 U+0020,ᠵᠦ,U+1835 U+1826,␠ᡬᡳ␠,U+0020 U+186C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠵᠦ᠋␠,U+0020 U+1835 U+1826 U+180B U+0020,ᠵᠦ᠋,U+1835 U+1826 U+180B,␠ᡬᡭᡦ␠,U+0020 U+186C U+186D U+1866 U+0020
+mapper,head,␠ᠶ,U+0020 U+1836,ᠶ,U+1836,␠ᢜ,U+0020 U+189C
+mapper,isolated_or_bounded,␠ᠶ␠,U+0020 U+1836 U+0020,ᠶ,U+1836,␠ᢜ␠,U+0020 U+189C U+0020
+mapper,head,␠ᠶ᠋,U+0020 U+1836 U+180B,ᠶ᠋,U+1836 U+180B,␠ᢜ᠋,U+0020 U+189C U+180B
+mapper,isolated_or_bounded,␠ᠶᠣ␠,U+0020 U+1836 U+1823 U+0020,ᠶᠣ,U+1836 U+1823,␠ᢜᡳ␠,U+0020 U+189C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠶᠣ᠋␠,U+0020 U+1836 U+1823 U+180B U+0020,ᠶᠣ᠋,U+1836 U+1823 U+180B,␠ᢜᡭ␠,U+0020 U+189C U+186D U+0020
+mapper,isolated_or_bounded,␠ᠶᠤ␠,U+0020 U+1836 U+1824 U+0020,ᠶᠤ,U+1836 U+1824,␠ᢜᡳ␠,U+0020 U+189C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠶᠤ᠋␠,U+0020 U+1836 U+1824 U+180B U+0020,ᠶᠤ᠋,U+1836 U+1824 U+180B,␠ᢜᡭ␠,U+0020 U+189C U+186D U+0020
+mapper,head,␠ᠶᠥ,U+0020 U+1836 U+1825,ᠶᠥ,U+1836 U+1825,␠ᢜᡳ,U+0020 U+189C U+1873
+mapper,isolated_or_bounded,␠ᠶᠥ␠,U+0020 U+1836 U+1825 U+0020,ᠶᠥ,U+1836 U+1825,␠ᢜᡳ␠,U+0020 U+189C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠶᠥ᠋␠,U+0020 U+1836 U+1825 U+180B U+0020,ᠶᠥ᠋,U+1836 U+1825 U+180B,␠ᢜᡭᡦ␠,U+0020 U+189C U+186D U+1866 U+0020
+mapper,head,␠ᠶᠦ,U+0020 U+1836 U+1826,ᠶᠦ,U+1836 U+1826,␠ᢜᡳ,U+0020 U+189C U+1873
+mapper,isolated_or_bounded,␠ᠶᠦ␠,U+0020 U+1836 U+1826 U+0020,ᠶᠦ,U+1836 U+1826,␠ᢜᡳ␠,U+0020 U+189C U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠶᠦ᠋␠,U+0020 U+1836 U+1826 U+180B U+0020,ᠶᠦ᠋,U+1836 U+1826 U+180B,␠ᢜᡭᡦ␠,U+0020 U+189C U+186D U+1866 U+0020
+mapper,head,␠ᠷ,U+0020 U+1837,ᠷ,U+1837,␠ᢞ,U+0020 U+189E
+mapper,isolated_or_bounded,␠ᠷ␠,U+0020 U+1837 U+0020,ᠷ,U+1837,␠ᢞ␠,U+0020 U+189E U+0020
+mapper,isolated_or_bounded,␠ᠷᠣ␠,U+0020 U+1837 U+1823 U+0020,ᠷᠣ,U+1837 U+1823,␠ᢞᡳ␠,U+0020 U+189E U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠷᠣ᠋␠,U+0020 U+1837 U+1823 U+180B U+0020,ᠷᠣ᠋,U+1837 U+1823 U+180B,␠ᢞᡭ␠,U+0020 U+189E U+186D U+0020
+mapper,isolated_or_bounded,␠ᠷᠤ␠,U+0020 U+1837 U+1824 U+0020,ᠷᠤ,U+1837 U+1824,␠ᢞᡳ␠,U+0020 U+189E U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠷᠤ᠋␠,U+0020 U+1837 U+1824 U+180B U+0020,ᠷᠤ᠋,U+1837 U+1824 U+180B,␠ᢞᡭ␠,U+0020 U+189E U+186D U+0020
+mapper,head,␠ᠷᠥ,U+0020 U+1837 U+1825,ᠷᠥ,U+1837 U+1825,␠ᢞᡳ,U+0020 U+189E U+1873
+mapper,isolated_or_bounded,␠ᠷᠥ␠,U+0020 U+1837 U+1825 U+0020,ᠷᠥ,U+1837 U+1825,␠ᢞᡳ␠,U+0020 U+189E U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠷᠥ᠋␠,U+0020 U+1837 U+1825 U+180B U+0020,ᠷᠥ᠋,U+1837 U+1825 U+180B,␠ᢞᡭᡦ␠,U+0020 U+189E U+186D U+1866 U+0020
+mapper,head,␠ᠷᠦ,U+0020 U+1837 U+1826,ᠷᠦ,U+1837 U+1826,␠ᢞᡳ,U+0020 U+189E U+1873
+mapper,isolated_or_bounded,␠ᠷᠦ␠,U+0020 U+1837 U+1826 U+0020,ᠷᠦ,U+1837 U+1826,␠ᢞᡳ␠,U+0020 U+189E U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠷᠦ᠋␠,U+0020 U+1837 U+1826 U+180B U+0020,ᠷᠦ᠋,U+1837 U+1826 U+180B,␠ᢞᡭᡦ␠,U+0020 U+189E U+186D U+1866 U+0020
+mapper,head,␠ᠸ,U+0020 U+1838,ᠸ,U+1838,␠ᢟ,U+0020 U+189F
+mapper,isolated_or_bounded,␠ᠸ␠,U+0020 U+1838 U+0020,ᠸ,U+1838,␠ᢟ␠,U+0020 U+189F U+0020
+mapper,isolated_or_bounded,␠ᠸᠣ␠,U+0020 U+1838 U+1823 U+0020,ᠸᠣ,U+1838 U+1823,␠ᢟᡳ␠,U+0020 U+189F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠸᠣ᠋␠,U+0020 U+1838 U+1823 U+180B U+0020,ᠸᠣ᠋,U+1838 U+1823 U+180B,␠ᢟᡭ␠,U+0020 U+189F U+186D U+0020
+mapper,isolated_or_bounded,␠ᠸᠤ␠,U+0020 U+1838 U+1824 U+0020,ᠸᠤ,U+1838 U+1824,␠ᢟᡳ␠,U+0020 U+189F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠸᠤ᠋␠,U+0020 U+1838 U+1824 U+180B U+0020,ᠸᠤ᠋,U+1838 U+1824 U+180B,␠ᢟᡭ␠,U+0020 U+189F U+186D U+0020
+mapper,head,␠ᠸᠥ,U+0020 U+1838 U+1825,ᠸᠥ,U+1838 U+1825,␠ᢟᡳ,U+0020 U+189F U+1873
+mapper,isolated_or_bounded,␠ᠸᠥ␠,U+0020 U+1838 U+1825 U+0020,ᠸᠥ,U+1838 U+1825,␠ᢟᡳ␠,U+0020 U+189F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠸᠥ᠋␠,U+0020 U+1838 U+1825 U+180B U+0020,ᠸᠥ᠋,U+1838 U+1825 U+180B,␠ᢟᡭᡦ␠,U+0020 U+189F U+186D U+1866 U+0020
+mapper,head,␠ᠸᠦ,U+0020 U+1838 U+1826,ᠸᠦ,U+1838 U+1826,␠ᢟᡳ,U+0020 U+189F U+1873
+mapper,isolated_or_bounded,␠ᠸᠦ␠,U+0020 U+1838 U+1826 U+0020,ᠸᠦ,U+1838 U+1826,␠ᢟᡳ␠,U+0020 U+189F U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠸᠦ᠋␠,U+0020 U+1838 U+1826 U+180B U+0020,ᠸᠦ᠋,U+1838 U+1826 U+180B,␠ᢟᡭᡦ␠,U+0020 U+189F U+186D U+1866 U+0020
+mapper,head,␠ᠹ,U+0020 U+1839,ᠹ,U+1839,␠ᢡ,U+0020 U+18A1
+mapper,isolated_or_bounded,␠ᠹ␠,U+0020 U+1839 U+0020,ᠹ,U+1839,␠ᢡ␠,U+0020 U+18A1 U+0020
+mapper,head,␠ᠹᠠ,U+0020 U+1839 U+1820,ᠹᠠ,U+1839 U+1820,␠ᢡᡪᡨ,U+0020 U+18A1 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠹᠠ␠,U+0020 U+1839 U+1820 U+0020,ᠹᠠ,U+1839 U+1820,␠ᢡᡪᡨ␠,U+0020 U+18A1 U+186A U+1868 U+0020
+mapper,head,␠ᠹᠡ,U+0020 U+1839 U+1821,ᠹᠡ,U+1839 U+1821,␠ᢡᡪᡨ,U+0020 U+18A1 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠹᠡ␠,U+0020 U+1839 U+1821 U+0020,ᠹᠡ,U+1839 U+1821,␠ᢡᡪᡨ␠,U+0020 U+18A1 U+186A U+1868 U+0020
+mapper,head,␠ᠹᠢ,U+0020 U+1839 U+1822,ᠹᠢ,U+1839 U+1822,␠ᢡᡬᡦ,U+0020 U+18A1 U+186C U+1866
+mapper,isolated_or_bounded,␠ᠹᠢ␠,U+0020 U+1839 U+1822 U+0020,ᠹᠢ,U+1839 U+1822,␠ᢡᡬᡦ␠,U+0020 U+18A1 U+186C U+1866 U+0020
+mapper,head,␠ᠹᠣ,U+0020 U+1839 U+1823,ᠹᠣ,U+1839 U+1823,␠ᢢᡭ,U+0020 U+18A2 U+186D
+mapper,isolated_or_bounded,␠ᠹᠣ␠,U+0020 U+1839 U+1823 U+0020,ᠹᠣ,U+1839 U+1823,␠ᢢᡭ␠,U+0020 U+18A2 U+186D U+0020
+mapper,head,␠ᠹᠤ,U+0020 U+1839 U+1824,ᠹᠤ,U+1839 U+1824,␠ᢢᡭ,U+0020 U+18A2 U+186D
+mapper,isolated_or_bounded,␠ᠹᠤ␠,U+0020 U+1839 U+1824 U+0020,ᠹᠤ,U+1839 U+1824,␠ᢢᡭ␠,U+0020 U+18A2 U+186D U+0020
+mapper,head,␠ᠹᠥ,U+0020 U+1839 U+1825,ᠹᠥ,U+1839 U+1825,␠ᢢᡭ,U+0020 U+18A2 U+186D
+mapper,isolated_or_bounded,␠ᠹᠥ␠,U+0020 U+1839 U+1825 U+0020,ᠹᠥ,U+1839 U+1825,␠ᢢᡭ␠,U+0020 U+18A2 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠹᠥ᠋␠,U+0020 U+1839 U+1825 U+180B U+0020,ᠹᠥ᠋,U+1839 U+1825 U+180B,␠ᢢᡭᡦ␠,U+0020 U+18A2 U+186D U+1866 U+0020
+mapper,head,␠ᠹᠦ,U+0020 U+1839 U+1826,ᠹᠦ,U+1839 U+1826,␠ᢢᡭ,U+0020 U+18A2 U+186D
+mapper,isolated_or_bounded,␠ᠹᠦ␠,U+0020 U+1839 U+1826 U+0020,ᠹᠦ,U+1839 U+1826,␠ᢢᡭ␠,U+0020 U+18A2 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠹᠦ᠋␠,U+0020 U+1839 U+1826 U+180B U+0020,ᠹᠦ᠋,U+1839 U+1826 U+180B,␠ᢢᡭᡦ␠,U+0020 U+18A2 U+186D U+1866 U+0020
+mapper,head,␠ᠹᠧ,U+0020 U+1839 U+1827,ᠹᠧ,U+1839 U+1827,␠ᢡᢟᡦ,U+0020 U+18A1 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠹᠧ␠,U+0020 U+1839 U+1827 U+0020,ᠹᠧ,U+1839 U+1827,␠ᢡᢟᡦ␠,U+0020 U+18A1 U+189F U+1866 U+0020
+mapper,head,␠ᠺ,U+0020 U+183A,ᠺ,U+183A,␠ᢤ,U+0020 U+18A4
+mapper,isolated_or_bounded,␠ᠺ␠,U+0020 U+183A U+0020,ᠺ,U+183A,␠ᢤ␠,U+0020 U+18A4 U+0020
+mapper,head,␠ᠺᠠ,U+0020 U+183A U+1820,ᠺᠠ,U+183A U+1820,␠ᢤᡪᡨ,U+0020 U+18A4 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠺᠠ␠,U+0020 U+183A U+1820 U+0020,ᠺᠠ,U+183A U+1820,␠ᢤᡪᡨ␠,U+0020 U+18A4 U+186A U+1868 U+0020
+mapper,head,␠ᠺᠡ,U+0020 U+183A U+1821,ᠺᠡ,U+183A U+1821,␠ᢤᡪᡨ,U+0020 U+18A4 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠺᠡ␠,U+0020 U+183A U+1821 U+0020,ᠺᠡ,U+183A U+1821,␠ᢤᡪᡨ␠,U+0020 U+18A4 U+186A U+1868 U+0020
+mapper,head,␠ᠺᠢ,U+0020 U+183A U+1822,ᠺᠢ,U+183A U+1822,␠ᢤᡬᡦ,U+0020 U+18A4 U+186C U+1866
+mapper,isolated_or_bounded,␠ᠺᠢ␠,U+0020 U+183A U+1822 U+0020,ᠺᠢ,U+183A U+1822,␠ᢤᡬᡦ␠,U+0020 U+18A4 U+186C U+1866 U+0020
+mapper,head,␠ᠺᠣ,U+0020 U+183A U+1823,ᠺᠣ,U+183A U+1823,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠺᠣ␠,U+0020 U+183A U+1823 U+0020,ᠺᠣ,U+183A U+1823,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,head,␠ᠺᠤ,U+0020 U+183A U+1824,ᠺᠤ,U+183A U+1824,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠺᠤ␠,U+0020 U+183A U+1824 U+0020,ᠺᠤ,U+183A U+1824,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,head,␠ᠺᠥ,U+0020 U+183A U+1825,ᠺᠥ,U+183A U+1825,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠺᠥ␠,U+0020 U+183A U+1825 U+0020,ᠺᠥ,U+183A U+1825,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠺᠥ᠋␠,U+0020 U+183A U+1825 U+180B U+0020,ᠺᠥ᠋,U+183A U+1825 U+180B,␠ᢥᡭᡦ␠,U+0020 U+18A5 U+186D U+1866 U+0020
+mapper,head,␠ᠺᠦ,U+0020 U+183A U+1826,ᠺᠦ,U+183A U+1826,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠺᠦ␠,U+0020 U+183A U+1826 U+0020,ᠺᠦ,U+183A U+1826,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠺᠦ᠋␠,U+0020 U+183A U+1826 U+180B U+0020,ᠺᠦ᠋,U+183A U+1826 U+180B,␠ᢥᡭᡦ␠,U+0020 U+18A5 U+186D U+1866 U+0020
+mapper,head,␠ᠺᠧ,U+0020 U+183A U+1827,ᠺᠧ,U+183A U+1827,␠ᢤᢟᡦ,U+0020 U+18A4 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠺᠧ␠,U+0020 U+183A U+1827 U+0020,ᠺᠧ,U+183A U+1827,␠ᢤᢟᡦ␠,U+0020 U+18A4 U+189F U+1866 U+0020
+mapper,head,␠ᠻ,U+0020 U+183B,ᠻ,U+183B,␠ᢤ,U+0020 U+18A4
+mapper,isolated_or_bounded,␠ᠻ␠,U+0020 U+183B U+0020,ᠻ,U+183B,␠ᢤ␠,U+0020 U+18A4 U+0020
+mapper,head,␠ᠻᠠ,U+0020 U+183B U+1820,ᠻᠠ,U+183B U+1820,␠ᢤᡪᡨ,U+0020 U+18A4 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠻᠠ␠,U+0020 U+183B U+1820 U+0020,ᠻᠠ,U+183B U+1820,␠ᢤᡪᡨ␠,U+0020 U+18A4 U+186A U+1868 U+0020
+mapper,head,␠ᠻᠡ,U+0020 U+183B U+1821,ᠻᠡ,U+183B U+1821,␠ᢤᡪᡨ,U+0020 U+18A4 U+186A U+1868
+mapper,isolated_or_bounded,␠ᠻᠡ␠,U+0020 U+183B U+1821 U+0020,ᠻᠡ,U+183B U+1821,␠ᢤᡪᡨ␠,U+0020 U+18A4 U+186A U+1868 U+0020
+mapper,head,␠ᠻᠢ,U+0020 U+183B U+1822,ᠻᠢ,U+183B U+1822,␠ᢤᡬᡦ,U+0020 U+18A4 U+186C U+1866
+mapper,isolated_or_bounded,␠ᠻᠢ␠,U+0020 U+183B U+1822 U+0020,ᠻᠢ,U+183B U+1822,␠ᢤᡬᡦ␠,U+0020 U+18A4 U+186C U+1866 U+0020
+mapper,head,␠ᠻᠣ,U+0020 U+183B U+1823,ᠻᠣ,U+183B U+1823,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠻᠣ␠,U+0020 U+183B U+1823 U+0020,ᠻᠣ,U+183B U+1823,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,head,␠ᠻᠤ,U+0020 U+183B U+1824,ᠻᠤ,U+183B U+1824,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠻᠤ␠,U+0020 U+183B U+1824 U+0020,ᠻᠤ,U+183B U+1824,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,head,␠ᠻᠥ,U+0020 U+183B U+1825,ᠻᠥ,U+183B U+1825,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠻᠥ␠,U+0020 U+183B U+1825 U+0020,ᠻᠥ,U+183B U+1825,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠻᠥ᠋␠,U+0020 U+183B U+1825 U+180B U+0020,ᠻᠥ᠋,U+183B U+1825 U+180B,␠ᢥᡭᡦ␠,U+0020 U+18A5 U+186D U+1866 U+0020
+mapper,head,␠ᠻᠦ,U+0020 U+183B U+1826,ᠻᠦ,U+183B U+1826,␠ᢥᡭ,U+0020 U+18A5 U+186D
+mapper,isolated_or_bounded,␠ᠻᠦ␠,U+0020 U+183B U+1826 U+0020,ᠻᠦ,U+183B U+1826,␠ᢥᡭ␠,U+0020 U+18A5 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠻᠦ᠋␠,U+0020 U+183B U+1826 U+180B U+0020,ᠻᠦ᠋,U+183B U+1826 U+180B,␠ᢥᡭᡦ␠,U+0020 U+18A5 U+186D U+1866 U+0020
+mapper,head,␠ᠻᠧ,U+0020 U+183B U+1827,ᠻᠧ,U+183B U+1827,␠ᢤᢟᡦ,U+0020 U+18A4 U+189F U+1866
+mapper,isolated_or_bounded,␠ᠻᠧ␠,U+0020 U+183B U+1827 U+0020,ᠻᠧ,U+183B U+1827,␠ᢤᢟᡦ␠,U+0020 U+18A4 U+189F U+1866 U+0020
+mapper,head,␠ᠼ,U+0020 U+183C,ᠼ,U+183C,␠ᢦ,U+0020 U+18A6
+mapper,isolated_or_bounded,␠ᠼ␠,U+0020 U+183C U+0020,ᠼ,U+183C,␠ᢦ␠,U+0020 U+18A6 U+0020
+mapper,isolated_or_bounded,␠ᠼᠣ␠,U+0020 U+183C U+1823 U+0020,ᠼᠣ,U+183C U+1823,␠ᢦᡳ␠,U+0020 U+18A6 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠼᠣ᠋␠,U+0020 U+183C U+1823 U+180B U+0020,ᠼᠣ᠋,U+183C U+1823 U+180B,␠ᢦᡭ␠,U+0020 U+18A6 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠼᠤ␠,U+0020 U+183C U+1824 U+0020,ᠼᠤ,U+183C U+1824,␠ᢦᡳ␠,U+0020 U+18A6 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠼᠤ᠋␠,U+0020 U+183C U+1824 U+180B U+0020,ᠼᠤ᠋,U+183C U+1824 U+180B,␠ᢦᡭ␠,U+0020 U+18A6 U+186D U+0020
+mapper,head,␠ᠼᠥ,U+0020 U+183C U+1825,ᠼᠥ,U+183C U+1825,␠ᢦᡳ,U+0020 U+18A6 U+1873
+mapper,isolated_or_bounded,␠ᠼᠥ␠,U+0020 U+183C U+1825 U+0020,ᠼᠥ,U+183C U+1825,␠ᢦᡳ␠,U+0020 U+18A6 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠼᠥ᠋␠,U+0020 U+183C U+1825 U+180B U+0020,ᠼᠥ᠋,U+183C U+1825 U+180B,␠ᢦᡭᡦ␠,U+0020 U+18A6 U+186D U+1866 U+0020
+mapper,head,␠ᠼᠦ,U+0020 U+183C U+1826,ᠼᠦ,U+183C U+1826,␠ᢦᡳ,U+0020 U+18A6 U+1873
+mapper,isolated_or_bounded,␠ᠼᠦ␠,U+0020 U+183C U+1826 U+0020,ᠼᠦ,U+183C U+1826,␠ᢦᡳ␠,U+0020 U+18A6 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠼᠦ᠋␠,U+0020 U+183C U+1826 U+180B U+0020,ᠼᠦ᠋,U+183C U+1826 U+180B,␠ᢦᡭᡦ␠,U+0020 U+18A6 U+186D U+1866 U+0020
+mapper,head,␠ᠽ,U+0020 U+183D,ᠽ,U+183D,␠ᢧ,U+0020 U+18A7
+mapper,isolated_or_bounded,␠ᠽ␠,U+0020 U+183D U+0020,ᠽ,U+183D,␠ᢧ␠,U+0020 U+18A7 U+0020
+mapper,isolated_or_bounded,␠ᠽᠣ␠,U+0020 U+183D U+1823 U+0020,ᠽᠣ,U+183D U+1823,␠ᢧᡳ␠,U+0020 U+18A7 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠽᠣ᠋␠,U+0020 U+183D U+1823 U+180B U+0020,ᠽᠣ᠋,U+183D U+1823 U+180B,␠ᢧᡭ␠,U+0020 U+18A7 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠽᠤ␠,U+0020 U+183D U+1824 U+0020,ᠽᠤ,U+183D U+1824,␠ᢧᡳ␠,U+0020 U+18A7 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠽᠤ᠋␠,U+0020 U+183D U+1824 U+180B U+0020,ᠽᠤ᠋,U+183D U+1824 U+180B,␠ᢧᡭ␠,U+0020 U+18A7 U+186D U+0020
+mapper,head,␠ᠽᠥ,U+0020 U+183D U+1825,ᠽᠥ,U+183D U+1825,␠ᢧᡳ,U+0020 U+18A7 U+1873
+mapper,isolated_or_bounded,␠ᠽᠥ␠,U+0020 U+183D U+1825 U+0020,ᠽᠥ,U+183D U+1825,␠ᢧᡳ␠,U+0020 U+18A7 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠽᠥ᠋␠,U+0020 U+183D U+1825 U+180B U+0020,ᠽᠥ᠋,U+183D U+1825 U+180B,␠ᢧᡭᡦ␠,U+0020 U+18A7 U+186D U+1866 U+0020
+mapper,head,␠ᠽᠦ,U+0020 U+183D U+1826,ᠽᠦ,U+183D U+1826,␠ᢧᡳ,U+0020 U+18A7 U+1873
+mapper,isolated_or_bounded,␠ᠽᠦ␠,U+0020 U+183D U+1826 U+0020,ᠽᠦ,U+183D U+1826,␠ᢧᡳ␠,U+0020 U+18A7 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠽᠦ᠋␠,U+0020 U+183D U+1826 U+180B U+0020,ᠽᠦ᠋,U+183D U+1826 U+180B,␠ᢧᡭᡦ␠,U+0020 U+18A7 U+186D U+1866 U+0020
+mapper,head,␠ᠾ,U+0020 U+183E,ᠾ,U+183E,␠ᡥᢨ,U+0020 U+1865 U+18A8
+mapper,isolated_or_bounded,␠ᠾ␠,U+0020 U+183E U+0020,ᠾ,U+183E,␠ᡥᢨ␠,U+0020 U+1865 U+18A8 U+0020
+mapper,isolated_or_bounded,␠ᠾᠣ␠,U+0020 U+183E U+1823 U+0020,ᠾᠣ,U+183E U+1823,␠ᡥᢨᡳ␠,U+0020 U+1865 U+18A8 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠾᠣ᠋␠,U+0020 U+183E U+1823 U+180B U+0020,ᠾᠣ᠋,U+183E U+1823 U+180B,␠ᡥᢨᡭ␠,U+0020 U+1865 U+18A8 U+186D U+0020
+mapper,isolated_or_bounded,␠ᠾᠤ␠,U+0020 U+183E U+1824 U+0020,ᠾᠤ,U+183E U+1824,␠ᡥᢨᡳ␠,U+0020 U+1865 U+18A8 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠾᠤ᠋␠,U+0020 U+183E U+1824 U+180B U+0020,ᠾᠤ᠋,U+183E U+1824 U+180B,␠ᡥᢨᡭ␠,U+0020 U+1865 U+18A8 U+186D U+0020
+mapper,head,␠ᠾᠥ,U+0020 U+183E U+1825,ᠾᠥ,U+183E U+1825,␠ᡥᢨᡳ,U+0020 U+1865 U+18A8 U+1873
+mapper,isolated_or_bounded,␠ᠾᠥ␠,U+0020 U+183E U+1825 U+0020,ᠾᠥ,U+183E U+1825,␠ᡥᢨᡳ␠,U+0020 U+1865 U+18A8 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠾᠥ᠋␠,U+0020 U+183E U+1825 U+180B U+0020,ᠾᠥ᠋,U+183E U+1825 U+180B,␠ᡥᢨᡭᡦ␠,U+0020 U+1865 U+18A8 U+186D U+1866 U+0020
+mapper,head,␠ᠾᠦ,U+0020 U+183E U+1826,ᠾᠦ,U+183E U+1826,␠ᡥᢨᡳ,U+0020 U+1865 U+18A8 U+1873
+mapper,isolated_or_bounded,␠ᠾᠦ␠,U+0020 U+183E U+1826 U+0020,ᠾᠦ,U+183E U+1826,␠ᡥᢨᡳ␠,U+0020 U+1865 U+18A8 U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠾᠦ᠋␠,U+0020 U+183E U+1826 U+180B U+0020,ᠾᠦ᠋,U+183E U+1826 U+180B,␠ᡥᢨᡭᡦ␠,U+0020 U+1865 U+18A8 U+186D U+1866 U+0020
+mapper,head,␠ᠿ,U+0020 U+183F,ᠿ,U+183F,␠ᢪ,U+0020 U+18AA
+mapper,isolated_or_bounded,␠ᠿ␠,U+0020 U+183F U+0020,ᠿ,U+183F,␠ᢪ␠,U+0020 U+18AA U+0020
+mapper,isolated_or_bounded,␠ᠿᠣ␠,U+0020 U+183F U+1823 U+0020,ᠿᠣ,U+183F U+1823,␠ᢪᡳ␠,U+0020 U+18AA U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠿᠣ᠋␠,U+0020 U+183F U+1823 U+180B U+0020,ᠿᠣ᠋,U+183F U+1823 U+180B,␠ᢪᡭ␠,U+0020 U+18AA U+186D U+0020
+mapper,isolated_or_bounded,␠ᠿᠤ␠,U+0020 U+183F U+1824 U+0020,ᠿᠤ,U+183F U+1824,␠ᢪᡳ␠,U+0020 U+18AA U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠿᠤ᠋␠,U+0020 U+183F U+1824 U+180B U+0020,ᠿᠤ᠋,U+183F U+1824 U+180B,␠ᢪᡭ␠,U+0020 U+18AA U+186D U+0020
+mapper,head,␠ᠿᠥ,U+0020 U+183F U+1825,ᠿᠥ,U+183F U+1825,␠ᢪᡳ,U+0020 U+18AA U+1873
+mapper,isolated_or_bounded,␠ᠿᠥ␠,U+0020 U+183F U+1825 U+0020,ᠿᠥ,U+183F U+1825,␠ᢪᡳ␠,U+0020 U+18AA U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠿᠥ᠋␠,U+0020 U+183F U+1825 U+180B U+0020,ᠿᠥ᠋,U+183F U+1825 U+180B,␠ᢪᡭᡦ␠,U+0020 U+18AA U+186D U+1866 U+0020
+mapper,head,␠ᠿᠦ,U+0020 U+183F U+1826,ᠿᠦ,U+183F U+1826,␠ᢪᡳ,U+0020 U+18AA U+1873
+mapper,isolated_or_bounded,␠ᠿᠦ␠,U+0020 U+183F U+1826 U+0020,ᠿᠦ,U+183F U+1826,␠ᢪᡳ␠,U+0020 U+18AA U+1873 U+0020
+mapper,isolated_or_bounded,␠ᠿᠦ᠋␠,U+0020 U+183F U+1826 U+180B U+0020,ᠿᠦ᠋,U+183F U+1826 U+180B,␠ᢪᡭᡦ␠,U+0020 U+18AA U+186D U+1866 U+0020
+mapper,head,␠ ,U+0020 U+202F, ,U+202F,,
+mapper,isolated_or_bounded,␠ ␠,U+0020 U+202F U+0020, ,U+202F,,
+mapper,head,␠ ᠠ,U+0020 U+202F U+1820, ᠠ,U+202F U+1820,␠␠ᡨ,U+0020 U+0020 U+1868
+mapper,isolated_or_bounded,␠ ᠠ␠,U+0020 U+202F U+1820 U+0020, ᠠ,U+202F U+1820,␠␠ᡨ␠,U+0020 U+0020 U+1868 U+0020
+mapper,head,␠ ᠠ᠋,U+0020 U+202F U+1820 U+180B, ᠠ᠋,U+202F U+1820 U+180B,␠␠ᡥ᠋,U+0020 U+0020 U+1865 U+180B
+mapper,isolated_or_bounded,␠ ᠡ␠,U+0020 U+202F U+1821 U+0020, ᠡ,U+202F U+1821,␠␠ᡨ␠,U+0020 U+0020 U+1868 U+0020
+mapper,head,␠ ᠢ,U+0020 U+202F U+1822, ᠢ,U+202F U+1822,␠␠ᡫ,U+0020 U+0020 U+186B
+mapper,isolated_or_bounded,␠ ᠢ␠,U+0020 U+202F U+1822 U+0020, ᠢ,U+202F U+1822,␠␠ᡫ␠,U+0020 U+0020 U+186B U+0020
+mapper,head,␠ ᠢ᠋,U+0020 U+202F U+1822 U+180B, ᠢ᠋,U+202F U+1822 U+180B,␠␠ᡫ,U+0020 U+0020 U+186B
+mapper,isolated_or_bounded,␠ ᠢ᠋␠,U+0020 U+202F U+1822 U+180B U+0020, ᠢ᠋,U+202F U+1822 U+180B,␠␠ᡫ␠,U+0020 U+0020 U+186B U+0020
+mapper,isolated_or_bounded,␠ ᠢᠢ␠,U+0020 U+202F U+1822 U+1822 U+0020, ᠢᠢ,U+202F U+1822 U+1822,␠␠ᡬᡫ␠,U+0020 U+0020 U+186C U+186B U+0020
+mapper,head,␠ ᠢᠶ,U+0020 U+202F U+1822 U+1836, ᠢᠶ,U+202F U+1822 U+1836,␠␠ᡥᡬᡫ,U+0020 U+0020 U+1865 U+186C U+186B
+mapper,head,␠ ᠢᠶᠠ,U+0020 U+202F U+1822 U+1836 U+1820, ᠢᠶᠠ,U+202F U+1822 U+1836 U+1820,␠␠ᡥᡬᢜᡧ,U+0020 U+0020 U+1865 U+186C U+189C U+1867
+mapper,isolated_or_bounded,␠ ᠢᠶᠠᠨ␠,U+0020 U+202F U+1822 U+1836 U+1820 U+1828 U+0020, ᠢᠶᠠᠨ,U+202F U+1822 U+1836 U+1820 U+1828,␠␠ᡬᡬᡪᡧ␠,U+0020 U+0020 U+186C U+186C U+186A U+1867 U+0020
+mapper,isolated_or_bounded,␠ ᠢᠶᠠᠷ␠,U+0020 U+202F U+1822 U+1836 U+1820 U+1837 U+0020, ᠢᠶᠠᠷ,U+202F U+1822 U+1836 U+1820 U+1837,␠␠ᡬᡬᡪᢝ␠,U+0020 U+0020 U+186C U+186C U+186A U+189D U+0020
+mapper,head,␠ ᠢᠶᠡ,U+0020 U+202F U+1822 U+1836 U+1821, ᠢᠶᠡ,U+202F U+1822 U+1836 U+1821,␠␠ᡥᡬᢜᡧ,U+0020 U+0020 U+1865 U+186C U+189C U+1867
+mapper,isolated_or_bounded,␠ ᠢᠶᠡᠨ␠,U+0020 U+202F U+1822 U+1836 U+1821 U+1828 U+0020, ᠢᠶᠡᠨ,U+202F U+1822 U+1836 U+1821 U+1828,␠␠ᡬᡬᡪᡧ␠,U+0020 U+0020 U+186C U+186C U+186A U+1867 U+0020
+mapper,isolated_or_bounded,␠ ᠢᠶᠡᠷ␠,U+0020 U+202F U+1822 U+1836 U+1821 U+1837 U+0020, ᠢᠶᠡᠷ,U+202F U+1822 U+1836 U+1821 U+1837,␠␠ᡬᡬᡪᢝ␠,U+0020 U+0020 U+186C U+186C U+186A U+189D U+0020
+mapper,head,␠ ᠣ,U+0020 U+202F U+1823, ᠣ,U+202F U+1823,␠␠ᡥᡭ,U+0020 U+0020 U+1865 U+186D
+mapper,head,␠ ᠣ᠋,U+0020 U+202F U+1823 U+180B, ᠣ᠋,U+202F U+1823 U+180B,␠␠ᡳ,U+0020 U+0020 U+1873
+mapper,isolated_or_bounded,␠ ᠣ᠋␠,U+0020 U+202F U+1823 U+180B U+0020, ᠣ᠋,U+202F U+1823 U+180B,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,head,␠ ᠤ,U+0020 U+202F U+1824, ᠤ,U+202F U+1824,␠␠ᡳ,U+0020 U+0020 U+1873
+mapper,isolated_or_bounded,␠ ᠤ␠,U+0020 U+202F U+1824 U+0020, ᠤ,U+202F U+1824,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,head,␠ ᠤ᠋,U+0020 U+202F U+1824 U+180B, ᠤ᠋,U+202F U+1824 U+180B,␠␠ᡳ,U+0020 U+0020 U+1873
+mapper,isolated_or_bounded,␠ ᠤ᠋␠,U+0020 U+202F U+1824 U+180B U+0020, ᠤ᠋,U+202F U+1824 U+180B,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠤ᠌␠,U+0020 U+202F U+1824 U+180C U+0020, ᠤ᠌,U+202F U+1824 U+180C,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠤᠤ␠,U+0020 U+202F U+1824 U+1824 U+0020, ᠤᠤ,U+202F U+1824 U+1824,␠␠ᡭᡳ␠,U+0020 U+0020 U+186D U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠤᠨ␠,U+0020 U+202F U+1824 U+1828 U+0020, ᠤᠨ,U+202F U+1824 U+1828,␠␠ᡭᡧ␠,U+0020 U+0020 U+186D U+1867 U+0020
+mapper,isolated_or_bounded,␠ ᠤᠳ␠,U+0020 U+202F U+1824 U+1833 U+0020, ᠤᠳ,U+202F U+1824 U+1833,␠␠ᡭᡭᡧ␠,U+0020 U+0020 U+186D U+186D U+1867 U+0020
+mapper,head,␠ ᠥ,U+0020 U+202F U+1825, ᠥ,U+202F U+1825,␠␠ᡥᡭᡦ,U+0020 U+0020 U+1865 U+186D U+1866
+mapper,head,␠ ᠥ᠋,U+0020 U+202F U+1825 U+180B, ᠥ᠋,U+202F U+1825 U+180B,␠␠ᡳ,U+0020 U+0020 U+1873
+mapper,isolated_or_bounded,␠ ᠥ᠋␠,U+0020 U+202F U+1825 U+180B U+0020, ᠥ᠋,U+202F U+1825 U+180B,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,head,␠ ᠦ,U+0020 U+202F U+1826, ᠦ,U+202F U+1826,␠␠ᡳ,U+0020 U+0020 U+1873
+mapper,isolated_or_bounded,␠ ᠦ␠,U+0020 U+202F U+1826 U+0020, ᠦ,U+202F U+1826,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,head,␠ ᠦ᠋,U+0020 U+202F U+1826 U+180B, ᠦ᠋,U+202F U+1826 U+180B,␠␠ᡥᡳ,U+0020 U+0020 U+1865 U+1873
+mapper,isolated_or_bounded,␠ ᠦ᠋␠,U+0020 U+202F U+1826 U+180B U+0020, ᠦ᠋,U+202F U+1826 U+180B,␠␠ᡥᡳ␠,U+0020 U+0020 U+1865 U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠦ᠌␠,U+0020 U+202F U+1826 U+180C U+0020, ᠦ᠌,U+202F U+1826 U+180C,␠␠ᡳ␠,U+0020 U+0020 U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠦᠦ␠,U+0020 U+202F U+1826 U+1826 U+0020, ᠦᠦ,U+202F U+1826 U+1826,␠␠ᡭᡳ␠,U+0020 U+0020 U+186D U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠦᠨ␠,U+0020 U+202F U+1826 U+1828 U+0020, ᠦᠨ,U+202F U+1826 U+1828,␠␠ᡭᡧ␠,U+0020 U+0020 U+186D U+1867 U+0020
+mapper,isolated_or_bounded,␠ ᠦᠳ␠,U+0020 U+202F U+1826 U+1833 U+0020, ᠦᠳ,U+202F U+1826 U+1833,␠␠ᡭᡭᡧ␠,U+0020 U+0020 U+186D U+186D U+1867 U+0020
+mapper,head,␠ ᠳ,U+0020 U+202F U+1833, ᠳ,U+202F U+1833,␠␠ᢙ,U+0020 U+0020 U+1899
+mapper,head,␠ ᠳ᠋,U+0020 U+202F U+1833 U+180B, ᠳ᠋,U+202F U+1833 U+180B,␠␠ᢘ᠋,U+0020 U+0020 U+1898 U+180B
+mapper,head,␠ ᠳᠠ,U+0020 U+202F U+1833 U+1820, ᠳᠠ,U+202F U+1833 U+1820,␠␠ᢘᡧ,U+0020 U+0020 U+1898 U+1867
+mapper,head,␠ ᠳᠡ,U+0020 U+202F U+1833 U+1821, ᠳᠡ,U+202F U+1833 U+1821,␠␠ᢘᡧ,U+0020 U+0020 U+1898 U+1867
+mapper,isolated_or_bounded,␠ ᠳᠤ␠,U+0020 U+202F U+1833 U+1824 U+0020, ᠳᠤ,U+202F U+1833 U+1824,␠␠ᢙᡳ␠,U+0020 U+0020 U+1899 U+1873 U+0020
+mapper,isolated_or_bounded,␠ ᠳᠦ␠,U+0020 U+202F U+1833 U+1826 U+0020, ᠳᠦ,U+202F U+1833 U+1826,␠␠ᢙᡳ␠,U+0020 U+0020 U+1899 U+1873 U+0020
+mapper,head,␠ ᠶ,U+0020 U+202F U+1836, ᠶ,U+202F U+1836,␠␠ᢜ,U+0020 U+0020 U+189C
+mapper,head,␠ ᠶ᠋,U+0020 U+202F U+1836 U+180B, ᠶ᠋,U+202F U+1836 U+180B,␠␠ᡬ᠋,U+0020 U+0020 U+186C U+180B
+mapper,head,␠ ᠶ᠋ᠢ,U+0020 U+202F U+1836 U+180B U+1822, ᠶ᠋ᠢ,U+202F U+1836 U+180B U+1822,␠␠ᡬᡫ,U+0020 U+0020 U+186C U+186B
+mapper,isolated_or_bounded,␠ ᠶ᠋ᠢ␠,U+0020 U+202F U+1836 U+180B U+1822 U+0020, ᠶ᠋ᠢ,U+202F U+1836 U+180B U+1822,␠␠ᡬᡫ␠,U+0020 U+0020 U+186C U+186B U+0020
+mapper,middle,᠊,U+180A,᠊,U+180A,,
+mapper,tail,᠊␠,U+180A U+0020,᠊,U+180A,,
+mapper,middle,᠋,U+180B,᠋,U+180B,᠋,U+180B
+mapper,tail,᠋␠,U+180B U+0020,᠋,U+180B,᠋␠,U+180B U+0020
+mapper,middle,᠌,U+180C,᠌,U+180C,᠌,U+180C
+mapper,tail,᠌␠,U+180C U+0020,᠌,U+180C,᠌␠,U+180C U+0020
+mapper,middle,᠍,U+180D,᠍,U+180D,᠍,U+180D
+mapper,tail,᠍␠,U+180D U+0020,᠍,U+180D,᠍␠,U+180D U+0020
+mapper,middle,᠍ᠢ,U+180D U+1822,᠍ᠢ,U+180D U+1822,᠍ᡫ,U+180D U+186B
+mapper,middle,᠎,U+180E,᠎,U+180E,᠎,U+180E
+mapper,tail,᠎␠,U+180E U+0020,᠎,U+180E,᠎␠,U+180E U+0020
+mapper,tail,᠎ᠠ␠,U+180E U+1820 U+0020,᠎ᠠ,U+180E U+1820,ᡨ␠,U+1868 U+0020
+mapper,tail,᠎ᠡ␠,U+180E U+1821 U+0020,᠎ᠡ,U+180E U+1821,ᡨ␠,U+1868 U+0020
+mapper,middle,ᠠ,U+1820,ᠠ,U+1820,ᡥᡧ,U+1865 U+1867
+mapper,tail,ᠠ␠,U+1820 U+0020,ᠠ,U+1820,ᡥᡧ␠,U+1865 U+1867 U+0020
+mapper,middle,ᠡ,U+1821,ᠡ,U+1821,ᡥᡨ,U+1865 U+1868
+mapper,tail,ᠡ␠,U+1821 U+0020,ᠡ,U+1821,ᡥᡨ␠,U+1865 U+1868 U+0020
+mapper,middle,ᠢ,U+1822,ᠢ,U+1822,ᡥᡫ,U+1865 U+186B
+mapper,tail,ᠢ␠,U+1822 U+0020,ᠢ,U+1822,ᡥᡫ␠,U+1865 U+186B U+0020
+mapper,middle,ᠢ᠌,U+1822 U+180C,ᠢ᠌,U+1822 U+180C,ᡥᡬ᠌,U+1865 U+186C U+180C
+mapper,middle,ᠢ᠍,U+1822 U+180D,ᠢ᠍,U+1822 U+180D,ᡥᡬ᠍,U+1865 U+186C U+180D
+mapper,middle,ᠢ᠎,U+1822 U+180E,ᠢ᠎,U+1822 U+180E,ᡥᡬ᠎,U+1865 U+186C U+180E
+mapper,tail,ᠢ᠎␠,U+1822 U+180E U+0020,ᠢ᠎,U+1822 U+180E,ᡥᡬ᠎␠,U+1865 U+186C U+180E U+0020
+mapper,middle,ᠣ,U+1823,ᠣ,U+1823,ᡥᡭ,U+1865 U+186D
+mapper,tail,ᠣ␠,U+1823 U+0020,ᠣ,U+1823,ᡥᡭ␠,U+1865 U+186D U+0020
+mapper,middle,ᠣ᠋,U+1823 U+180B,ᠣ᠋,U+1823 U+180B,ᡳ,U+1873
+mapper,tail,ᠣ᠋␠,U+1823 U+180B U+0020,ᠣ᠋,U+1823 U+180B,ᡳ␠,U+1873 U+0020
+mapper,tail,ᠣ᠌␠,U+1823 U+180C U+0020,ᠣ᠌,U+1823 U+180C,ᡥᡭ᠌␠,U+1865 U+186D U+180C U+0020
+mapper,middle,ᠣ᠎,U+1823 U+180E,ᠣ᠎,U+1823 U+180E,ᡥᡭ᠎,U+1865 U+186D U+180E
+mapper,tail,ᠣ᠎ᠠ␠,U+1823 U+180E U+1820 U+0020,ᠣ᠎ᠠ,U+1823 U+180E U+1820,ᡥᡭᡨ␠,U+1865 U+186D U+1868 U+0020
+mapper,tail,ᠣ᠎ᠡ␠,U+1823 U+180E U+1821 U+0020,ᠣ᠎ᠡ,U+1823 U+180E U+1821,ᡥᡭᡨ␠,U+1865 U+186D U+1868 U+0020
+mapper,middle,ᠤ,U+1824,ᠤ,U+1824,ᡥᡭ,U+1865 U+186D
+mapper,tail,ᠤ␠,U+1824 U+0020,ᠤ,U+1824,ᡥᡭ␠,U+1865 U+186D U+0020
+mapper,middle,ᠤ᠋,U+1824 U+180B,ᠤ᠋,U+1824 U+180B,ᡳ,U+1873
+mapper,tail,ᠤ᠋␠,U+1824 U+180B U+0020,ᠤ᠋,U+1824 U+180B,ᡳ␠,U+1873 U+0020
+mapper,tail,ᠤ᠌␠,U+1824 U+180C U+0020,ᠤ᠌,U+1824 U+180C,ᡥᡭ᠌␠,U+1865 U+186D U+180C U+0020
+mapper,middle,ᠤ᠎,U+1824 U+180E,ᠤ᠎,U+1824 U+180E,ᡥᡭ᠎,U+1865 U+186D U+180E
+mapper,tail,ᠤ᠎ᠠ␠,U+1824 U+180E U+1820 U+0020,ᠤ᠎ᠠ,U+1824 U+180E U+1820,ᡥᡭᡨ␠,U+1865 U+186D U+1868 U+0020
+mapper,tail,ᠤ᠎ᠡ␠,U+1824 U+180E U+1821 U+0020,ᠤ᠎ᠡ,U+1824 U+180E U+1821,ᡥᡭᡨ␠,U+1865 U+186D U+1868 U+0020
+mapper,middle,ᠥ,U+1825,ᠥ,U+1825,ᡥᡭᡦ,U+1865 U+186D U+1866
+mapper,tail,ᠥ␠,U+1825 U+0020,ᠥ,U+1825,ᡥᡭᡦ␠,U+1865 U+186D U+1866 U+0020
+mapper,middle,ᠥ᠋,U+1825 U+180B,ᠥ᠋,U+1825 U+180B,ᡳ,U+1873
+mapper,tail,ᠥ᠋␠,U+1825 U+180B U+0020,ᠥ᠋,U+1825 U+180B,ᡳ␠,U+1873 U+0020
+mapper,middle,ᠥ᠌,U+1825 U+180C,ᠥ᠌,U+1825 U+180C,ᡥᡭᡬ᠌,U+1865 U+186D U+186C U+180C
+mapper,tail,ᠥ᠌␠,U+1825 U+180C U+0020,ᠥ᠌,U+1825 U+180C,ᡥᡭᡬ᠌␠,U+1865 U+186D U+186C U+180C U+0020
+mapper,middle,ᠦ,U+1826,ᠦ,U+1826,ᡥᡭᡦ,U+1865 U+186D U+1866
+mapper,tail,ᠦ␠,U+1826 U+0020,ᠦ,U+1826,ᡥᡭᡦ␠,U+1865 U+186D U+1866 U+0020
+mapper,middle,ᠦ᠋,U+1826 U+180B,ᠦ᠋,U+1826 U+180B,ᡥᡳ,U+1865 U+1873
+mapper,tail,ᠦ᠋␠,U+1826 U+180B U+0020,ᠦ᠋,U+1826 U+180B,ᡥᡳ␠,U+1865 U+1873 U+0020
+mapper,middle,ᠦ᠌,U+1826 U+180C,ᠦ᠌,U+1826 U+180C,ᡥᡭᡬ᠌,U+1865 U+186D U+186C U+180C
+mapper,tail,ᠦ᠌␠,U+1826 U+180C U+0020,ᠦ᠌,U+1826 U+180C,ᡥᡭᡬ᠌␠,U+1865 U+186D U+186C U+180C U+0020
+mapper,middle,ᠧ,U+1827,ᠧ,U+1827,ᡥᢟᡦ,U+1865 U+189F U+1866
+mapper,tail,ᠧ␠,U+1827 U+0020,ᠧ,U+1827,ᡥᢟᡦ␠,U+1865 U+189F U+1866 U+0020
+mapper,middle,ᠨ,U+1828,ᠨ,U+1828,ᡯ,U+186F
+mapper,tail,ᠨ␠,U+1828 U+0020,ᠨ,U+1828,ᡯ␠,U+186F U+0020
+mapper,middle,ᠨ᠋,U+1828 U+180B,ᠨ᠋,U+1828 U+180B,ᡥ,U+1865
+mapper,tail,ᠨ᠋␠,U+1828 U+180B U+0020,ᠨ᠋,U+1828 U+180B,ᡥ␠,U+1865 U+0020
+mapper,middle,ᠨ᠎,U+1828 U+180E,ᠨ᠎,U+1828 U+180E,ᡯ᠎,U+186F U+180E
+mapper,tail,ᠨ᠎␠,U+1828 U+180E U+0020,ᠨ᠎,U+1828 U+180E,ᡯ᠎␠,U+186F U+180E U+0020
+mapper,tail,ᠨ᠎ᠠ␠,U+1828 U+180E U+1820 U+0020,ᠨ᠎ᠠ,U+1828 U+180E U+1820,ᡯᡨ␠,U+186F U+1868 U+0020
+mapper,tail,ᠨ᠎ᠡ␠,U+1828 U+180E U+1821 U+0020,ᠨ᠎ᠡ,U+1828 U+180E U+1821,ᡯᡨ␠,U+186F U+1868 U+0020
+mapper,middle,ᠨᠠ,U+1828 U+1820,ᠨᠠ,U+1828 U+1820,ᡯᡧ,U+186F U+1867
+mapper,tail,ᠨᠠ␠,U+1828 U+1820 U+0020,ᠨᠠ,U+1828 U+1820,ᡯᡧ␠,U+186F U+1867 U+0020
+mapper,middle,ᠨᠡ,U+1828 U+1821,ᠨᠡ,U+1828 U+1821,ᡯᡧ,U+186F U+1867
+mapper,tail,ᠨᠡ␠,U+1828 U+1821 U+0020,ᠨᠡ,U+1828 U+1821,ᡯᡧ␠,U+186F U+1867 U+0020
+mapper,middle,ᠨᠢ,U+1828 U+1822,ᠨᠢ,U+1828 U+1822,ᡯᡫ,U+186F U+186B
+mapper,tail,ᠨᠢ␠,U+1828 U+1822 U+0020,ᠨᠢ,U+1828 U+1822,ᡯᡫ␠,U+186F U+186B U+0020
+mapper,middle,ᠨᠣ,U+1828 U+1823,ᠨᠣ,U+1828 U+1823,ᡯᡳ,U+186F U+1873
+mapper,tail,ᠨᠣ␠,U+1828 U+1823 U+0020,ᠨᠣ,U+1828 U+1823,ᡯᡳ␠,U+186F U+1873 U+0020
+mapper,tail,ᠨᠣ᠋␠,U+1828 U+1823 U+180B U+0020,ᠨᠣ᠋,U+1828 U+1823 U+180B,ᡯᡭ␠,U+186F U+186D U+0020
+mapper,middle,ᠨᠣ᠎,U+1828 U+1823 U+180E,ᠨᠣ᠎,U+1828 U+1823 U+180E,ᡯᡭ᠎,U+186F U+186D U+180E
+mapper,tail,ᠨᠣ᠎ᠠ␠,U+1828 U+1823 U+180E U+1820 U+0020,ᠨᠣ᠎ᠠ,U+1828 U+1823 U+180E U+1820,ᡯᡳᡨ␠,U+186F U+1873 U+1868 U+0020
+mapper,tail,ᠨᠣ᠎ᠡ␠,U+1828 U+1823 U+180E U+1821 U+0020,ᠨᠣ᠎ᠡ,U+1828 U+1823 U+180E U+1821,ᡯᡳᡨ␠,U+186F U+1873 U+1868 U+0020
+mapper,middle,ᠨᠤ,U+1828 U+1824,ᠨᠤ,U+1828 U+1824,ᡯᡳ,U+186F U+1873
+mapper,tail,ᠨᠤ␠,U+1828 U+1824 U+0020,ᠨᠤ,U+1828 U+1824,ᡯᡳ␠,U+186F U+1873 U+0020
+mapper,tail,ᠨᠤ᠋␠,U+1828 U+1824 U+180B U+0020,ᠨᠤ᠋,U+1828 U+1824 U+180B,ᡯᡭ␠,U+186F U+186D U+0020
+mapper,middle,ᠨᠤ᠎,U+1828 U+1824 U+180E,ᠨᠤ᠎,U+1828 U+1824 U+180E,ᡯᡭ᠎,U+186F U+186D U+180E
+mapper,tail,ᠨᠤ᠎ᠠ␠,U+1828 U+1824 U+180E U+1820 U+0020,ᠨᠤ᠎ᠠ,U+1828 U+1824 U+180E U+1820,ᡯᡳᡨ␠,U+186F U+1873 U+1868 U+0020
+mapper,tail,ᠨᠤ᠎ᠡ␠,U+1828 U+1824 U+180E U+1821 U+0020,ᠨᠤ᠎ᠡ,U+1828 U+1824 U+180E U+1821,ᡯᡳᡨ␠,U+186F U+1873 U+1868 U+0020
+mapper,middle,ᠨᠥ,U+1828 U+1825,ᠨᠥ,U+1828 U+1825,ᡯᡳ,U+186F U+1873
+mapper,tail,ᠨᠥ␠,U+1828 U+1825 U+0020,ᠨᠥ,U+1828 U+1825,ᡯᡳ␠,U+186F U+1873 U+0020
+mapper,middle,ᠨᠥ᠋,U+1828 U+1825 U+180B,ᠨᠥ᠋,U+1828 U+1825 U+180B,ᡯᡭᡦ,U+186F U+186D U+1866
+mapper,tail,ᠨᠥ᠋␠,U+1828 U+1825 U+180B U+0020,ᠨᠥ᠋,U+1828 U+1825 U+180B,ᡯᡭᡦ␠,U+186F U+186D U+1866 U+0020
+mapper,middle,ᠨᠥ᠌,U+1828 U+1825 U+180C,ᠨᠥ᠌,U+1828 U+1825 U+180C,ᡯᡭᡬ᠌,U+186F U+186D U+186C U+180C
+mapper,middle,ᠨᠦ,U+1828 U+1826,ᠨᠦ,U+1828 U+1826,ᡯᡳ,U+186F U+1873
+mapper,tail,ᠨᠦ␠,U+1828 U+1826 U+0020,ᠨᠦ,U+1828 U+1826,ᡯᡳ␠,U+186F U+1873 U+0020
+mapper,middle,ᠨᠦ᠋,U+1828 U+1826 U+180B,ᠨᠦ᠋,U+1828 U+1826 U+180B,ᡯᡭᡦ,U+186F U+186D U+1866
+mapper,tail,ᠨᠦ᠋␠,U+1828 U+1826 U+180B U+0020,ᠨᠦ᠋,U+1828 U+1826 U+180B,ᡯᡭᡦ␠,U+186F U+186D U+1866 U+0020
+mapper,middle,ᠨᠦ᠌,U+1828 U+1826 U+180C,ᠨᠦ᠌,U+1828 U+1826 U+180C,ᡯᡭᡬ᠌,U+186F U+186D U+186C U+180C
+mapper,middle,ᠩ,U+1829,ᠩ,U+1829,ᡪᢊ,U+186A U+188A
+mapper,tail,ᠩ␠,U+1829 U+0020,ᠩ,U+1829,ᡪᢊ␠,U+186A U+188A U+0020
+mapper,middle,ᠪ,U+182A,ᠪ,U+182A,ᡳ,U+1873
+mapper,tail,ᠪ␠,U+182A U+0020,ᠪ,U+182A,ᡳ␠,U+1873 U+0020
+mapper,middle,ᠪᠠ,U+182A U+1820,ᠪᠠ,U+182A U+1820,ᡳᡪᡨ,U+1873 U+186A U+1868
+mapper,tail,ᠪᠠ␠,U+182A U+1820 U+0020,ᠪᠠ,U+182A U+1820,ᡳᡪᡨ␠,U+1873 U+186A U+1868 U+0020
+mapper,middle,ᠪᠡ,U+182A U+1821,ᠪᠡ,U+182A U+1821,ᡳᡪᡨ,U+1873 U+186A U+1868
+mapper,tail,ᠪᠡ␠,U+182A U+1821 U+0020,ᠪᠡ,U+182A U+1821,ᡳᡪᡨ␠,U+1873 U+186A U+1868 U+0020
+mapper,middle,ᠪᠢ,U+182A U+1822,ᠪᠢ,U+182A U+1822,ᡳᡬᡦ,U+1873 U+186C U+1866
+mapper,tail,ᠪᠢ␠,U+182A U+1822 U+0020,ᠪᠢ,U+182A U+1822,ᡳᡬᡦ␠,U+1873 U+186C U+1866 U+0020
+mapper,middle,ᠪᠣ,U+182A U+1823,ᠪᠣ,U+182A U+1823,ᡴᡭ,U+1874 U+186D
+mapper,tail,ᠪᠣ␠,U+182A U+1823 U+0020,ᠪᠣ,U+182A U+1823,ᡴᡭ␠,U+1874 U+186D U+0020
+mapper,tail,ᠪᠣ᠋␠,U+182A U+1823 U+180B U+0020,ᠪᠣ᠋,U+182A U+1823 U+180B,ᡴᡭ᠋␠,U+1874 U+186D U+180B U+0020
+mapper,middle,ᠪᠤ,U+182A U+1824,ᠪᠤ,U+182A U+1824,ᡴᡭ,U+1874 U+186D
+mapper,tail,ᠪᠤ␠,U+182A U+1824 U+0020,ᠪᠤ,U+182A U+1824,ᡴᡭ␠,U+1874 U+186D U+0020
+mapper,tail,ᠪᠤ᠋␠,U+182A U+1824 U+180B U+0020,ᠪᠤ᠋,U+182A U+1824 U+180B,ᡴᡭ᠋␠,U+1874 U+186D U+180B U+0020
+mapper,middle,ᠪᠥ,U+182A U+1825,ᠪᠥ,U+182A U+1825,ᡴᡭ,U+1874 U+186D
+mapper,tail,ᠪᠥ␠,U+182A U+1825 U+0020,ᠪᠥ,U+182A U+1825,ᡴᡭ␠,U+1874 U+186D U+0020
+mapper,middle,ᠪᠥ᠋,U+182A U+1825 U+180B,ᠪᠥ᠋,U+182A U+1825 U+180B,ᡴᡭᡦ,U+1874 U+186D U+1866
+mapper,tail,ᠪᠥ᠋␠,U+182A U+1825 U+180B U+0020,ᠪᠥ᠋,U+182A U+1825 U+180B,ᡴᡭᡦ␠,U+1874 U+186D U+1866 U+0020
+mapper,middle,ᠪᠦ,U+182A U+1826,ᠪᠦ,U+182A U+1826,ᡴᡭ,U+1874 U+186D
+mapper,tail,ᠪᠦ␠,U+182A U+1826 U+0020,ᠪᠦ,U+182A U+1826,ᡴᡭ␠,U+1874 U+186D U+0020
+mapper,middle,ᠪᠦ᠋,U+182A U+1826 U+180B,ᠪᠦ᠋,U+182A U+1826 U+180B,ᡴᡭᡦ,U+1874 U+186D U+1866
+mapper,tail,ᠪᠦ᠋␠,U+182A U+1826 U+180B U+0020,ᠪᠦ᠋,U+182A U+1826 U+180B,ᡴᡭᡦ␠,U+1874 U+186D U+1866 U+0020
+mapper,middle,ᠪᠧ,U+182A U+1827,ᠪᠧ,U+182A U+1827,ᡳᢟᡦ,U+1873 U+189F U+1866
+mapper,tail,ᠪᠧ␠,U+182A U+1827 U+0020,ᠪᠧ,U+182A U+1827,ᡳᢟᡦ␠,U+1873 U+189F U+1866 U+0020
+mapper,middle,ᠫ,U+182B,ᠫ,U+182B,ᡶ,U+1876
+mapper,tail,ᠫ␠,U+182B U+0020,ᠫ,U+182B,ᡶ␠,U+1876 U+0020
+mapper,middle,ᠫᠠ,U+182B U+1820,ᠫᠠ,U+182B U+1820,ᡶᡪᡨ,U+1876 U+186A U+1868
+mapper,tail,ᠫᠠ␠,U+182B U+1820 U+0020,ᠫᠠ,U+182B U+1820,ᡶᡪᡨ␠,U+1876 U+186A U+1868 U+0020
+mapper,middle,ᠫᠡ,U+182B U+1821,ᠫᠡ,U+182B U+1821,ᡶᡪᡨ,U+1876 U+186A U+1868
+mapper,tail,ᠫᠡ␠,U+182B U+1821 U+0020,ᠫᠡ,U+182B U+1821,ᡶᡪᡨ␠,U+1876 U+186A U+1868 U+0020
+mapper,middle,ᠫᠢ,U+182B U+1822,ᠫᠢ,U+182B U+1822,ᡶᡬᡦ,U+1876 U+186C U+1866
+mapper,tail,ᠫᠢ␠,U+182B U+1822 U+0020,ᠫᠢ,U+182B U+1822,ᡶᡬᡦ␠,U+1876 U+186C U+1866 U+0020
+mapper,middle,ᠫᠣ,U+182B U+1823,ᠫᠣ,U+182B U+1823,ᡷᡭ,U+1877 U+186D
+mapper,tail,ᠫᠣ␠,U+182B U+1823 U+0020,ᠫᠣ,U+182B U+1823,ᡷᡭ␠,U+1877 U+186D U+0020
+mapper,tail,ᠫᠣ᠋␠,U+182B U+1823 U+180B U+0020,ᠫᠣ᠋,U+182B U+1823 U+180B,ᡷᡭ᠋␠,U+1877 U+186D U+180B U+0020
+mapper,middle,ᠫᠤ,U+182B U+1824,ᠫᠤ,U+182B U+1824,ᡷᡭ,U+1877 U+186D
+mapper,tail,ᠫᠤ␠,U+182B U+1824 U+0020,ᠫᠤ,U+182B U+1824,ᡷᡭ␠,U+1877 U+186D U+0020
+mapper,tail,ᠫᠤ᠋␠,U+182B U+1824 U+180B U+0020,ᠫᠤ᠋,U+182B U+1824 U+180B,ᡷᡭ᠋␠,U+1877 U+186D U+180B U+0020
+mapper,middle,ᠫᠥ,U+182B U+1825,ᠫᠥ,U+182B U+1825,ᡷᡭ,U+1877 U+186D
+mapper,tail,ᠫᠥ␠,U+182B U+1825 U+0020,ᠫᠥ,U+182B U+1825,ᡷᡭ␠,U+1877 U+186D U+0020
+mapper,middle,ᠫᠥ᠋,U+182B U+1825 U+180B,ᠫᠥ᠋,U+182B U+1825 U+180B,ᡷᡭᡦ,U+1877 U+186D U+1866
+mapper,tail,ᠫᠥ᠋␠,U+182B U+1825 U+180B U+0020,ᠫᠥ᠋,U+182B U+1825 U+180B,ᡷᡭᡦ␠,U+1877 U+186D U+1866 U+0020
+mapper,middle,ᠫᠦ,U+182B U+1826,ᠫᠦ,U+182B U+1826,ᡷᡭ,U+1877 U+186D
+mapper,tail,ᠫᠦ␠,U+182B U+1826 U+0020,ᠫᠦ,U+182B U+1826,ᡷᡭ␠,U+1877 U+186D U+0020
+mapper,middle,ᠫᠦ᠋,U+182B U+1826 U+180B,ᠫᠦ᠋,U+182B U+1826 U+180B,ᡷᡭᡦ,U+1877 U+186D U+1866
+mapper,tail,ᠫᠦ᠋␠,U+182B U+1826 U+180B U+0020,ᠫᠦ᠋,U+182B U+1826 U+180B,ᡷᡭᡦ␠,U+1877 U+186D U+1866 U+0020
+mapper,middle,ᠫᠧ,U+182B U+1827,ᠫᠧ,U+182B U+1827,ᡶᢟᡦ,U+1876 U+189F U+1866
+mapper,tail,ᠫᠧ␠,U+182B U+1827 U+0020,ᠫᠧ,U+182B U+1827,ᡶᢟᡦ␠,U+1876 U+189F U+1866 U+0020
+chagh,middle,ᠬ,U+182C,ᠬ,U+182C,ᡸ,U+1878
+hundii,middle,ᠬ,U+182C,ᠬ,U+182C,ᡸ,U+1878
+saarmag,middle,ᠬ,U+182C,ᠬ,U+182C,ᡸ,U+1878
+mapper,tail,ᠬ␠,U+182C U+0020,ᠬ,U+182C,ᡸ␠,U+1878 U+0020
+mapper,tail,ᠬ᠌␠,U+182C U+180C U+0020,ᠬ᠌,U+182C U+180C,ᢊ᠌␠,U+188A U+180C U+0020
+mapper,middle,ᠬ᠍,U+182C U+180D,ᠬ᠍,U+182C U+180D,ᢊ᠍,U+188A U+180D
+mapper,tail,ᠬ᠍␠,U+182C U+180D U+0020,ᠬ᠍,U+182C U+180D,ᢊ᠍␠,U+188A U+180D U+0020
+chagh,middle,ᠬ᠎,U+182C U+180E,ᠬ᠎,U+182C U+180E,ᢊ᠎,U+188A U+180E
+hundii,middle,ᠬ᠎,U+182C U+180E,ᠬ᠎,U+182C U+180E,ᢊ᠎,U+188A U+180E
+saarmag,middle,ᠬ᠎,U+182C U+180E,ᠬ᠎,U+182C U+180E,ᢊ᠎,U+188A U+180E
+mapper,tail,ᠬ᠎ᠠ␠,U+182C U+180E U+1820 U+0020,ᠬ᠎ᠠ,U+182C U+180E U+1820,ᢊᡨ␠,U+188A U+1868 U+0020
+mapper,middle,ᠬᠡ,U+182C U+1821,ᠬᠡ,U+182C U+1821,ᢊᡪᡨ,U+188A U+186A U+1868
+mapper,tail,ᠬᠡ␠,U+182C U+1821 U+0020,ᠬᠡ,U+182C U+1821,ᢊᡪᡨ␠,U+188A U+186A U+1868 U+0020
+mapper,middle,ᠬᠢ,U+182C U+1822,ᠬᠢ,U+182C U+1822,ᢊᡬᡦ,U+188A U+186C U+1866
+mapper,tail,ᠬᠢ␠,U+182C U+1822 U+0020,ᠬᠢ,U+182C U+1822,ᢊᡬᡦ␠,U+188A U+186C U+1866 U+0020
+mapper,middle,ᠬᠣ,U+182C U+1823,ᠬᠣ,U+182C U+1823,ᡸᡳ,U+1878 U+1873
+mapper,tail,ᠬᠣ␠,U+182C U+1823 U+0020,ᠬᠣ,U+182C U+1823,ᡸᡳ␠,U+1878 U+1873 U+0020
+mapper,tail,ᠬᠣ᠋␠,U+182C U+1823 U+180B U+0020,ᠬᠣ᠋,U+182C U+1823 U+180B,ᡸᡭ␠,U+1878 U+186D U+0020
+mapper,middle,ᠬᠤ,U+182C U+1824,ᠬᠤ,U+182C U+1824,ᡸᡳ,U+1878 U+1873
+mapper,tail,ᠬᠤ␠,U+182C U+1824 U+0020,ᠬᠤ,U+182C U+1824,ᡸᡳ␠,U+1878 U+1873 U+0020
+mapper,tail,ᠬᠤ᠋␠,U+182C U+1824 U+180B U+0020,ᠬᠤ᠋,U+182C U+1824 U+180B,ᡸᡭ␠,U+1878 U+186D U+0020
+mapper,middle,ᠬᠥ,U+182C U+1825,ᠬᠥ,U+182C U+1825,ᢋᡭ,U+188B U+186D
+mapper,tail,ᠬᠥ␠,U+182C U+1825 U+0020,ᠬᠥ,U+182C U+1825,ᢋᡭ␠,U+188B U+186D U+0020
+mapper,middle,ᠬᠥ᠋,U+182C U+1825 U+180B,ᠬᠥ᠋,U+182C U+1825 U+180B,ᢋᡭᡦ,U+188B U+186D U+1866
+mapper,tail,ᠬᠥ᠋␠,U+182C U+1825 U+180B U+0020,ᠬᠥ᠋,U+182C U+1825 U+180B,ᢋᡭᡦ␠,U+188B U+186D U+1866 U+0020
+mapper,middle,ᠬᠥ᠌,U+182C U+1825 U+180C,ᠬᠥ᠌,U+182C U+1825 U+180C,ᢋᡭᡬ᠌,U+188B U+186D U+186C U+180C
+mapper,middle,ᠬᠦ,U+182C U+1826,ᠬᠦ,U+182C U+1826,ᢋᡭ,U+188B U+186D
+mapper,tail,ᠬᠦ␠,U+182C U+1826 U+0020,ᠬᠦ,U+182C U+1826,ᢋᡭ␠,U+188B U+186D U+0020
+mapper,middle,ᠬᠦ᠋,U+182C U+1826 U+180B,ᠬᠦ᠋,U+182C U+1826 U+180B,ᢋᡭᡦ,U+188B U+186D U+1866
+mapper,tail,ᠬᠦ᠋␠,U+182C U+1826 U+180B U+0020,ᠬᠦ᠋,U+182C U+1826 U+180B,ᢋᡭᡦ␠,U+188B U+186D U+1866 U+0020
+mapper,middle,ᠬᠦ᠌,U+182C U+1826 U+180C,ᠬᠦ᠌,U+182C U+1826 U+180C,ᢋᡭᡬ᠌,U+188B U+186D U+186C U+180C
+mapper,middle,ᠬᠧ,U+182C U+1827,ᠬᠧ,U+182C U+1827,ᢊᢟᡦ,U+188A U+189F U+1866
+mapper,tail,ᠬᠧ␠,U+182C U+1827 U+0020,ᠬᠧ,U+182C U+1827,ᢊᢟᡦ␠,U+188A U+189F U+1866 U+0020
+chagh,middle,ᠭ,U+182D,ᠭ,U+182D,ᢈ,U+1888
+hundii,middle,ᠭ,U+182D,ᠭ,U+182D,ᢈ,U+1888
+saarmag,middle,ᠭ,U+182D,ᠭ,U+182D,ᢈ,U+1888
+chagh,tail,ᠭ␠,U+182D U+0020,ᠭ,U+182D,ᢈ␠,U+1888 U+0020
+hundii,tail,ᠭ␠,U+182D U+0020,ᠭ,U+182D,ᢈ␠,U+1888 U+0020
+saarmag,tail,ᠭ␠,U+182D U+0020,ᠭ,U+182D,ᢈ␠,U+1888 U+0020
+mapper,tail,ᠭ᠌␠,U+182D U+180C U+0020,ᠭ᠌,U+182D U+180C,ᢊ᠌␠,U+188A U+180C U+0020
+mapper,middle,ᠭ᠍,U+182D U+180D,ᠭ᠍,U+182D U+180D,ᢊ᠍,U+188A U+180D
+mapper,tail,ᠭ᠍␠,U+182D U+180D U+0020,ᠭ᠍,U+182D U+180D,ᢊ᠍␠,U+188A U+180D U+0020
+chagh,middle,ᠭ᠎,U+182D U+180E,ᠭ᠎,U+182D U+180E,ᢊ᠎,U+188A U+180E
+hundii,middle,ᠭ᠎,U+182D U+180E,ᠭ᠎,U+182D U+180E,ᢊ᠎,U+188A U+180E
+saarmag,middle,ᠭ᠎,U+182D U+180E,ᠭ᠎,U+182D U+180E,ᢊ᠎,U+188A U+180E
+chagh,tail,ᠭ᠎␠,U+182D U+180E U+0020,ᠭ᠎,U+182D U+180E,ᢊ᠎␠,U+188A U+180E U+0020
+hundii,tail,ᠭ᠎␠,U+182D U+180E U+0020,ᠭ᠎,U+182D U+180E,ᢊ᠎␠,U+188A U+180E U+0020
+saarmag,tail,ᠭ᠎␠,U+182D U+180E U+0020,ᠭ᠎,U+182D U+180E,ᢊ᠎␠,U+188A U+180E U+0020
+mapper,tail,ᠭ᠎ᠠ␠,U+182D U+180E U+1820 U+0020,ᠭ᠎ᠠ,U+182D U+180E U+1820,ᢊᡨ␠,U+188A U+1868 U+0020
+mapper,middle,ᠭᠠ,U+182D U+1820,ᠭᠠ,U+182D U+1820,ᢈᡧ,U+1888 U+1867
+mapper,tail,ᠭᠠ␠,U+182D U+1820 U+0020,ᠭᠠ,U+182D U+1820,ᢈᡧ␠,U+1888 U+1867 U+0020
+mapper,middle,ᠭᠡ,U+182D U+1821,ᠭᠡ,U+182D U+1821,ᢊᡪᡨ,U+188A U+186A U+1868
+mapper,tail,ᠭᠡ␠,U+182D U+1821 U+0020,ᠭᠡ,U+182D U+1821,ᢊᡪᡨ␠,U+188A U+186A U+1868 U+0020
+mapper,middle,ᠭᠢ,U+182D U+1822,ᠭᠢ,U+182D U+1822,ᢊᡬᡦ,U+188A U+186C U+1866
+mapper,tail,ᠭᠢ␠,U+182D U+1822 U+0020,ᠭᠢ,U+182D U+1822,ᢊᡬᡦ␠,U+188A U+186C U+1866 U+0020
+mapper,middle,ᠭᠣ,U+182D U+1823,ᠭᠣ,U+182D U+1823,ᢈᡳ,U+1888 U+1873
+mapper,tail,ᠭᠣ␠,U+182D U+1823 U+0020,ᠭᠣ,U+182D U+1823,ᢈᡳ␠,U+1888 U+1873 U+0020
+mapper,tail,ᠭᠣ᠋␠,U+182D U+1823 U+180B U+0020,ᠭᠣ᠋,U+182D U+1823 U+180B,ᢈᡭ␠,U+1888 U+186D U+0020
+mapper,middle,ᠭᠤ,U+182D U+1824,ᠭᠤ,U+182D U+1824,ᢈᡳ,U+1888 U+1873
+mapper,tail,ᠭᠤ␠,U+182D U+1824 U+0020,ᠭᠤ,U+182D U+1824,ᢈᡳ␠,U+1888 U+1873 U+0020
+mapper,tail,ᠭᠤ᠋␠,U+182D U+1824 U+180B U+0020,ᠭᠤ᠋,U+182D U+1824 U+180B,ᢈᡭ␠,U+1888 U+186D U+0020
+mapper,middle,ᠭᠥ,U+182D U+1825,ᠭᠥ,U+182D U+1825,ᢋᡭ,U+188B U+186D
+mapper,tail,ᠭᠥ␠,U+182D U+1825 U+0020,ᠭᠥ,U+182D U+1825,ᢋᡭ␠,U+188B U+186D U+0020
+mapper,middle,ᠭᠥ᠋,U+182D U+1825 U+180B,ᠭᠥ᠋,U+182D U+1825 U+180B,ᢋᡭᡦ,U+188B U+186D U+1866
+mapper,tail,ᠭᠥ᠋␠,U+182D U+1825 U+180B U+0020,ᠭᠥ᠋,U+182D U+1825 U+180B,ᢋᡭᡦ␠,U+188B U+186D U+1866 U+0020
+mapper,middle,ᠭᠥ᠌,U+182D U+1825 U+180C,ᠭᠥ᠌,U+182D U+1825 U+180C,ᢋᡭᡬ᠌,U+188B U+186D U+186C U+180C
+mapper,middle,ᠭᠦ,U+182D U+1826,ᠭᠦ,U+182D U+1826,ᢋᡭ,U+188B U+186D
+mapper,tail,ᠭᠦ␠,U+182D U+1826 U+0020,ᠭᠦ,U+182D U+1826,ᢋᡭ␠,U+188B U+186D U+0020
+mapper,middle,ᠭᠦ᠋,U+182D U+1826 U+180B,ᠭᠦ᠋,U+182D U+1826 U+180B,ᢋᡭᡦ,U+188B U+186D U+1866
+mapper,tail,ᠭᠦ᠋␠,U+182D U+1826 U+180B U+0020,ᠭᠦ᠋,U+182D U+1826 U+180B,ᢋᡭᡦ␠,U+188B U+186D U+1866 U+0020
+mapper,middle,ᠭᠦ᠌,U+182D U+1826 U+180C,ᠭᠦ᠌,U+182D U+1826 U+180C,ᢋᡭᡬ᠌,U+188B U+186D U+186C U+180C
+mapper,middle,ᠭᠧ,U+182D U+1827,ᠭᠧ,U+182D U+1827,ᢊᢟᡦ,U+188A U+189F U+1866
+mapper,tail,ᠭᠧ␠,U+182D U+1827 U+0020,ᠭᠧ,U+182D U+1827,ᢊᢟᡦ␠,U+188A U+189F U+1866 U+0020
+mapper,middle,ᠮ,U+182E,ᠮ,U+182E,ᢌ,U+188C
+mapper,tail,ᠮ␠,U+182E U+0020,ᠮ,U+182E,ᢌ␠,U+188C U+0020
+mapper,middle,ᠮ᠎,U+182E U+180E,ᠮ᠎,U+182E U+180E,ᢌ᠎,U+188C U+180E
+mapper,tail,ᠮ᠎ᠠ␠,U+182E U+180E U+1820 U+0020,ᠮ᠎ᠠ,U+182E U+180E U+1820,ᢌᡨ␠,U+188C U+1868 U+0020
+mapper,tail,ᠮ᠎ᠡ␠,U+182E U+180E U+1821 U+0020,ᠮ᠎ᠡ,U+182E U+180E U+1821,ᢌᡨ␠,U+188C U+1868 U+0020
+mapper,middle,ᠯ,U+182F,ᠯ,U+182F,ᢏ,U+188F
+mapper,tail,ᠯ␠,U+182F U+0020,ᠯ,U+182F,ᢏ␠,U+188F U+0020
+mapper,middle,ᠯ᠎,U+182F U+180E,ᠯ᠎,U+182F U+180E,ᢏ,U+188F
+mapper,tail,ᠯ᠎␠,U+182F U+180E U+0020,ᠯ᠎,U+182F U+180E,ᢏ␠,U+188F U+0020
+mapper,tail,ᠯ᠎ᠠ␠,U+182F U+180E U+1820 U+0020,ᠯ᠎ᠠ,U+182F U+180E U+1820,ᢏᡨ␠,U+188F U+1868 U+0020
+mapper,tail,ᠯ᠎ᠡ␠,U+182F U+180E U+1821 U+0020,ᠯ᠎ᠡ,U+182F U+180E U+1821,ᢏᡨ␠,U+188F U+1868 U+0020
+mapper,middle,ᠰ,U+1830,ᠰ,U+1830,ᢔ,U+1894
+mapper,tail,ᠰ␠,U+1830 U+0020,ᠰ,U+1830,ᢔ␠,U+1894 U+0020
+mapper,middle,ᠰᠭ,U+1830 U+182D,ᠰᠭ,U+1830 U+182D,ᢔᢇ,U+1894 U+1887
+chagh,middle,ᠰᠭ᠎,U+1830 U+182D U+180E,ᠰᠭ᠎,U+1830 U+182D U+180E,ᢔᡬᡨ᠎,U+1894 U+186C U+1868 U+180E
+hundii,middle,ᠰᠭ᠎,U+1830 U+182D U+180E,ᠰᠭ᠎,U+1830 U+182D U+180E,ᢔᡬᡨ᠎,U+1894 U+186C U+1868 U+180E
+saarmag,middle,ᠰᠭ᠎,U+1830 U+182D U+180E,ᠰᠭ᠎,U+1830 U+182D U+180E,ᢔᡬᡨ᠎,U+1894 U+186C U+1868 U+180E
+mapper,tail,ᠰᠭ᠎ᠠ␠,U+1830 U+182D U+180E U+1820 U+0020,ᠰᠭ᠎ᠠ,U+1830 U+182D U+180E U+1820,ᢔᢉᡨ␠,U+1894 U+1889 U+1868 U+0020
+mapper,middle,ᠰᠭᠠ,U+1830 U+182D U+1820,ᠰᠭᠠ,U+1830 U+182D U+1820,ᢔᢉᡨ,U+1894 U+1889 U+1868
+mapper,tail,ᠰᠭᠠ␠,U+1830 U+182D U+1820 U+0020,ᠰᠭᠠ,U+1830 U+182D U+1820,ᢔᢉᡨ␠,U+1894 U+1889 U+1868 U+0020
+mapper,middle,ᠰᠭᠡ,U+1830 U+182D U+1821,ᠰᠭᠡ,U+1830 U+182D U+1821,ᢔᢊᡪᡨ,U+1894 U+188A U+186A U+1868
+mapper,tail,ᠰᠭᠡ␠,U+1830 U+182D U+1821 U+0020,ᠰᠭᠡ,U+1830 U+182D U+1821,ᢔᢊᡪᡨ␠,U+1894 U+188A U+186A U+1868 U+0020
+mapper,middle,ᠰᠭᠢ,U+1830 U+182D U+1822,ᠰᠭᠢ,U+1830 U+182D U+1822,ᢔᢊᡬᡦ,U+1894 U+188A U+186C U+1866
+mapper,tail,ᠰᠭᠢ␠,U+1830 U+182D U+1822 U+0020,ᠰᠭᠢ,U+1830 U+182D U+1822,ᢔᢊᡬᡦ␠,U+1894 U+188A U+186C U+1866 U+0020
+mapper,middle,ᠰᠭᠣ,U+1830 U+182D U+1823,ᠰᠭᠣ,U+1830 U+182D U+1823,ᢔᡱᡱᡳ,U+1894 U+1871 U+1871 U+1873
+mapper,tail,ᠰᠭᠣ␠,U+1830 U+182D U+1823 U+0020,ᠰᠭᠣ,U+1830 U+182D U+1823,ᢔᡱᡱᡳ␠,U+1894 U+1871 U+1871 U+1873 U+0020
+mapper,tail,ᠰᠭᠣ᠋␠,U+1830 U+182D U+1823 U+180B U+0020,ᠰᠭᠣ᠋,U+1830 U+182D U+1823 U+180B,ᢔᡱᡱᡭ␠,U+1894 U+1871 U+1871 U+186D U+0020
+mapper,middle,ᠰᠭᠤ,U+1830 U+182D U+1824,ᠰᠭᠤ,U+1830 U+182D U+1824,ᢔᡱᡱᡳ,U+1894 U+1871 U+1871 U+1873
+mapper,tail,ᠰᠭᠤ␠,U+1830 U+182D U+1824 U+0020,ᠰᠭᠤ,U+1830 U+182D U+1824,ᢔᡱᡱᡳ␠,U+1894 U+1871 U+1871 U+1873 U+0020
+mapper,tail,ᠰᠭᠤ᠋␠,U+1830 U+182D U+1824 U+180B U+0020,ᠰᠭᠤ᠋,U+1830 U+182D U+1824 U+180B,ᢔᡱᡱᡭ␠,U+1894 U+1871 U+1871 U+186D U+0020
+mapper,middle,ᠰᠭᠥ,U+1830 U+182D U+1825,ᠰᠭᠥ,U+1830 U+182D U+1825,ᢔᢋᡭ,U+1894 U+188B U+186D
+mapper,tail,ᠰᠭᠥ␠,U+1830 U+182D U+1825 U+0020,ᠰᠭᠥ,U+1830 U+182D U+1825,ᢔᢋᡭ␠,U+1894 U+188B U+186D U+0020
+mapper,middle,ᠰᠭᠥ᠌,U+1830 U+182D U+1825 U+180C,ᠰᠭᠥ᠌,U+1830 U+182D U+1825 U+180C,ᢔᢋᡭ᠌,U+1894 U+188B U+186D U+180C
+mapper,middle,ᠰᠭᠦ,U+1830 U+182D U+1826,ᠰᠭᠦ,U+1830 U+182D U+1826,ᢔᢋᡭ,U+1894 U+188B U+186D
+mapper,tail,ᠰᠭᠦ␠,U+1830 U+182D U+1826 U+0020,ᠰᠭᠦ,U+1830 U+182D U+1826,ᢔᢋᡭ␠,U+1894 U+188B U+186D U+0020
+mapper,middle,ᠰᠭᠦ᠌,U+1830 U+182D U+1826 U+180C,ᠰᠭᠦ᠌,U+1830 U+182D U+1826 U+180C,ᢔᢋᡭ᠌,U+1894 U+188B U+186D U+180C
+mapper,middle,ᠱ,U+1831,ᠱ,U+1831,ᢗ,U+1897
+mapper,tail,ᠱ␠,U+1831 U+0020,ᠱ,U+1831,ᢗ␠,U+1897 U+0020
+mapper,middle,ᠲ,U+1832,ᠲ,U+1832,ᢘ,U+1898
+mapper,tail,ᠲ␠,U+1832 U+0020,ᠲ,U+1832,ᢘ␠,U+1898 U+0020
+mapper,middle,ᠲ᠋,U+1832 U+180B,ᠲ᠋,U+1832 U+180B,ᢘ᠋,U+1898 U+180B
+mapper,tail,ᠲ᠋␠,U+1832 U+180B U+0020,ᠲ᠋,U+1832 U+180B,ᢘ᠋␠,U+1898 U+180B U+0020
+mapper,middle,ᠳ,U+1833,ᠳ,U+1833,ᢙ,U+1899
+mapper,tail,ᠳ␠,U+1833 U+0020,ᠳ,U+1833,ᢙ␠,U+1899 U+0020
+mapper,middle,ᠳ᠋,U+1833 U+180B,ᠳ᠋,U+1833 U+180B,ᢘ᠋,U+1898 U+180B
+mapper,tail,ᠳ᠋␠,U+1833 U+180B U+0020,ᠳ᠋,U+1833 U+180B,ᢘ᠋␠,U+1898 U+180B U+0020
+mapper,middle,ᠳ᠋ᠠ,U+1833 U+180B U+1820,ᠳ᠋ᠠ,U+1833 U+180B U+1820,ᢙᡧ,U+1899 U+1867
+mapper,tail,ᠳ᠋ᠠ␠,U+1833 U+180B U+1820 U+0020,ᠳ᠋ᠠ,U+1833 U+180B U+1820,ᢙᡧ␠,U+1899 U+1867 U+0020
+mapper,middle,ᠳ᠋ᠡ,U+1833 U+180B U+1821,ᠳ᠋ᠡ,U+1833 U+180B U+1821,ᢙᡧ,U+1899 U+1867
+mapper,tail,ᠳ᠋ᠡ␠,U+1833 U+180B U+1821 U+0020,ᠳ᠋ᠡ,U+1833 U+180B U+1821,ᢙᡧ␠,U+1899 U+1867 U+0020
+mapper,middle,ᠳ᠋ᠢ,U+1833 U+180B U+1822,ᠳ᠋ᠢ,U+1833 U+180B U+1822,ᢙᡫ,U+1899 U+186B
+mapper,tail,ᠳ᠋ᠢ␠,U+1833 U+180B U+1822 U+0020,ᠳ᠋ᠢ,U+1833 U+180B U+1822,ᢙᡫ␠,U+1899 U+186B U+0020
+mapper,middle,ᠳ᠋ᠣ,U+1833 U+180B U+1823,ᠳ᠋ᠣ,U+1833 U+180B U+1823,ᢙᡳ,U+1899 U+1873
+mapper,tail,ᠳ᠋ᠣ␠,U+1833 U+180B U+1823 U+0020,ᠳ᠋ᠣ,U+1833 U+180B U+1823,ᢙᡳ␠,U+1899 U+1873 U+0020
+mapper,middle,ᠳ᠋ᠤ,U+1833 U+180B U+1824,ᠳ᠋ᠤ,U+1833 U+180B U+1824,ᢙᡳ,U+1899 U+1873
+mapper,tail,ᠳ᠋ᠤ␠,U+1833 U+180B U+1824 U+0020,ᠳ᠋ᠤ,U+1833 U+180B U+1824,ᢙᡳ␠,U+1899 U+1873 U+0020
+mapper,middle,ᠳ᠋ᠥ,U+1833 U+180B U+1825,ᠳ᠋ᠥ,U+1833 U+180B U+1825,ᢙᡳ,U+1899 U+1873
+mapper,tail,ᠳ᠋ᠥ␠,U+1833 U+180B U+1825 U+0020,ᠳ᠋ᠥ,U+1833 U+180B U+1825,ᢙᡳ␠,U+1899 U+1873 U+0020
+mapper,middle,ᠳ᠋ᠦ,U+1833 U+180B U+1826,ᠳ᠋ᠦ,U+1833 U+180B U+1826,ᢙᡳ,U+1899 U+1873
+mapper,tail,ᠳ᠋ᠦ␠,U+1833 U+180B U+1826 U+0020,ᠳ᠋ᠦ,U+1833 U+180B U+1826,ᢙᡳ␠,U+1899 U+1873 U+0020
+mapper,middle,ᠳᠠ,U+1833 U+1820,ᠳᠠ,U+1833 U+1820,ᢘᡧ,U+1898 U+1867
+mapper,tail,ᠳᠠ␠,U+1833 U+1820 U+0020,ᠳᠠ,U+1833 U+1820,ᢘᡧ␠,U+1898 U+1867 U+0020
+mapper,middle,ᠳᠡ,U+1833 U+1821,ᠳᠡ,U+1833 U+1821,ᢘᡧ,U+1898 U+1867
+mapper,tail,ᠳᠡ␠,U+1833 U+1821 U+0020,ᠳᠡ,U+1833 U+1821,ᢘᡧ␠,U+1898 U+1867 U+0020
+mapper,middle,ᠳᠢ,U+1833 U+1822,ᠳᠢ,U+1833 U+1822,ᢘᡫ,U+1898 U+186B
+mapper,tail,ᠳᠢ␠,U+1833 U+1822 U+0020,ᠳᠢ,U+1833 U+1822,ᢘᡫ␠,U+1898 U+186B U+0020
+mapper,middle,ᠳᠣ,U+1833 U+1823,ᠳᠣ,U+1833 U+1823,ᢘᡳ,U+1898 U+1873
+mapper,tail,ᠳᠣ␠,U+1833 U+1823 U+0020,ᠳᠣ,U+1833 U+1823,ᢘᡳ␠,U+1898 U+1873 U+0020
+mapper,middle,ᠳᠤ,U+1833 U+1824,ᠳᠤ,U+1833 U+1824,ᢘᡳ,U+1898 U+1873
+mapper,tail,ᠳᠤ␠,U+1833 U+1824 U+0020,ᠳᠤ,U+1833 U+1824,ᢘᡳ␠,U+1898 U+1873 U+0020
+mapper,middle,ᠳᠥ,U+1833 U+1825,ᠳᠥ,U+1833 U+1825,ᢘᡳ,U+1898 U+1873
+mapper,tail,ᠳᠥ␠,U+1833 U+1825 U+0020,ᠳᠥ,U+1833 U+1825,ᢘᡳ␠,U+1898 U+1873 U+0020
+mapper,middle,ᠳᠥ᠋,U+1833 U+1825 U+180B,ᠳᠥ᠋,U+1833 U+1825 U+180B,ᢘᡭᡦ,U+1898 U+186D U+1866
+mapper,middle,ᠳᠥ᠌,U+1833 U+1825 U+180C,ᠳᠥ᠌,U+1833 U+1825 U+180C,ᢘᡭᡬ᠌,U+1898 U+186D U+186C U+180C
+mapper,middle,ᠳᠦ,U+1833 U+1826,ᠳᠦ,U+1833 U+1826,ᢘᡳ,U+1898 U+1873
+mapper,tail,ᠳᠦ␠,U+1833 U+1826 U+0020,ᠳᠦ,U+1833 U+1826,ᢘᡳ␠,U+1898 U+1873 U+0020
+mapper,middle,ᠳᠦ᠋,U+1833 U+1826 U+180B,ᠳᠦ᠋,U+1833 U+1826 U+180B,ᢘᡭᡦ,U+1898 U+186D U+1866
+mapper,middle,ᠳᠦ᠌,U+1833 U+1826 U+180C,ᠳᠦ᠌,U+1833 U+1826 U+180C,ᢘᡭᡬ᠌,U+1898 U+186D U+186C U+180C
+mapper,middle,ᠳᠭ,U+1833 U+182D,ᠳᠭ,U+1833 U+182D,ᢘᢇ,U+1898 U+1887
+chagh,middle,ᠳᠭ᠎,U+1833 U+182D U+180E,ᠳᠭ᠎,U+1833 U+182D U+180E,ᢘᡬᡨ᠎,U+1898 U+186C U+1868 U+180E
+hundii,middle,ᠳᠭ᠎,U+1833 U+182D U+180E,ᠳᠭ᠎,U+1833 U+182D U+180E,ᢘᡬᡨ᠎,U+1898 U+186C U+1868 U+180E
+saarmag,middle,ᠳᠭ᠎,U+1833 U+182D U+180E,ᠳᠭ᠎,U+1833 U+182D U+180E,ᢘᡬᡨ᠎,U+1898 U+186C U+1868 U+180E
+mapper,tail,ᠳᠭ᠎ᠠ␠,U+1833 U+182D U+180E U+1820 U+0020,ᠳᠭ᠎ᠠ,U+1833 U+182D U+180E U+1820,ᢘᢉᡨ␠,U+1898 U+1889 U+1868 U+0020
+mapper,middle,ᠳᠭᠠ,U+1833 U+182D U+1820,ᠳᠭᠠ,U+1833 U+182D U+1820,ᢘᢉᡨ,U+1898 U+1889 U+1868
+mapper,tail,ᠳᠭᠠ␠,U+1833 U+182D U+1820 U+0020,ᠳᠭᠠ,U+1833 U+182D U+1820,ᢘᢉᡨ␠,U+1898 U+1889 U+1868 U+0020
+mapper,middle,ᠳᠭᠡ,U+1833 U+182D U+1821,ᠳᠭᠡ,U+1833 U+182D U+1821,ᢘᢊᡪᡨ,U+1898 U+188A U+186A U+1868
+mapper,tail,ᠳᠭᠡ␠,U+1833 U+182D U+1821 U+0020,ᠳᠭᠡ,U+1833 U+182D U+1821,ᢘᢊᡪᡨ␠,U+1898 U+188A U+186A U+1868 U+0020
+mapper,middle,ᠳᠭᠢ,U+1833 U+182D U+1822,ᠳᠭᠢ,U+1833 U+182D U+1822,ᢘᢊᡬᡦ,U+1898 U+188A U+186C U+1866
+mapper,tail,ᠳᠭᠢ␠,U+1833 U+182D U+1822 U+0020,ᠳᠭᠢ,U+1833 U+182D U+1822,ᢘᢊᡬᡦ␠,U+1898 U+188A U+186C U+1866 U+0020
+mapper,middle,ᠳᠭᠣ,U+1833 U+182D U+1823,ᠳᠭᠣ,U+1833 U+182D U+1823,ᢘᡱᡱᡳ,U+1898 U+1871 U+1871 U+1873
+mapper,tail,ᠳᠭᠣ␠,U+1833 U+182D U+1823 U+0020,ᠳᠭᠣ,U+1833 U+182D U+1823,ᢘᡱᡱᡳ␠,U+1898 U+1871 U+1871 U+1873 U+0020
+mapper,tail,ᠳᠭᠣ᠋␠,U+1833 U+182D U+1823 U+180B U+0020,ᠳᠭᠣ᠋,U+1833 U+182D U+1823 U+180B,ᢘᡱᡱᡭ␠,U+1898 U+1871 U+1871 U+186D U+0020
+mapper,middle,ᠳᠭᠤ,U+1833 U+182D U+1824,ᠳᠭᠤ,U+1833 U+182D U+1824,ᢘᡱᡱᡳ,U+1898 U+1871 U+1871 U+1873
+mapper,tail,ᠳᠭᠤ␠,U+1833 U+182D U+1824 U+0020,ᠳᠭᠤ,U+1833 U+182D U+1824,ᢘᡱᡱᡳ␠,U+1898 U+1871 U+1871 U+1873 U+0020
+mapper,tail,ᠳᠭᠤ᠋␠,U+1833 U+182D U+1824 U+180B U+0020,ᠳᠭᠤ᠋,U+1833 U+182D U+1824 U+180B,ᢘᡱᡱᡭ␠,U+1898 U+1871 U+1871 U+186D U+0020
+mapper,middle,ᠳᠭᠥ,U+1833 U+182D U+1825,ᠳᠭᠥ,U+1833 U+182D U+1825,ᢘᢋᡭ,U+1898 U+188B U+186D
+mapper,tail,ᠳᠭᠥ␠,U+1833 U+182D U+1825 U+0020,ᠳᠭᠥ,U+1833 U+182D U+1825,ᢘᢋᡭ␠,U+1898 U+188B U+186D U+0020
+mapper,middle,ᠳᠭᠥ᠌,U+1833 U+182D U+1825 U+180C,ᠳᠭᠥ᠌,U+1833 U+182D U+1825 U+180C,ᢘᢋᡭ᠌,U+1898 U+188B U+186D U+180C
+mapper,middle,ᠳᠭᠦ,U+1833 U+182D U+1826,ᠳᠭᠦ,U+1833 U+182D U+1826,ᢘᢋᡭ,U+1898 U+188B U+186D
+mapper,tail,ᠳᠭᠦ␠,U+1833 U+182D U+1826 U+0020,ᠳᠭᠦ,U+1833 U+182D U+1826,ᢘᢋᡭ␠,U+1898 U+188B U+186D U+0020
+mapper,middle,ᠳᠭᠦ᠌,U+1833 U+182D U+1826 U+180C,ᠳᠭᠦ᠌,U+1833 U+182D U+1826 U+180C,ᢘᢋᡭ᠌,U+1898 U+188B U+186D U+180C
+mapper,middle,ᠴ,U+1834,ᠴ,U+1834,ᢚ,U+189A
+mapper,tail,ᠴ␠,U+1834 U+0020,ᠴ,U+1834,ᢚ␠,U+189A U+0020
+mapper,middle,ᠵ,U+1835,ᠵ,U+1835,ᡬ,U+186C
+mapper,tail,ᠵ␠,U+1835 U+0020,ᠵ,U+1835,ᡬ␠,U+186C U+0020
+mapper,middle,ᠶ,U+1836,ᠶ,U+1836,ᢜ,U+189C
+mapper,tail,ᠶ␠,U+1836 U+0020,ᠶ,U+1836,ᢜ␠,U+189C U+0020
+mapper,middle,ᠶ᠋,U+1836 U+180B,ᠶ᠋,U+1836 U+180B,ᢜ᠋,U+189C U+180B
+mapper,middle,ᠶ᠎,U+1836 U+180E,ᠶ᠎,U+1836 U+180E,ᢜ᠎,U+189C U+180E
+mapper,tail,ᠶ᠎ᠠ␠,U+1836 U+180E U+1820 U+0020,ᠶ᠎ᠠ,U+1836 U+180E U+1820,ᢜᡨ␠,U+189C U+1868 U+0020
+mapper,tail,ᠶ᠎ᠡ␠,U+1836 U+180E U+1821 U+0020,ᠶ᠎ᠡ,U+1836 U+180E U+1821,ᢜᡨ␠,U+189C U+1868 U+0020
+mapper,middle,ᠷ,U+1837,ᠷ,U+1837,ᢞ,U+189E
+mapper,tail,ᠷ␠,U+1837 U+0020,ᠷ,U+1837,ᢞ␠,U+189E U+0020
+mapper,middle,ᠷ᠎,U+1837 U+180E,ᠷ᠎,U+1837 U+180E,ᢞ᠎,U+189E U+180E
+mapper,tail,ᠷ᠎ᠠ␠,U+1837 U+180E U+1820 U+0020,ᠷ᠎ᠠ,U+1837 U+180E U+1820,ᢞᡨ␠,U+189E U+1868 U+0020
+mapper,tail,ᠷ᠎ᠡ␠,U+1837 U+180E U+1821 U+0020,ᠷ᠎ᠡ,U+1837 U+180E U+1821,ᢞᡨ␠,U+189E U+1868 U+0020
+mapper,middle,ᠸ,U+1838,ᠸ,U+1838,ᢟ,U+189F
+mapper,tail,ᠸ␠,U+1838 U+0020,ᠸ,U+1838,ᢟ␠,U+189F U+0020
+mapper,middle,ᠸ᠎,U+1838 U+180E,ᠸ᠎,U+1838 U+180E,ᢟ᠎,U+189F U+180E
+mapper,tail,ᠸ᠎ᠠ␠,U+1838 U+180E U+1820 U+0020,ᠸ᠎ᠠ,U+1838 U+180E U+1820,ᢟᡨ␠,U+189F U+1868 U+0020
+mapper,tail,ᠸ᠎ᠡ␠,U+1838 U+180E U+1821 U+0020,ᠸ᠎ᠡ,U+1838 U+180E U+1821,ᢟᡨ␠,U+189F U+1868 U+0020
+mapper,middle,ᠹ,U+1839,ᠹ,U+1839,ᢡ,U+18A1
+mapper,tail,ᠹ␠,U+1839 U+0020,ᠹ,U+1839,ᢡ␠,U+18A1 U+0020
+mapper,middle,ᠹᠠ,U+1839 U+1820,ᠹᠠ,U+1839 U+1820,ᢡᡪᡨ,U+18A1 U+186A U+1868
+mapper,tail,ᠹᠠ␠,U+1839 U+1820 U+0020,ᠹᠠ,U+1839 U+1820,ᢡᡪᡨ␠,U+18A1 U+186A U+1868 U+0020
+mapper,middle,ᠹᠡ,U+1839 U+1821,ᠹᠡ,U+1839 U+1821,ᢡᡪᡨ,U+18A1 U+186A U+1868
+mapper,tail,ᠹᠡ␠,U+1839 U+1821 U+0020,ᠹᠡ,U+1839 U+1821,ᢡᡪᡨ␠,U+18A1 U+186A U+1868 U+0020
+mapper,middle,ᠹᠢ,U+1839 U+1822,ᠹᠢ,U+1839 U+1822,ᢡᡬᡦ,U+18A1 U+186C U+1866
+mapper,tail,ᠹᠢ␠,U+1839 U+1822 U+0020,ᠹᠢ,U+1839 U+1822,ᢡᡬᡦ␠,U+18A1 U+186C U+1866 U+0020
+mapper,middle,ᠹᠣ,U+1839 U+1823,ᠹᠣ,U+1839 U+1823,ᢢᡭ,U+18A2 U+186D
+mapper,tail,ᠹᠣ␠,U+1839 U+1823 U+0020,ᠹᠣ,U+1839 U+1823,ᢢᡭ␠,U+18A2 U+186D U+0020
+mapper,tail,ᠹᠣ᠋␠,U+1839 U+1823 U+180B U+0020,ᠹᠣ᠋,U+1839 U+1823 U+180B,ᢢᡭ᠋␠,U+18A2 U+186D U+180B U+0020
+mapper,middle,ᠹᠤ,U+1839 U+1824,ᠹᠤ,U+1839 U+1824,ᢢᡭ,U+18A2 U+186D
+mapper,tail,ᠹᠤ␠,U+1839 U+1824 U+0020,ᠹᠤ,U+1839 U+1824,ᢢᡭ␠,U+18A2 U+186D U+0020
+mapper,tail,ᠹᠤ᠋␠,U+1839 U+1824 U+180B U+0020,ᠹᠤ᠋,U+1839 U+1824 U+180B,ᢢᡭ᠋␠,U+18A2 U+186D U+180B U+0020
+mapper,middle,ᠹᠥ,U+1839 U+1825,ᠹᠥ,U+1839 U+1825,ᢢᡭ,U+18A2 U+186D
+mapper,tail,ᠹᠥ␠,U+1839 U+1825 U+0020,ᠹᠥ,U+1839 U+1825,ᢢᡭ␠,U+18A2 U+186D U+0020
+mapper,middle,ᠹᠥ᠋,U+1839 U+1825 U+180B,ᠹᠥ᠋,U+1839 U+1825 U+180B,ᢢᡭᡦ,U+18A2 U+186D U+1866
+mapper,tail,ᠹᠥ᠋␠,U+1839 U+1825 U+180B U+0020,ᠹᠥ᠋,U+1839 U+1825 U+180B,ᢢᡭᡦ␠,U+18A2 U+186D U+1866 U+0020
+mapper,middle,ᠹᠦ,U+1839 U+1826,ᠹᠦ,U+1839 U+1826,ᢢᡭ,U+18A2 U+186D
+mapper,tail,ᠹᠦ␠,U+1839 U+1826 U+0020,ᠹᠦ,U+1839 U+1826,ᢢᡭ␠,U+18A2 U+186D U+0020
+mapper,middle,ᠹᠦ᠋,U+1839 U+1826 U+180B,ᠹᠦ᠋,U+1839 U+1826 U+180B,ᢢᡭᡦ,U+18A2 U+186D U+1866
+mapper,tail,ᠹᠦ᠋␠,U+1839 U+1826 U+180B U+0020,ᠹᠦ᠋,U+1839 U+1826 U+180B,ᢢᡭᡦ␠,U+18A2 U+186D U+1866 U+0020
+mapper,middle,ᠹᠧ,U+1839 U+1827,ᠹᠧ,U+1839 U+1827,ᢡᢟᡦ,U+18A1 U+189F U+1866
+mapper,tail,ᠹᠧ␠,U+1839 U+1827 U+0020,ᠹᠧ,U+1839 U+1827,ᢡᢟᡦ␠,U+18A1 U+189F U+1866 U+0020
+mapper,middle,ᠺ,U+183A,ᠺ,U+183A,ᢤ,U+18A4
+mapper,tail,ᠺ␠,U+183A U+0020,ᠺ,U+183A,ᢤ␠,U+18A4 U+0020
+mapper,middle,ᠺᠠ,U+183A U+1820,ᠺᠠ,U+183A U+1820,ᢤᡪᡨ,U+18A4 U+186A U+1868
+mapper,tail,ᠺᠠ␠,U+183A U+1820 U+0020,ᠺᠠ,U+183A U+1820,ᢤᡪᡨ␠,U+18A4 U+186A U+1868 U+0020
+mapper,middle,ᠺᠡ,U+183A U+1821,ᠺᠡ,U+183A U+1821,ᢤᡪᡨ,U+18A4 U+186A U+1868
+mapper,tail,ᠺᠡ␠,U+183A U+1821 U+0020,ᠺᠡ,U+183A U+1821,ᢤᡪᡨ␠,U+18A4 U+186A U+1868 U+0020
+mapper,middle,ᠺᠢ,U+183A U+1822,ᠺᠢ,U+183A U+1822,ᢤᡬᡦ,U+18A4 U+186C U+1866
+mapper,tail,ᠺᠢ␠,U+183A U+1822 U+0020,ᠺᠢ,U+183A U+1822,ᢤᡬᡦ␠,U+18A4 U+186C U+1866 U+0020
+mapper,middle,ᠺᠣ,U+183A U+1823,ᠺᠣ,U+183A U+1823,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠺᠣ␠,U+183A U+1823 U+0020,ᠺᠣ,U+183A U+1823,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠺᠤ,U+183A U+1824,ᠺᠤ,U+183A U+1824,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠺᠤ␠,U+183A U+1824 U+0020,ᠺᠤ,U+183A U+1824,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠺᠥ,U+183A U+1825,ᠺᠥ,U+183A U+1825,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠺᠥ␠,U+183A U+1825 U+0020,ᠺᠥ,U+183A U+1825,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠺᠥ᠋,U+183A U+1825 U+180B,ᠺᠥ᠋,U+183A U+1825 U+180B,ᢥᡭᡦ,U+18A5 U+186D U+1866
+mapper,middle,ᠺᠦ,U+183A U+1826,ᠺᠦ,U+183A U+1826,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠺᠦ␠,U+183A U+1826 U+0020,ᠺᠦ,U+183A U+1826,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠺᠦ᠋,U+183A U+1826 U+180B,ᠺᠦ᠋,U+183A U+1826 U+180B,ᢥᡭᡦ,U+18A5 U+186D U+1866
+mapper,middle,ᠺᠧ,U+183A U+1827,ᠺᠧ,U+183A U+1827,ᢤᢟᡦ,U+18A4 U+189F U+1866
+mapper,tail,ᠺᠧ␠,U+183A U+1827 U+0020,ᠺᠧ,U+183A U+1827,ᢤᢟᡦ␠,U+18A4 U+189F U+1866 U+0020
+mapper,middle,ᠻ,U+183B,ᠻ,U+183B,ᢤ,U+18A4
+mapper,tail,ᠻ␠,U+183B U+0020,ᠻ,U+183B,ᢤ␠,U+18A4 U+0020
+mapper,middle,ᠻᠠ,U+183B U+1820,ᠻᠠ,U+183B U+1820,ᢤᡪᡨ,U+18A4 U+186A U+1868
+mapper,tail,ᠻᠠ␠,U+183B U+1820 U+0020,ᠻᠠ,U+183B U+1820,ᢤᡪᡨ␠,U+18A4 U+186A U+1868 U+0020
+mapper,middle,ᠻᠡ,U+183B U+1821,ᠻᠡ,U+183B U+1821,ᢤᡪᡨ,U+18A4 U+186A U+1868
+mapper,tail,ᠻᠡ␠,U+183B U+1821 U+0020,ᠻᠡ,U+183B U+1821,ᢤᡪᡨ␠,U+18A4 U+186A U+1868 U+0020
+mapper,middle,ᠻᠢ,U+183B U+1822,ᠻᠢ,U+183B U+1822,ᢤᡬᡦ,U+18A4 U+186C U+1866
+mapper,tail,ᠻᠢ␠,U+183B U+1822 U+0020,ᠻᠢ,U+183B U+1822,ᢤᡬᡦ␠,U+18A4 U+186C U+1866 U+0020
+mapper,middle,ᠻᠣ,U+183B U+1823,ᠻᠣ,U+183B U+1823,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠻᠣ␠,U+183B U+1823 U+0020,ᠻᠣ,U+183B U+1823,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠻᠤ,U+183B U+1824,ᠻᠤ,U+183B U+1824,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠻᠤ␠,U+183B U+1824 U+0020,ᠻᠤ,U+183B U+1824,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠻᠥ,U+183B U+1825,ᠻᠥ,U+183B U+1825,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠻᠥ␠,U+183B U+1825 U+0020,ᠻᠥ,U+183B U+1825,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠻᠥ᠋,U+183B U+1825 U+180B,ᠻᠥ᠋,U+183B U+1825 U+180B,ᢥᡭᡦ,U+18A5 U+186D U+1866
+mapper,middle,ᠻᠦ,U+183B U+1826,ᠻᠦ,U+183B U+1826,ᢥᡭ,U+18A5 U+186D
+mapper,tail,ᠻᠦ␠,U+183B U+1826 U+0020,ᠻᠦ,U+183B U+1826,ᢥᡭ␠,U+18A5 U+186D U+0020
+mapper,middle,ᠻᠦ᠋,U+183B U+1826 U+180B,ᠻᠦ᠋,U+183B U+1826 U+180B,ᢥᡭᡦ,U+18A5 U+186D U+1866
+mapper,middle,ᠻᠧ,U+183B U+1827,ᠻᠧ,U+183B U+1827,ᢤᢟᡦ,U+18A4 U+189F U+1866
+mapper,tail,ᠻᠧ␠,U+183B U+1827 U+0020,ᠻᠧ,U+183B U+1827,ᢤᢟᡦ␠,U+18A4 U+189F U+1866 U+0020
+mapper,middle,ᠼ,U+183C,ᠼ,U+183C,ᢦ,U+18A6
+mapper,tail,ᠼ␠,U+183C U+0020,ᠼ,U+183C,ᢦ␠,U+18A6 U+0020
+mapper,middle,ᠽ,U+183D,ᠽ,U+183D,ᢧ,U+18A7
+mapper,tail,ᠽ␠,U+183D U+0020,ᠽ,U+183D,ᢧ␠,U+18A7 U+0020
+mapper,middle,ᠾ,U+183E,ᠾ,U+183E,ᡥᢨ,U+1865 U+18A8
+mapper,tail,ᠾ␠,U+183E U+0020,ᠾ,U+183E,ᡥᢨ␠,U+1865 U+18A8 U+0020
+mapper,middle,ᠿ,U+183F,ᠿ,U+183F,ᢪ,U+18AA
+mapper,tail,ᠿ␠,U+183F U+0020,ᠿ,U+183F,ᢪ␠,U+18AA U+0020
+mapper,middle, ,U+202F, ,U+202F,,
+mapper,tail, ␠,U+202F U+0020, ,U+202F,,
