@@ -1,0 +1,3 @@
+[submodule "vendor/eastmod_codeConverter_meco"]
+	path = vendor/eastmod_codeConverter_meco
+	url = https://github.com/zmongol/eastmod_codeConverter_meco.git

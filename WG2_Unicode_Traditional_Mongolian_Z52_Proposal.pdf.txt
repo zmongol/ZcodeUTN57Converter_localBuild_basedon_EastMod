@@ -1,0 +1,1587 @@
+ISO/IEC JTC1/SC2/WG2 / Unicode UTC Proposal
+
+                                ᢘᡪᡳᢔᡬᢋᡭᢑᡳᡪᡨ
+                            ᢥᡭᢙᡦ ᡫ ᡥᢞᢋᡭᡧ
+                        ᢌᡪᡪᡪᡪᡴᡭᡭᡧ ᡭᡧ
+
+                     Z52
+
+Title: Proposal for a Parallel, Element-Based Encoding Model for the Traditional Mongolian Script (Zcode /
+Z52)
+
+Author: Chuck Namujila, Lead Architect, Zcode Team (Chuck.Namujila@gmail.com )
+
+Zcode Team Members:
+
+ Chuck Namujila — Lead Architect
+
+ QiDeHua            — Founder of FangZheng 6.0
+
+ Zorigt             — All-round domain expert
+
+ Narisu             — NLP & Artificial Intelligence Specialist
+
+ ZrenNaima Harhatan — Font Specialist
+
+ Nomcin             — Web & Linguistics Specialist
+
+ Baatar             — Traditional Mongolian Linguistics Expert
+
+ Erhim              — IME Specialist
+
+ Agula              — IME Specialist
+
+ Alas               — IME Specialist
+
+Date: 2026-Jan-02
+
+Proposal Type: Technical / Encoding Model Extension
+
+Target Standard: ISO/IEC 10646 / Unicode Standard
+
+1. Proposal Summary
+
+This proposal requests the allocation of a parallel, element-based Unicode encoding model for the Traditional
+Mongolian script. This model is designed to coexist with the existing Mongolian block (U+1800 range) rather
+than replace it. It aims to resolve systemic architectural limitations regarding font-level dependency, non-
+deterministic rendering, and data ambiguity that have hindered the script's digital viability for over two decades.
+
+2. Script Identification
+
+     Script Name: Traditional Mongolian
+     ISO 15924 Code: Mong
+     Directionality: Vertical, top-to-bottom, left-to-right columns.
+     Current Unicode Range: U+1820 – U+1842 (Abstract Phonetic Model), U+180B – U+180F
+     Proposed Unicode Range: A new block, initially proposed as 52 code points (Z52), preferably
+
+         allocated within the Supplementary Multilingual Plane (SMP/Plane 1), subject to UTC repertoire
+         review and standardization.
+
+3. Background
+
+The Traditional Mongolian script, derived from Sogdian, is a complex cursive system where letters possess
+distinct isolate, initial, medial, and final forms. When encoded in Unicode circa 2000, scholarly disagreement
+led to a compromise: Unicode encoded only "abstract base letters," delegating the resolution of actual written
+forms to font-level shaping logic (OpenType). However, these written variants are not optional "styles"; they
+are fundamental orthographic requirements for literacy.
+
+In practice, font-level shaping logic has depended on implicit or explicit agreement among users, font
+developers, and scholarly communities regarding how abstract letters should be resolved into written forms.
+Such agreement has proven difficult to achieve and sustain consistently, particularly across regions, platforms,
+and generations. As a result, rendering behavior has remained fragmented and inconsistent.
+
+4. Problem Statement
+
+The current "Abstract Phonetic" architecture exhibits six systemic failures:
+
+    1. Font-Level Semantics: Fonts are forced to perform linguistic and grammatical interpretation,
+         effectively acting as the "standard" rather than the carrier of style.
+
+    2. Non-Deterministic Rendering: The same Unicode sequence renders differently across various fonts,
+         operating systems, and browsers.
+
+    3. Data Ambiguity: Stored text does not uniquely represent written meaning without the specific font
+         context.
+
+    4. Platform Dependency: High-fidelity rendering requires advanced OpenType support, which remains
+         inconsistently implemented on mobile and embedded devices.
+
+    5. Computational Unsuitability (Search/NLP): Ambiguous encoding degrades corpus quality, making
+         the script incompatible with modern search indexing, machine translation, and modern NLP pipelines.
+
+    6. Dependency on User Agreement: The correctness of font-level shaping relies on prior agreement
+         among users and font developers regarding grammatical interpretation and written form selection. In the
+         absence of consensus, fonts encode divergent assumptions, leading to incompatible renderings and
+         persistent fragmentation.
+
+5. Proposed Solution: The Element-Based Model
+
+We propose a secondary encoding model that explicitly represents written Mongolian forms. Rather than
+encoding abstract phonetic concepts, this model adopts a deterministic, element-based architecture that reflects
+how the script is actually written and read.
+
+The transition from the current model to the Zcode model follows three clear architectural steps
+
+Step 1 — Form-Based Encoding
+Instead of encoding 35 abstract phonetic letters, this model encodes the script according to its true orthographic
+structure—at the level of initial, medial, and final written forms. By aligning Unicode data with how Mongolian
+is actually written, it eliminates the hard dependency on font-specific behavior.
+Step 2 — Elemental Decomposition
+Rather than assigning separate code points to all 236 initial–medial–final variants, the model encodes 52
+fundamental structural elements. These standardized elements are combined deterministically to generate all
+236 normalized written variants. This approach improves searchability, stability, and data consistency—while
+staying within Unicode design principles.
+
+Step 3 — IME-Centered Composition
+Instead of relying on complex font shaping logic to determine written forms at render time, an IME-based
+workflow selects and composes the needed variants during input. This keeps the Unicode encoding stable while
+greatly reducing the implementation burden on fonts and rendering engines.
+
+Under Z52 architecture, correctness no longer depends on post hoc agreement between fonts or user
+conventions. Written forms are explicitly constructed at the moment of input using standardized elements,
+ensuring that identical Unicode sequences always yield identical visual outcomes. As a result, interoperability is
+achieved by design rather than by informal consensus—shifting correctness from “best-effort compatibility” to
+a technical guarantee.
+
+This element-based design allows Unicode to remain simple, deterministic, and stable, while relocating
+linguistic and grammatical intelligence to the input layer where it can be managed explicitly and transparently.
+
+6. Architectural Principles
+
+ Orthographic Reality: The Z52 model encodes the written form directly, ensuring that stored data
+    represents the script as it appears.
+
+ Separation of Concerns:
+         o Unicode: Provides stable, deterministic representation.
+         o Fonts: Limited to visual presentation (style/quality) without performing linguistic logic.
+         o Input Method Editors (IMEs): Relocates the "intelligence"—managing grammatical rules,
+             regional conventions, and scholarly disagreements—to the input layer.
+
+ Data Stability: Equivalent written forms map to identical Unicode sequences, ensuring reliable
+    normalization and cross-platform stability.
+
+ Agreement-Free Interoperability: The Z52 model eliminates reliance on user or font-level agreement
+    for correct rendering. Orthographic decisions are resolved deterministically during input, allowing
+    systems to interoperate without shared assumptions or negotiated conventions.
+
+Z52 design relocates structural complexity to a one-time preprocessing phase at the point of input, following
+a form-based, element-compositional, and IME-centered architecture. Through the assembly of Mongolian
+letters from modular Z52 elements during input, the system minimizes downstream complexity in font
+design, Unicode encoding, and text rendering. This approach reduces the overall cost and technical burden
+of developing, maintaining, and using the Traditional Mongolian script, thereby supporting wider
+participation and adoption, especially in mobile-first and emerging user communities.
+
+Input Method Editor          Current Design for Traditional Mongolian  Z52 Design
+Font                                              Mid-High                 High
+Unicode                                              High                  Low
+Input User (Writer)                                  High                  Low
+Output User (Reader)                                 High                  Low
+Development                                          High                  Low
+Maintenance                                          High                  Low
+User Agreement                                       High                  Low
+                                                     High                   Nil
+7. Mission Statement: Technical Preservation
+
+Digital fragility leads to social obsolescence. If a script cannot function smoothly on a smartphone—becoming
+difficult to input or search—it risks being abandoned by younger generations which is already happening.
+Zcode (Z52) is a preservation effort to ensure the Mongolian script remains relevant in the era of mobile
+computing and modern language technologies. By moving high-friction scholarly disagreements to the IME
+layer, we restore architectural clarity to Unicode and usability for end users.
+
+8. Technical Overview (Zcode / Z52)
+
+This section provides the technical basis for the three-step element-based architecture described in Section 5,
+demonstrating how an element inventory can deterministically generate all required written Mongolian forms.
+
+8.1 Technical Basis: From Abstract Letters to Deterministic Written Forms
+
+The Zcode model is derived from a historical and structural analysis of Mongolian letter construction. Under the
+existing Unicode architecture, Traditional Mongolian is represented primarily as abstract phonetic letters,
+while the selection of correct written forms is delegated to font shaping behavior.
+
+     Current Problematic Scope:
+         The existing Unicode model encodes 35 abstract phonetic letters (U+1820–U+1842), together with
+         five control characters—FVS1–4 and MVS (U+180B–U+180F)—which introduce non-orthographic
+         control mechanisms into the writing system.
+
+     Resulting Expansion:
+         Each abstract letter requires up to four positional forms (isolate, initial, medial, final), yielding
+         approximately 236 distinct written variants after normalization.
+
+     Zcode Resolution:
+         These written variants can be generated deterministically using an element-based inventory, removing
+         the need for abstract phonetic indirection and eliminating dependence on font-level semantic
+         interpretation.
+
+8.2 Deterministic Composition and Normative Ordering
+
+Z52 sequences follow a single normative ordering of atomic components. For each legacy written variant, the
+mapping defines exactly one preferred element sequence, preventing multiple encodings of the same written
+form.
+
+This provides:
+
+     deterministic rendering without font-specific shaping assumptions,
+     stable normalization behavior,
+     predictable searching and string comparison in plain-text systems.
+
+8.3 Element Inventory and Standardization Scope (Informative)
+
+While the initial Zcode design demonstrates completeness using an inventory of 52 atomic elements (Z52), the
+proposal’s primary contribution is the Zcode compositional architecture, which does not fundamentally
+depend on a fixed inventory of exactly 52 elements.
+
+In practice, established industry implementations—such as FangZheng 6.0—reflect a broader inventory (e.g.,
+83 commonly used forms/elements) derived from long-standing orthographic conventions. The Unicode
+technical review process may therefore evaluate whether the standardized element repertoire should remain at
+52 elements or adopt an extended set, with the aim of balancing structural minimality with real-world writing
+practice.
+
+Regardless of the final element count, the objective remains unchanged: to ensure written forms are encoded
+and produced deterministically, while reducing pressure on Unicode and font shaping systems and eliminating
+reliance on user-level agreement for correct rendering.
+
+9. Relationship to Existing Standard
+
+This model is non-disruptive. The existing Mongolian block (U+1800) remains valid for legacy data. The Z52
+model is intended for modern applications requiring data integrity and AI compatibility.
+
+10. Rendering and Implementation
+
+Rendering becomes straightforward. This eliminates the need for complex OpenType GSUB/GPOS features,
+ensuring that Mongolian text displays correctly even in simple environments like basic text editors or legacy
+browsers.
+
+Z52 avoids font-level OpenType advanced mechanisms such as:
+
+     Chained contextual substitutions (calt, ccmp, rlig)
+     Kerning and contextual positioning (kern, GPOS)
+     Single glyph substitutions (GSUB Single Substitution)
+     Multiple glyph substitutions (GSUB Multiple Substitution)
+     Ligature substitutions (liga, rlig)
+
+11. Backward Compatibility and Migration
+
+Migration is optional and driven by IME adoption. Users can choose to use Z52-compliant IMEs for new data
+creation while maintaining legacy text in its original format.
+
+12. Benefits to Unicode and ISO/IEC 10646
+
+     Restores Architectural Correctness: Aligning Mongolian with other deterministic scripts.
+     Eliminates Conflict: Removes the burden of linguistic interpretation from font developers.
+     Enables Global Search: Ensures reliable and consistent search behavior across all platforms.
+     Future-Proofing: Provides the clean, structured data required for AI and NLP.
+     Removes Consensus Dependency: Correct rendering no longer depends on reaching or maintaining
+
+         agreement among users, font vendors, or platforms, significantly reducing long-term fragmentation and
+         implementation risk.
+
+13. Conclusion
+
+The Z52 proposal offers a technically conservative, backward-compatible, and architecturally stable path
+forward. By decoupling linguistic logic from the encoding layer and placing it within the IME, we ensure the
+Traditional Mongolian script is no longer a disproportionate implementation burden for the Unicode ecosystem,
+but a vibrant, functioning part of the global digital landscape.
+14. Design Philosophy and Historical Precedent
+
+This proposal seeks to reduce the Mongolian script encoding to its most stable and irreducible graphetic
+elements. This approach aligns with long-established practices used in mechanical Mongolian typewriters,
+which were successfully employed for several decades prior to the widespread adoption of digital computing.
+
+In this model, Unicode remains responsible only for encoding fundamental script elements, while contextual
+composition, visual selection, and orthographic complexity are handled at the input-method level. Modern input
+methods—including rule-based and machine-assisted systems—are well suited to manage this complexity
+efficiently, without increasing the burden on fonts or the core encoding standard.
+
+By clearly separating encoding from input behavior, this approach aims to improve stability, interoperability,
+and long-term maintainability of Mongolian script support across platforms.
+Appendix 1: Z52 Zcode list
+
+Z52 proposal introduces a total of 52 new Unicode code points, each representing a distinct structural element
+used in the construction of Traditional Mongolian letters.
+
+No.   Section     ZCode Name                            ZCode English Name/           Temp
+                                                                                   Unicode in
+                                                        Character           Notes
+                                                                                      Font
+
+Core Stroke and Structural Components
+
+1 Core Stroke     titem ᢘᡬᢙᡬᢍ                           ᡥ          Crown           U+1865
+                                                                                   U+1866
+2 Core Stroke     odoi_suul ᡥᡭᢙᡭᡫ ᢔᡪᢋᡭᢐ                 ᡦ          Short tail      U+1867
+                                                                                   U+1868
+3 Core Stroke     orhich, ᡥᡭᢞᢊᡬᢚᡧ                       ᡧ          Tail
+                                                                                   U+186A
+4 Core Stroke     vrvgsilga_or_chachilga                ᡨ          Leash           U+186B
+                  ᡥᡭᢞᡭᡪᡪᢔᡬᢑᢉᡨ / ᢚᡪᢚᡭᢑᢉᡨ                                            U+186C
+                                                                                   U+186D
+5 Core Stroke     ac hvg ᡥᡪᢚᡭᢇ                          ᡪ          Tooth           U+186E
+
+6 Core Stroke     hvms ᢊᡬᢎᡭᢔᡳ                           ᡫ          Claw
+
+7 Core Stroke     si l bi ᢔᡬᢑᡳᡬᡦ                        ᡬ          Shin
+
+8 Core Stroke     ge de s ᢊᡪᢙᡪᢔᡳ                        ᡭ          Belly
+
+9 Core Stroke     nur uu ᡯᡬᢞᡭᡱᡱᡳ                        ᡮ          backbone
+
+Nasal Components
+
+10 N              n_titem ᢘᡭᢔᡭᢑᢙᡳ ᢘᡬᢙᡬᢍ                 ᡯ          Dotted_Crown    U+186F
+
+11 N              n_orhich ᢘᡭᢔᡭᢑᢙᡳ ᡥᡭᢞᢊᡬᢚᡧ              ᡰ          Dotted_tail     U+1870
+
+12 N              n_achvg ᢘᡭᢔᡭᢑᢙᡳ ᡥᡪᢚᡭᢇ                 ᡱ          Dotted_tooth    U+1871
+
+B / P Components  b_banbvr_egsilge ᡳᡪᡪᡪᡴᡭᢝ ᡥᡭᢞᡭᡪᡪᢔᡬᢑᢉᡨ  ᡲ          b final form    U+1872
+ 13 B             b_banbvr_baga ᡳᡪᡪᡪᡴᡭᢝ ᢘᡭᢑᡭᡱᡱᡪᡫ ᡳᡪᢉᡨ
+ 14 B                                                   ᡳ          b base / small  U+1873
+
+15 B              b_banbvr_ih ᡳᡪᡪᡪᡴᡭᢝ ᢘᡭᢑᡭᡱᡱᡪᡫ ᢜᡪᢊᡪᡨ    ᡴ          b base / big    U+1874
+16 P              p_chihi_egsilge ᡶᡪᡪᡴᡭᢝ ᡥᡭᢞᡭᡪᡪᢔᡬᢑᢉᡨ
+17 P              p_chihi_baga ᡶᡪᡪᡪᡴᡭᢝ ᢘᡭᢑᡭᡱᡱᡪᡫ ᡳᡪᢉᡨ    ᡵ          p final form    U+1875
+18 P              p_chihi_ih ᡶᡪᡪᡪᡴᡭᢝ ᢘᡭᢑᡭᡱᡱᡪᡫ ᢜᡪᢊᡪᡨ
+                                                        ᡶ          p base / small  U+1876
+
+                                                        ᡷ          p base/ big     U+1877
+
+H / G Components  h_hanhar ᡸᡪᡱᡱᡪᢞᡪᡪᡪᡫ ᢘᡭᢑᡭᡱᡱᡪᡫ          ᡸ          h base          U+1878
+ 19 H / G         agsilga ᡥᡪᡪᡪᢔᡬᢑᢉᡨ
+ 20 H / G         g_hanhar ᢘᡭᢔᡭᢑᢙᡳ ᡸᡪᡱᡱᡪᢞᡪᡪᡪᡫ ᢘᡭᢑᡭᡱᡱᡪᡫ  ᢇ          h final         U+1887
+ 21 H / G         dvsaltai_agsilga ᢘᡭᢔᡭᢑᢙᡳ ᡥᡪᡪᡪᢔᡬᢑᢉᡨ
+ 22 H / G         hinhir ᢊᡬᡪᢊᢋᡭᢝ                        ᢈ          g base          U+1888
+ 23 H / G         hunhur ᢋᡭᡬᡪᢊᢋᡭᢝ
+ 24 H / G                                               ᢉ          g final alternate U+1889
+
+                                                        ᢊ          he/ge base small U+188A
+
+                                                        ᢋ          he/ge base big  U+188B
+
+M Components      m_titem ᢊᡪᢛᡬᢊᡪᢙᡳ ᢘᡬᢙᡬᢍ                ᢌ          PonyTail_base   U+188C
+ 25 M
+26 M               m_hurbelge ᢊᡪᢛᡬᢊᡪᢙᡳ ᡥᡭᢞᢊᡬᢚᡧ                   ᢍ  PonyTail_final U+188D
+27 M               m_achvg ᢊᡪᢛᡬᢊᡪᢙᡳ ᡥᡪᢚᡭᢇ
+                                                                 ᢎ  PonyTail_medial U+188E
+
+L Components       l_titem ᡥᡳᡪᢞᢙᡳ ᢘᡬᢙᡬᢍ                          ᢏ  Horn_base     U+188F
+ 28 L              l_hurbelge ᡥᢞᢙᡪᢊᡪᢝ ᢔᡪᢋᡭᢐ                                       U+1890
+ 29 L              l_achvg ᡥᡳᡪᢝ ᡥᡪᢚᡭᢇ                            ᢐ  Horn final    U+1891
+ 30 L
+                                                                 ᢑ  Horn medial
+
+S / X Components   s_agshilga ᡸᡭᢔᡬᡱᡱᡭᢑᢛᡬᡧ ᢔᡪᢋᡭᢐ                  ᢓ  s final       U+1893
+ 31 S / X          s_sechig ᡬᡪᡳᡪᢛᡫ                                                U+1894
+ 32 S / X          x_agshilga ᢘᡭᢔᡭᢑᢙᡳ ᡸᡭᢔᡬᡱᡱᡭᢑᢛᡬᡧ ᢔᡪᢋᡭᢐ          ᢔ  s base        U+1896
+ 33 S / X          x_sechig ᢘᡭᢔᡭᢑᢙᡳ ᡬᡪᡳᡪᢛᡫ                                        U+1897
+ 34 S / X                                                        ᢖ  x final
+
+                                                                 ᢗ  x base
+
+T / D Components   t_senj ᢘᡭᡴᡭᡱᡱᡭᢝ ᢘᡭᢑᡭᡱᡱᡪᡫ                      ᢘ  t base        U+1898
+ 35 T / D          d_senj ᢔᡪᡪᢛᡬᢙᡳ ᢔᡬᢑᡲ                                            U+1899
+ 36 T / D                                                        ᢙ  d base
+
+Affricates / Approximants（塞擦音 / 近音）
+
+37 Affricates /    q_acha ᡥᡪᢚᡧ                                   ᢚ  q / ch base   U+189A
+                                                                                  U+189B
+     Approximants  j_bosoo_silbi ᡴᡭᢔᡭᢉᡨ ᢔᡬᢑᡳᡬᡦ                   ᢛ  j base        U+189C
+38 Affricates /
+
+     Approximants  y_erteger_silbi ᡥᢞᢙᡪᢊᡪᢝ ᢔᡬᢑᡳᡬᡦ                ᢜ  y base
+39 Affricates /
+
+     Approximants  r_odoi_suul ᡥᢞᡳᡪᢊᡪᢝ ᢔᡪᢋᡭᢐ                     ᢝ  r final       U+189D
+40 Affricates /
+
+     Approximants  r_erbgeljin_silbi ᡥᢞᡳᡪᢊᡪᢑᢛᡫ ᢔᡬᢑᡳᡬᡦ            ᢞ  r base        U+189E
+41 Affricates /
+
+     Approximants  w_gohtai_silbi ᢈᡭᡪᡪᡪᢙᡳ ᢔᡬᢑᡳᡬᡦ                 ᢟ  w base        U+189F
+42 Affricates /
+
+Approximants
+
+Loan / Extended Letters                                          ᢠ  f final       U+18A0
+ 43 Loan / Extended f_chihi_egsilge ᢘᡭᢔᡭᢑᢙᡳ ᡳᡪᡪᡪᡴᡭᢝ ᡥᡭᢞᡭᡪᡪᢔᡬᢑᢉᡨ                   U+18A1
+ 44 Loan / Extended f_chihi_baga ᢘᡭᢔᡭᢑᢙᡳ ᡳᡪᡪᡪᡴᡭᢝ ᡳᡪᢉᡨ            ᢡ  f base small  U+18A2
+ 45 Loan / Extended f_chihi_ih ᢘᡭᢔᡭᢑᢙᡳ ᡳᡪᡪᡪᡴᡭᢝ ᢜᡪᢊᡪᡨ                              U+18A3
+ 46 Loan / Extended k_egsilge ᡥᢞᡳᡪᢊᡪᡫ ᡥᡭᢞᡭᡪᡪᢔᡬᢑᢉᡨ                ᢢ  f base big    U+18A4
+ 47 Loan / Extended k_baga ᡥᢞᡳᡪᢊᡪᢝ ᡳᡪᡪᡪᡴᡭᢝ ᡳᡪᢉᡨ                                   U+18A5
+ 48 Loan / Extended k_ih ᡥᢞᡳᡪᢊᡪᢝ ᡳᡪᡪᡪᡴᡭᢝ ᢜᡪᢊᡪᡨ                   ᢣ  k final       U+18A6
+ 49 Loan / Extended c_acha ᢔᡪᡪᢛᡬᢙᡳ ᡥᡪᢚᡧ                                           U+18A7
+ 50 Loan / Extended z_acha ᢈᡭᡪᡪᡪᢙᡳ ᡥᡪᢚᡧ                          ᢤ  k base small
+                                                                                  U+18A8
+                                                                 ᢥ  k base big    U+18AA
+
+                                                                 ᢦ  ts / c base
+
+                                                                 ᢧ  z base
+
+Galig Extensions   galig_tvvrai ᢘᡭᡱᡱᡭᢞᡪᡫ ᢘᡭᢑᡭᡱᡱᡪᡫ                ᢨ  Galig zhi
+ 51 Galig
+
+52 Galig           galig_r_malgai ᡯᡭᢎᡳ ᢘᡭᢑᡭᡱᡱᡪᡫ                  ᢪ  Galig Jhi
+
+Zcode Naming combination is here: https://zvvnmod.com/#/article?id=67da7a649c0c1500019fbb28
+Related Mongolian script training is here: https://www.youtube.com/watch?v=lnePiQa_WT8
+
+                                                         https://www.youtube.com/watch?v=eAvWO3Mm5aM
+Appendix 2: Mapping table from Existing Unicode to Zcode Proposal
+
+Mapping tables from legacy Mongolian Unicode Standard to Zcode Composition
+
+No Unicode Letter Variant     Position       Zcode                   Zcode Component              Temp
+         Standard Group                  Composition                        Names                Unicode
+          (As-Is)             Isolate_0                                                          in Font
+                              Isolate_1     (To-Be)                titem + orhich
+— Vowels（元音）- Letter A        Isolate_2       ᡥ+ᡧ                                                U+1865
+                              Initial_0                            titem +                       +
+1 U+1820 A              A-1   Initial_1       ᡥ+ᡨ                  vrvgsilga_or_chachilga        U+1867
+                              Medial_0                             vrvgsilga_or_chachilga        U+1865
++ FVS3                        Medial_1          ᡨ                  titem + achvg                 +
+                                              ᡥ+ᡪ                                                U+1868
+2 U+1820 A              A-2   Final_0                              titem                         U+1868
+                              Final_1           ᡥ                  achvg
++ FVS1                        Final_2            ᡪ                 achvg + achvg                 U+1865
+                              Isolate_0        ᡪ+ᡪ                 ( us ed f or 2nd hal f        +
+3 U+1820 A              A-3   Isolate_1                            per s onal /                  U+186A
+                              Initial_0         ᡧ                  mount ai n na mes ,           U+1865
++ FVS2                        Initial_1       ᡪ+ᡨ                  ᡳᡪᢙᡭᡪᡪᡱᡱᡭᢑᡧ ᠂ ᡥᡪᢑᢙᡪᡪᡪᡱᡱᡭᢑᡧ ᡖ
+                              Medial_0                             orhich                        U+186A
+4 U+1820 A              A-4   Final_0           ᡨ                  achvg +                       U+186A
+                              Final_1         ᡥ+ᡨ                  vrvgsilga_or_chachilga        +
+5 U+1820 A              A-5                                        vrvgsilga_or_chachilga        U+186A
+                                                ᡨ
++ FVS1                                          ᡥ                  titem +                       U+1867
+                                              ᡥ+ᡪ                  vrvgsilga_or_chachilga
+6 U+1820 A              A-6                                        vrvgsilga_or_chachilga        U+186A
+                                                 ᡪ                 titem                         +
+7 U+1820 A              A-7                     ᡧ                  titem + achvg                 U+1868
+                                                ᡨ                                                U+1868
++ FVS1                                                             achvg
+                                                                   orhich                        U+1865
+8 U+ 1820 A             A-8                                        vrvgsilga_or_chachilga        +
+                                                                                                 U+1868
++FVS2                                                                                            U+1868
+
+9 U + 1820 A            A-9                                                                      U+1865
+
++ FVS1                                                                                           U+1865
+                                                                                                 +
+10 U+1820 A             A-10                                                                     U+186A
+                                                                                                 U+186A
+— Vowels（元音）- Letter E                                                                           U+1867
+
+11 1821    E            E-1                                                                      U+1868
+
++ FVS2
+
+12 1821    E            E-1
+
++ FVS1
+
+13 1821 +  E            E-2
+
+NIRUGU
+
+14 1821 +  E            E-3
+
+FVS1 +
+
+NIRUGU
+
+15 U+1821 E             E-4
+
+16 U + 1821 E           E-6
+
++FVS2
+
+17 U + 1821 E           E-7
+
++ FVS
+18 MVS +      E               E-8  Final_2    ᡨ     vrvgsilga_or_chachilga U+1868
+
+U+1821
+
+— Vowels（元音）- Letter I
+
+19 U+1822 I                   I-1  Isolate_0  ᡥ +ᡫ  titem + hvms         U+1865
+
++FVS3                                                                    +
+
+20 U+1822 I                   I-2  Isolate_1  ᡫ     hvms                 U+186B
+                                                                         U+186B
+
++FVS1
+
+21 U+ 1822 I                  I-3  Isolate_2  Nil   Not exist in Traditional Nil
+
+        +FVS2                                       Mongolian Scrip
+22 U+1822 + I
+                              I-4  Initial_0  ᡥ+ᡬ   titem + silbi        U+1865
+        ［FVS2］                                                           +
+        + NIRUGU              I-5  Initial_1  ᡬ     silbi                U+186C
+23 U+1822 + I
+                                                                         U+186C
+
+FVS1 +
+
+NIRUGU
+
+24 NIRUGU + I                 I-6  Medial_0   ᡬ     silbi                U+186C
+
+1822 +
+
+FVS3 +
+
+NIRUGU
+
+25 NIRUGU + I                 I-7  Medial_1   ᡬ+ᡬ   silbi + silbi        U+186C
+
+1822 +                                                                   +
+
+FVS2 +                                                                   U+186C
+
+NIRUGU
+
+26 NIRUGU + I                 I-8  Medial_2   ᡪ+ᡬ   achvg + silbi        U+186A
+
+1822 +                                                                   +
+
+FVS1 +                                                                   U+186C
+
+        NIRUGU                I-9  Final_0    ᡫ     hvms                 U+186B
+27 NIRUGU + I
+
+        U+1822                I-10 Final_1    ᡬ+ᡦ   silbi + Odoi_suul    U+186C
+28 U+1822 I
+
+(this                                               ( ᡳᡬᡦ = ᡳ + ᡬ + ᡦ )  +
+scenario                                                                 U+1866
+
+does not
+
+exist in
+
+Unicode
+
+standard, it
+
+was
+
+covered in
+
+Opentype
+
+by Font.)
+
+— Vowels（元音）- Letter O/U
+
+ Unification – The vowels O and U are unified into a single letter group, as their written forms are
+
+same in Traditional Mongolian script. Unicode encoding represents orthographic form rather than
+
+phonetic variation, and therefore does not distinguish between different vowel sounds when the
+
+glyph structure is the same.
+
+29/ U+1823 / O/U O-1               Isolate_0  ᡥ+ᡭ   titem + gedes        U+1865
+
+30 U+1824                                                                +
+
+31/ U+1823    O/U O-2              Isolate_1  ᡳ     b_banbvr_baga        U+186D
+                                                                         U+1873
+
+32 + FVS1
+/
+
+U+1824
+
++ FVS1
+
+33/ U+1823  O/U O-3               Isolate_2  Nil  Not exist in Traditional Nil
+
+34 + FVS1                                         Mongolian Scrip
+
+/
+
+U+1824
+
+        + FVS2                    Initial_0  ᡥ+ᡭ  titem + gedes        U+1865
+35/ U+1823 / O/U O-2
+
+36 U+1824                                                              +
+
+37/ U+1823 / O/U O-2              Initial_1  ᡭ    gedes                U+186D
+                                                                       U+186D
+
+38 U+1824
+
+39/ U+1823 / O/U O-3              Medial_0   ᡭ    gedes                U+186D
+
+40 U+1824
+
+41/ U+1823 / O/U O-4              Medial_1   ᡪ+ᡭ  achvg + gedes        U+186A
+
+42 U+1824                                                              +
+
+43/ U+1823 / O/U O-5              Final_0    ᡳ    b_banbvr_baga        U+186D
+                                                                       U+1873
+
+44 U+1824                         Final_1    ᡭ    gedes                U+186D
+45/ U+1823 / O/U O-6
+
+45 U+1824
+
+— Vowels（元音）- Letter OE/UE
+
+ Unification – The vowels OE and UE are unified into a single letter group, as their written forms are
+
+same in Traditional Mongolian script. Unicode encoding represents orthographic form rather than
+
+phonetic variation, and therefore does not distinguish between different vowel sounds when the
+
+    glyph structure is the same.  Isolate_0 ᡥ + ᡭ + ᡦ titem + gedes +  U+1865
+46/ U+1825 / OE/UE U-1
+
+47 U+1826                                         odoi_suul            +
+
+                                                                       U+186D
+
+                                                                       +
+
+                                                                       U+1866
+
+48/ U+1825  OE/UE U-2             Isolate_1  ᡥ+ᡳ  titem + b_banbvr_baga U+1865
+
+49 + FVS1                                                              +
+
+/ U+1826                                                               U+1873
+
++ FVS1
+
+50/ U+1825  OE/UE U-3             Isolate_2  ᡳ    b_banbvr_baga        U+1873
+
+51 + FVS2
+
+/
+
+U+1826
+
++ FVS2
+
+52/ U+1825  OE/UE U-4             Isolate_3  Nil  Not exist in Traditional Nil
+
+53 + FVS3                                         Mongolian Scrip
+
+/
+
+U+1826
+
+        + FVS3                    Initial_0  ᡥ + ᡭ + ᡬ titem + gedes + silbi U+1865
+54/ U+1825 + OE/UE U-5
+
+55 FVS2 +                                                              +
+
+NIRUGU                                                                 U+186D
+
+/                                                                      +
+
+U+1826 +                                                               U+186C
+FVS2 +
+
+        NIRUGU                       Initial_1  ᡭ        gedes              U+186D
+56/ U+1825 + OE/UE U-6
+
+57 FVS1 +
+
+NIRUGU
+
+/
+
+U+1826 +
+
+FVS1 +
+
+NIRUGU
+
+58/ U+1825 / OE/UE U-7               Medial_0   ᡭ        gedes              U+186D
+
+59 U+1826
+
+60/ U+1825 / OE/UE U-8               Medial_1   ᡭ+ᡬ      gedes + silbi      U+186D
+
+61 U+1826                                                                   +
+
+62/ U+1825 / OE/UE U-9               Medial_2   ᡪ+ᡭ+ᡬ                                   U+186C
+                                                         achvg + gedes + silbi U+186A
+
+63 U+1826                                                                   +
+
+                                                                            U+186D
+
+                                                                            +
+
+64/ U+1825 / OE/UE U-6               Final_0    ᡳ        b_banbvr_baga      U+186C
+                                                                            U+1873
+
+65 U+1826                            Final_1    ᡭ        gedes              U+186D
+66/ U+1825 / OE/UE U-7
+
+67 U+1826                            Final_2    ᡭ+ᡦ      gedes + Odoi_suul  U+186D
+68/ U+1825 / OE/UE U-8
+
+69 U+1826                                                                   +
+
+                                                                            U+1866
+
+Vowels EE / Consonant WA — Unified Letter Group (EE/WA)
+
+ Vowel EE (a relatively recent addition, introduced primarily after the 1990s and likely influenced by
+
+the Cyrillic letter Е (etc.. Европа) through Russian linguistic contact through Mongolia) and the
+
+consonant WA are unified into a single letter group. This is because their written forms are identical
+
+in Traditional Mongolian script. In accordance with Unicode principles, which encode orthographic
+
+form rather than phonetic distinction, no separate characters are assigned when multiple sounds
+
+    share the same glyph structure.  Isolate    ᢟ        w_gohtai_silbi     U+189F
+70/ U+1827 / EE / W-1
+
+71 U+1838 WA                         Initial_0  ᢟ        w_gohtai_silbi     U+189F
+72/ U+1827 / EE / W-2
+
+73 U+1838 WA
+
+74/ U+1827 / EE / W-3 Medial_0                  ᢟ        w_gohtai_silbi     U+189F
+
+75 U+1838 WA
+
+76/ U+1827 / EE / W-4 Final_0                   ᢟ+ᡦ      w_gohtai_silbi +   U+189F
+
+77 U+1838 WA                                             Odoi_suul          +
+
+                                                                            U+1866
+
+— Nasals（鼻音）     N-1                 Isolate_0  ᡯ        n_titem            U+186F
+78 U+1828 N                                                                 U+1865
+79 U+1828 N      N-2                 Isolate_1  ᡥ        titem
+
+         + FVS1  N-3                 Initial_0  ᡯ        n_titem            U+186F
+80 U+1828 N                                                                 U+1865
+81 U+1828 N      N-4                 Initial_1  ᡥ        titem
+
++ FVS1
+
+82 U+1828 N      N-5                 Medial_0   ᡱ        n_achvg            U+1871
+                                                                            U+186A
+83 U+1828 N      N-6                 Medial_1   ᡪ        achvg
+84 U+1828 N     N-7      Final_0       ᡰ   Epenthetic letter/      U+1870
+85 U+1828 N                            ᡧ   垫字（ᠳᠡᠪᠢᠰᠭᠡᠷ ᠦᠰᠦᠭ）       U+1867
+                N-8      Final_1           n_orhich
+        + FVS2                       ᡪ+ᢊ   orhich
+
+86 U+1829 NG NG-1 Isolate            NIL   Epenthetic letter/      U+186A
+                                     ᡪ+ᢊ   垫字（ᠳᠡᠪᠢᠰᠭᠡᠷ ᠦᠰᠦᠭ）       +
+87 U+1829 NG NG-2 Initial_0                achvg                   U+188A
+88 U+1829 NG NG-3 Medial_0           ᡬ+ᡨ   + hinhir                NIL
+                                                                   U+186A
+89 U+1829 NG NG-4 Final_0           ᡪ+ᡬ+ᡨ  NIL                     +
+                                           achvg                   U+188A
+90 U+1829 NG NG-5 Final_1              ᡳ   + hinhir                U+186C
+                                       ᡳ                           +
+                                       ᡴ   silbi +                 U+1868
+                                       ᡳ   vrvgsilga_or_chachilga  U+186A
+                                       ᡴ                           +
+                                       ᡲ   achvg                   U+186C
+                                       ᡶ   +                       +
+                                       ᡶ   silbi                   U+1868
+                                       ᡷ   +
+                                       ᡶ   vrvgsilga_or_chachilga
+                                       ᡷ
+— Core Consonants（基础辅音）                ᡵ
+                                       ᡸ
+91 U+182A B     B-1      Isolate       ᡸ   b_banbvr_baga           U+1873
+                         Initial_0     ᢊ   b_banbvr_baga           U+1873
+92 U+182A B     B-2      Initial_1     ᢋ   b_banbvr_ih             U+1874
+                                      ᡪ+ᡪ  (followed by ᡭ gedes)
+93 U+182A B     B-3      Medial_0          b_banbvr_baga           U+1873
+                         Medial_1      ᢊ   b_banbvr_ih             U+1874
+94 U+182A B     B-4                    ᢋ   (followed by ᡭ gedes)
+                         Final_0           b_banbvr_egsilge        U+1872
+95 U+182A B     B-5      Isolate           p_chihi_baga            U+1876
+                         Initial_0         p_chihi_baga            U+1876
+96 U+182A B     B-6      Initial_1         p_chihi_ih              U+1877
+                                           (followed by ᡭ gedes)
+97 U+182B P     P-1      Medial_0          p_chihi_baga            U+1876
+                         Medial_1          p_chihi_ih              U+1877
+98 U+182B P     P-2                        (followed by ᡭ gedes)
+                         Final_0           p_chihi_egsilge         U+1875
+99 U+182B P     P-3      Isolate           h_hanhar                U+1878
+                         Initial_0         h_hanhar                U+1878
+100 U+182B P    P-4      Initial_1         Hinhir                  U+188A
+                         Initial_2         hunhur                  U+188B
+101 U+182B P    P-5                        (followed by ᡭ gedes)
+                         Medial_0          achvg + achvg           U+186A
+102 U+182B  P   P-6                                                +
+103 U+182C                                 hinhir                  U+186A
+104 U+182C  H   H-1                        hunhur                  U+188A
+105 U+182C                                                         U+188B
+106 U+182C  H   H-2
+
+            H-HE H-3
+
+            H-HU H-4
+
+107 U+182C HA H-5
+
+108 U+182C  H-HE H-6     Medial_1
+109 U+182C  H-HU H-7     Medial_2
+                                       (followed by ᡭ gedes)
+
+110 U+182C H    H-8    Final_0    ᢇ    agsilga                U+1887
+111 U+182D G    GE-1   Isolate
+                                  ᢈ    g_hanhar               U+1888
+
+112 U+182D G    GE-2 Origin_1     ᡪ+ᡪ  achvg + achvg          U+186A
+
+                                                              +
+
+                                       (ancient usage)        U+186A
+
+113 U+182D  G   GE-3   Initial_0  ᢈ    g_hanhar               U+1888
+114 U+182D             Initial_1                              U+188A
+115 U+182D  G-GE GE-4  Initial_2  ᢊ    hinhir                 U+188B
+
+            G-GU GE-5             ᢋ    hunhur
+
+                                       (followed by ᡭ gedes)
+
+116 U+182D G    GE-6 Medial_0     ᡱ+ᡱ  n_achvg + n_achvg U+1871
+
+                                                              +
+
+117 U+182D G-GE GE-7 Medial_1     ᢊ    hinhir                 U+1871
+                                                              U+188A
+
+118 U+182D G-GU GE-8 Medial_2     ᢋ    hunhur                 U+188B
+
+                                       (followed by ᡭ gedes)
+
+119 U+182D G    GE-9 Final_0      ᢇ    agsilga                U+1887
+
+120 U+182D G    GE-10 Final_1     ᢉ    dvsaltai_agsilga       U+1889
+
+121 U+182D G    GE-11 Final_2     ᡬ+ᡨ  silbi +                U+186C
+
+                                       vrvgsilga_or_chachilga +
+
+122 U+182E M    M-1 Isolate       ᢌ    m_titem                U+1868
+123 U+182E M    M-2 Initial_0                                 U+188C
+                                  ᢌ    m_titem                U+188C
+
+124 U+182E M    M-3 Medial_0      ᢎ    m_achvg                U+188E
+
+125 U+182E M    M-4 Final_0       ᢍ    m_hurbelge             U+188D
+
+126 U+182F L    L-1    Isolate    ᢏ    l_titem                U+188F
+
+127 U+182F L    L-2    Initial_0  ᢏ    l_titem                U+188F
+                                                              U+1891
+128 U+182F L    L-3    Medial_0   ᢑ    l_achvg                U+1890
+
+129 U+182F L    L-4    Final_0    ᢐ    l_hurbelge
+
+130 U+1830 S    S-1    Isolate    ᢔ    s_sechig               U+1894
+
+131 U+1830 S    S-2    Initial_0  ᢔ    s_sechig               U+1894
+
+132 U+1830 S    S-3    Medial_0   ᢔ    s_sechig               U+1894
+
+133 U+1830 S    S-4    Final_0    ᢓ    s_agshilga             U+1893
+                                                              U+1897
+134 U+1831  SH  SH-1 Isolate      ᢗ    x_sechig               U+1897
+
+135 U+1831  SH  SH-2 Initial_0    ᢗ    x_sechig
+
+136 U+1831  SH  SH-3 Medial_0     ᢗ    x_sechig               U+1897
+
+137 U+1831  SH  SH-4 Final_0      ᢖ    x_agshilga             U+1896
+
+138 U+1832 T    T-1    Isolate    ᢘ    t_senj                 U+1898
+
+139 U+1832 T    T-2    Initial_0  ᢘ    t_senj                 U+1898
+                                                              U+1899
+140 U+1832 T    T-3    Medial_0   ᢙ    d_senj
+
+                                       (swapped with D in
+
+                                       history)
+
+141 U+1832 T    T-4    Final_0    ᢘ+ᡦ  t_senj + Odoi_suul     U+1898
+
+142 U+1833 D                                                  +
+143 U+1833 D
+144 U+1833 D    D-1    Isolate    ᢙ    d_senj                 U+1866
+                                                              U+1899
+
+                D-2    Initial_0  ᢙ    d_senj                 U+1899
+
+                D-3    Medial_0   ᢘ    t_senj                 U+1898
+                                            (swapped with T in
+
+                                            history)
+
+145 U+1833 D           D-4  Medial_1   ᡭ+ᡪ  gedes + achvg                                   U+186D
+
+                                                                                            +
+
+                                            Epenthetic letter/                              U+186A
+
+                                            垫字（ᠳᠡᠪᠢᠰᠭᠡᠷ ᠦᠰᠦᠭ）
+
+146 U+1833 D           D-5  Final_0    ᢙ+ᡦ  d_senj + Odoi_suul U+1899
+
+                                                                                            +
+
+147 U+1833 D           D-6  Final_1    ᡭ+ᡧ  gedes + orhich                                  U+1866
+                                                                                            U+186D
+
+                                                                                            +
+
+                                            Epenthetic letter/                              U+1867
+
+                                            垫字（ᠳᠡᠪᠢᠰᠭᠡᠷ ᠦᠰᠦᠭ）
+
+148 U+1834 CH CH-1 Isolate             ᢚ    q_acha                                          U+189A
+
+149 U+1834 CH CH-2 Initial_0           ᢚ    q_acha                                          U+189A
+
+150 U+1834 CH CH-3 Medial_0            ᢚ    q_acha                                          U+189A
+
+151 U+1834 CH CH-4 Final_0             ᢚ+ᡦ  q_acha + Odoi_suul U+189A
+
+                                                                                            +
+
+152 U+1835 J           J-1  Isolate    ᢛ    j_bosoo_silbi                                   U+1866
+                                                                                            U+189B
+
+153                    J-2  Initial_0  ᢛ    j_bosoo_silbi                                   U+189B
+154 U+1835 J
+
+155
+
+156 U+1835 J           J-3  Medial_0   ᢛ    j_bosoo_silbi                                   U+189B
+
+157                    J-4  Final_0    ᢛ+ᡦ  j_bosoo_silbi +                                 U+189B
+158 U+1835 J
+
+159                                         Odoi_suul                                       +
+
+160 U+1836 Y           Y-1  Isolate    ᢜ    y_erteger_silbi                                 U+1866
+                                                                                            U+189C
+
+161
+
+162 U+1836 Y           Y-2  Initial_0  ᢜ    y_erteger_silbi                                 U+189C
+                                                                                            U+189C
+163 U+1836 Y           Y-3  Medial_0   ᢜ    y_erteger_silbi                                 U+186B
+                                                                                            U+189E
+164 U+1836 Y           Y-4  Final_0    ᡫ    hvms                                            U+189E
+165 U+1837 R                                                                                U+189E
+166 U+1837 R           R-1  Isolate    ᢞ    r_erbgeljin_silbi                               U+189D
+
+                       R-2  Initial_0  ᢞ    r_erbgeljin_silbi
+
+167 U+1837 R           R-3  Medial_0   ᢞ    r_erbgeljin_silbi
+
+168 U+1837 R           R-4  Final_0    ᢝ    r_Odoi_suul
+
+— Loan / Extended（借词/扩展）
+
+.
+
+ Unification of K Letters - The current Unicode standard encodes two separate characters at
+
+U+183A and U+183B, representing two forms of the letter K, commonly interpreted as regional
+
+variants (e.g., Mongolia and Inner Mongolia). This separation is not based on orthographic
+
+necessity, as both characters represent the same underlying letter and share the same structural role
+
+in Traditional Mongolian script. Accordingly, this model unifies the two K characters into a single
+
+letter group, with positional and stylistic differences handled at the variant level rather than through
+
+separate code points.
+
+169 U+1839 F           F-1  Isolate    ᢡ    f_chihi_baga                                    U+18A1
+
+170 U+1839 F           F-2  Initial_0  ᢡ    f_chihi_baga                                    U+18A1
+
+171 U+1839 F           F-3  Initial_1  ᢢ    f_chihi_ih                                      U+18A2
+
+                                            (followed by ᡭ gedes)
+172 U+1839 F   F-4      Medial_0   ᢡ       f_chihi_baga           U+18A1
+                                                                  U+18A2
+173 U+1839 F   F-5      Medial_1   ᢢ       f_chihi_ih
+                                                                  U+18A0
+                                           (followed by ᡭ gedes)  U+18A4
+
+174 U+1839 F   F-6      Final_0    ᢠ       f_chihi_egsilge        U+18A4
+
+175/ U+183A/ K/KH K-1   Isolate    ᢤ       k_baga                 U+18A5
+
+176 U+183B    K/KH K-2  Initial_0  ᢤ       k_baga                 U+18A4
+177/ U+183A/
+                                                                  U+18A5
+178 U+183B
+                                                                  U+18A3
+179/ U+183A/ K/KH K-3   Initial_1  ᢥ       k_ih
+                                                                  U+18A6
+180 U+183B                                 (followed by ᡭ gedes)  U+18A6
+                                                                  U+18A6
+181/ U+183A/ K/KH K-4   Medial_0   ᢤ       k_baga                 U+18A6
+                                                                  +
+182 U+183B                                                        U+1866
+                                                                  U+18A7
+183/ U+183A/ K/KH K-5   Medial_1   ᢥ       k_ih                   U+18A7
+                                                                  U+18A7
+184 U+183B                                 (followed by ᡭ gedes)  U+18A7
+                                                                  +
+185/ U+183A/ K/KH K-6   Final_0    ᢣ       k_egsilge              U+1866
+
+186 U+183B                                                        U+1865
+                                                                  +
+187 U+183C TS  TS-1 Isolate        ᢦ       c_acha                 U+18A8
+                                                                  U+18AA
+188 U+183C TS  TS-2 Initial_0      ᢦ       c_acha                 U+188F
+                                                                  +
+189 U+183C TS  TS-3 Medial_0       ᢦ       c_acha                 U+18A8
+
+190 U+183C TS  TS-4 Final_0        ᢦ+ᡦ     c_acha + odoi_suul     U+18A8
+                                                                  U+186D
+191 U+183D Z   Z-1      Isolate    ᢧ       z_acha                 +
+192 U+183D Z                                                      U+186D
+193 U+183D Z   Z-2      Initial_0  ᢧ       z_acha
+194 U+183D Z
+               Z-3      Medial_0   ᢧ       z_acha
+
+               Z-4      Final_0    ᢧ+ᡦ     z_acha + odoi_suul
+
+— Galig（Extensions for Sanskrit and Tibetan 梵文/藏文转写扩展）
+
+195 U+183E HAA HAA-1 Isolate       ᡥ+ᡁ     titem + zhi (galig)
+
+196 U+183F    ZRA ZRA-1 Isolate    ᢪ       galig_tvvrai
+197 U+1840    LHA LHA-1 Isolate
+                                   ᡀ       l_titem + zhi (galig)
+
+— Galig（Extensions for Chinese 汉文/中文转写扩展）
+
+198 U+1841 ZHI ZHI-1 Isolate       ᡁ       zhi (galig)
+                                           gedes + gedes
+199 U+1842 CHI CHI-1 Isolate       ᡂ
+
+*Other variants within the range of approximately 200–236 are repetitions identified through statistical analysis of
+the legacy Munk_Gal font dataset.
+
+** This count excludes variants specific to the Todo, Manchu, and Sibo scripts. Support for these scripts can be
+added modularly without impacting the core architecture.
+
+*** The Z52 component set operates as a collection of atomic, modular elements building blocks derived from the
+historical structure and pedagogical tradition of Mongolian writing. These components may be freely combined
+without embedding grammatical logic at the character/glyph level. Language-specific grammar rules, contextual
+behavior, and specialized usage are instead managed at the Input Method Editor (IME) layer, where appropriate
+components and variants are selected dynamically.
+
+Sample Z52 Statistical/Predictive IME (PyTorch): https://github.com/zmongol/ZcodeMachineLearning
+Simple Z52 IME Logic: https://github.com/zmongol/ZcodeMachineLearning/blob/main/lib/Utils/ZcodeLogic.dart
+Sample Z52 Fuzzy IME Logic: https://github.com/east-mod/ime
+Sample Z52 Fonts: https://github.com/zmongol/ZcodeMachineLearning/tree/main/assets/fonts
+Sample Z52 Flutter App: https://apps.apple.com/sg/app/zmongol1-0/id1551606659
+Sample Z52 Code converter: https://mcc.zvvnmod.com/#/translate
+Sample Z52 Apps landing page: https://install.zcodetech.com/
+Sample Z52 website: https://zvvnmod.com/#/home
+
+Appendix 3: Sample Z52 Fonts illustration
+
+                                                                                            ᡬᡪᢑᡪᡱᡱᡭᢓ ᡳᡬᢙᡧ ᢊᡬᢙᡪᡪᡨ ᡬᡬᡪᡧ ᢊᡬᡰᡨ ᠂ ᡴᡭᡬᢙᡭᢋᡭ ᡥᢔᡪᢋᡭ ᡫ ᢘᡪᢊᢞᡫ ᢌᡪᢙᡪᡰᡨ ᠃
+
+                                                                                      ᡥᡭᡪᢙᡪᡪᡪᡳ ᡯᡭᡬᡬᢝ ᡫ ᡥᡭᢎᡪᢞᢙᡭᡧ ᡳᡪᡬᡬᢛᡳ ᡴᡭᡬᢙᡭᢊᡪᡳᡪᡨ ᠂
+
+                                                                                Z ᢥᡭᢙᡦ ᡳᡪᢇ ᡥᢚᡧ
+
+                                                                   ᢥᡭᢙᡦ ᠂ ᢘᡬᡬᡨ ᠂ ᡥᡭᡬᢔᡭᡬᡨ ᢔᡬᡳᡪᢋᡭ ᡳᡪᡱᡱᡪᢛᡫ ᠂ ᢚᡪᢊᡬᢍ ᡥᡭᢜᡭᡧ ᠂ ᢋᡭᡬᢞᡳᡪᢋᡭᢑᢋᡭ ᢘᡭᡱᡭᢇ ᡫ
+
+                                                       ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                                                   ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+
+                                                      ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                                                  ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+
+                                         ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                                     ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                                 ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡪᡨ
+
+                                 ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                            ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+
+                     ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+                  ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+
+                ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+            ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+
+       ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+   ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪᡪᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡬᡨ
+ᡥᡭᢞᡭᢔᡭᢍᡨ ᢔᡪᡬᡬᡪᡪ ᡧ ᢌᡭᡪᢊᡱᡱᡭᢐ ᡳᡬᢚᡬᡪᡨ
+Appendix 4: Mechanical Mongolian typewriter (mid-20th century)
+The keyboard design demonstrates a finite, element-based inventory used to deterministically produce written
+Mongolian forms during input, without reliance on font-level contextual interpretation. （上海打字机厂制造）
+
+                                                              https://www.douyin.com/note/7434925046293941554
+Appendix 5: FangZheng 6.0 was widely used in printed Mongolian-script books.
+ISO/IEC JTC1/SC2/WG2 / Unicode UTC 提案
+
+标题： 传统蒙古文（Z52）并行的、基于元素的编码模型提案
+作者： Chuck Namujila / Zcode 团队（Chuck.Namujila@gmail.com ）
+
+      Zcode 团队成员：Qidehua, Erhim, Zorigt、Narisu、Agula、ZrenNaima Harhatan、Alus, Baatar
+日期： 2026-01-02
+提案类型： 技术性 / 编码模型扩展
+目标标准： ISO/IEC 10646 / Unicode 标准
+
+1. 提案摘要
+
+本提案请求为传统蒙古文分配一套并行的、基于元素（element-based）的 Unicode 编码模型。该模型
+旨在与现有蒙古文区块（U+1800 范围）共存，而非替代。其目标是解决长期存在的系统性架构限制，
+包括对字体层的依赖、非确定性渲染、以及数据歧义等问题——这些问题在过去二十多年中持续削弱
+该文字体系在数字环境中的可用性。
+
+2. 文字体系识别
+
+     文字名称： 传统蒙古文（Traditional Mongolian）
+     ISO 15924 代码： Mong
+     书写方向： 竖写，自上而下；列从左到右排列
+     现有 Unicode 范围： U+1820 – U+1842（抽象音位模型），U+180B – U+180F
+     拟议 Unicode 范围： 新增一个包含 52 个码位的新区块，建议分配在补充多文种平面（SMP /
+
+         Plane 1）
+
+3. 背景
+
+传统蒙古文源自粟特文，是一种复杂的连写体系，字母具有独立、词首、词中、词尾等不同形态。
+Unicode 在约 2000 年进行编码时，由于学术界存在分歧，最终形成妥协：Unicode 仅编码“抽象基本字
+母（abstract base letters）”，并将具体书写形态的生成交由字体层的排版整形逻辑（OpenType）处理。
+然而，这些书写变体并非可选的“风格”，而是识字与正字法所必需的基本要求。
+
+在实践中，字体层整形逻辑往往依赖用户、字体开发者与学术群体对“抽象字母如何映射为书写形态”的
+显性或隐性共识。但这种共识难以在不同地区、不同平台与代际之间保持一致与长期稳定。因此，渲染
+行为长期呈现碎片化与不一致。
+4. 问题陈述
+
+现行“抽象音位（Abstract Phonetic）”架构存在六类系统性失败：
+
+    1. 字体层语义负担（Font-Level Semantics）： 字体被迫承担语言与语法解释，实质上使字体“成为
+         标准”，而非仅作为样式载体。
+
+    2. 非确定性渲染（Non-Deterministic Rendering）： 相同的 Unicode 序列在不同字体、操作系统与
+         浏览器上渲染结果不同。
+
+    3. 数据歧义（Data Ambiguity）： 脱离特定字体上下文，存储文本无法唯一对应书写意义。
+    4. 平台依赖（Platform Dependency）： 高保真渲染依赖高级 OpenType 支持，但移动端与嵌入式
+
+         设备上的实现长期不一致。
+    5. 计算层不适用（检索/NLP）（Computational Unsuitability (Search/NLP)）： 编码歧义降低语料
+
+         质量，使该文字体系难以适配现代搜索索引、机器翻译与现代 NLP 流水线。
+    6. 依赖用户共识（Dependency on User Agreement）： 字体层整形的正确性依赖用户与字体开发
+
+         者对语法解释与书写形态选择的预先共识；在缺乏共识时，字体会内置不同假设，导致互不兼容
+         的渲染结果并持续碎片化。
+
+5. 拟议方案：基于元素的模型
+
+我们提出一套次级（secondary）编码模型，以显式表示蒙古文的书写形态。与编码抽象音位概念不同，
+该模型采用确定性的、基于元素的架构，以更贴合实际书写与阅读方式。
+
+从现行模型过渡到 Z52 模型分为三个清晰的架构步骤：
+
+Step 1 — 基于形态的编码（Form-Based Encoding）
+
+不再编码 35 个抽象音位字母，而是将编码层面直接建立在传统蒙古文正字法现实之上，以词首/词中/
+词尾形态为操作层级。
+
+Step 2 — 元素分解（Elemental Decomposition）
+
+不将全部 236 个词首-词中-词尾变体作为独立码位编码，而是编码 52 个基础结构元素。通过这些元素
+的确定性组合，可以构造全部 236 个规范化书写变体。
+
+Step 3 — 以输入法为中心的组合（IME-Centered Composition）
+
+不再依赖复杂的字体整形逻辑在渲染时解析书写形态，而是采用输入法中心化方案：由 IME 在输入阶
+段预选择并组装 52 元素来生成所需变体，从而保持 Unicode 编码稳定，并显著降低字体实现复杂度与
+负担。
+
+在 Z52 架构下，正确性不再依赖字体或用户事后达成共识。书写形态在输入阶段以标准化元素显式构
+建，使得相同 Unicode 序列必然对应相同书写结果，互操作性由架构保证而非依赖共识。该转变通过技
+术保证减少了对非正式共识的依赖。
+该元素化设计使 Unicode 保持简单、确定与稳定，同时将语言与语法层面的“智能”迁移到输入层，在此
+处可更明确、透明地管理。
+
+6. 架构原则
+
+ 正字法现实（Orthographic Reality）： Z52 模型直接编码书写形态，确保存储数据与实际呈现
+    一致。
+
+ 关注点分离（Separation of Concerns）：
+         o Unicode： 提供稳定、确定性表示；
+         o 字体： 仅负责视觉呈现（风格/质量），不承担语言逻辑；
+         o 输入法（IME）： 承担“智能”部分——管理语法规则、地域规范与学术分歧。
+
+ 数据稳定性（Data Stability）： 等价书写形态映射到相同 Unicode 序列，保证规范化与跨平台
+    一致性。
+
+ 无需共识的互操作性（Agreement-Free Interoperability）： Z52 消除对用户或字体层共识的依
+    赖。正字法决策在输入阶段确定性解决，系统无需共享假设或协商惯例即可互操作。
+
+Z52 设计将结构复杂度迁移至输入阶段的一次性预处理，遵循“基于形态、元素组合、输入法中心”的架
+构。通过在输入阶段以 Z52 的“乐高式元素”组装字形，系统最大限度减少字体设计、Unicode 编码与渲
+染链路的下游复杂度，从而降低传统蒙古文开发、维护与使用的整体成本与技术负担，并支持更广泛的
+参与与采用，尤其适用于移动优先与新兴用户群体。
+
+                层级/角色  传统蒙古文现行设计      Z52 设计
+         输入法编辑器（IME）             中-高      高
+         字体                        高      低
+         Unicode                   高      低
+         输入用户（书写者）                 高      低
+         输出用户（阅读者）                 高      低
+         开发                        高      低
+         维护                        高      低
+         用户共识依赖                    高      无
+
+7. 使命陈述：技术性保护
+
+数字环境的脆弱性会导致社会层面的淘汰。如果一种文字无法在智能手机上顺畅运行——输入困难、检
+索困难——它就有被年轻一代放弃的风险，而这一趋势已经在发生。Zcode（Z52）是一项保护性工作，
+旨在确保蒙古文字体系在移动计算与现代语言技术时代仍保持可用与活力。通过将高摩擦的学术分歧迁
+移至 IME 层，我们为 Unicode 恢复架构清晰度，并为终端用户恢复可用性。
+
+8. 技术概述（Z52）
+
+本节为第 5 节所述“三步元素化架构”提供技术基础，说明 52 个原子组件如何完整且确定性地产生所有
+蒙古文书写形态。
+Z52 模型通过对蒙古文字母结构的历史与结构分析，识别出 52 个原子组件。
+
+     现有问题范围： 现行 Unicode 模型编码 35 个抽象音位字母（U+1820–U+1842），并使用五个控
+         制字符——FVS1–4 与 MVS（U+180B–U+180F）——将非正字法控制机制引入书写系统。
+
+     导致的扩张： 每个抽象字母最多需要四种位置形态（独立、词首、词中、词尾），规范化后形
+         成约 236 种书写变体。
+
+     Z52 的解决： 这 236 个变体可以由 52 个封闭的原子元素集合确定性构造，从而消除抽象音位的
+         间接层与字体层语义解释的需求。
+
+确定性组合与排序： Z52 序列遵循单一的规范化组件排序。对每一种传统 Unicode 的书写变体，映射
+表定义唯一的首选 Z52 序列，避免同一书写形态存在多种编码路径。由此可确保纯文本系统中的比较、
+检索与规范化行为可预测且一致。
+
+9. 与现行标准的关系
+
+该模型为非破坏性扩展。现有蒙古文区块（U+1800）仍对遗留数据保持有效。Z52 模型面向需要数据
+完整性与 AI/NLP 兼容性的现代应用。
+
+10. 渲染与实现
+
+渲染将变得更直接。这消除了对复杂 OpenType GSUB/GPOS 特性的依赖，使蒙古文文本即使在基础编
+辑器或旧式浏览器等简单环境中，也能正确显示。
+
+Z52 设计避免依赖以下字体层高级 OpenType 机制：
+
+     链式上下文替换（calt、ccmp、rlig）
+     字距与上下文定位（kern、GPOS）
+     单字形替换（GSUB 单替换）
+     多字形替换（GSUB 多替换）
+     连字替换（liga、rlig）
+
+11. 向后兼容与迁移
+
+迁移是可选的，并由 IME 采用情况驱动。用户可以在保留遗留文本原格式的同时，使用兼容 Z52 的输
+入法生成新数据。
+12. 对 Unicode 与 ISO/IEC 10646 的收益
+
+     恢复架构正确性： 使蒙古文与其他确定性文字体系对齐。
+     消除冲突： 减轻字体开发者承担语言解释的负担。
+     支持全球检索： 确保跨平台检索准确性达到 100%。
+     面向未来： 提供 AI 与 NLP 所需的清洁、结构化数据。
+     消除共识依赖： 正确渲染不再依赖用户、字体厂商或平台之间达成或维持共识，从而显著降低
+
+         长期碎片化与实现风险。
+
+13. 结论
+
+Z52 提案提供了一条技术上保守、向后兼容且架构稳定的路径。通过将语言逻辑从编码层解耦并置于
+IME 层，传统蒙古文将不再成为 Unicode 生态系统中不成比例的实现负担，而能成为全球数字版图中充
+满活力且可用的文字体系之一。
+
+14. 设计理念与历史先例
+
+本提案旨在将蒙古文编码缩减到最稳定、不可再分的字形结构元素。这一做法与机械蒙古文打字机的长
+期实践相一致：在数字计算普及之前，该类打字机曾被成功使用数十年。
+
+在该模型中，Unicode 仅负责编码基础脚本文字元素，而上下文组合、视觉选择与正字法复杂性由输入
+法层处理。现代输入法（包括基于规则与机器辅助的系统）非常适合高效管理这些复杂性，而无需增加
+字体或核心编码标准的负担。
+
+通过清晰区分编码与输入行为，本方案旨在提升跨平台稳定性、互操作性与长期可维护性。
+
+最终说明：
+我们的提案旨在将 Zcode 作为传统蒙古文编码改进的核心架构框架。该方法采用 基于元素的组合式
+模型，因此 并不必须严格限定为 52 个元素。尽管 Z52 模型在结构上具有更强的系统性与科学性，
+并实现了高度简化，但我们也注意到，现实书写传统中长期沿用的一些实践规范——例如 方正 6.0
+所反映的 83 个常用字符/元素列表——同样具有深厚的文化根基与正字法传统。
+
+因此，我们建议通过 Unicode 的技术讨论流程，在论坛与相关技术会议中充分沟通，最终形成一个
+兼具结构严谨性与实际使用习惯的标准化元素集合（可能介于 52 与 83 之间），以达到科学结构与
+传统用法之间的平衡。
+
+本提案的核心目标是：简化传统蒙古文的 Unicode 编码与渲染体系，降低 Unicode 标准及字体实现
+的技术负担，并消除依赖“用户协议”或字体解释才能得到正确书写结果的必要性。任何在讨论中达
+成的结论，都应当 明确记录并形成规范性文档，包括其依据、规则与理由，供未来年轻一代在实现、
+研究和判断时参考与继承。
+ISO/IEC JTC1/SC2/WG2 / Unicode UTC Санал
+
+Гарчиг:
+Уламжлалт монгол бичигт зориулсан зэрэгцээ, элементэд суурилсан кодчиллын загвар (Z52)-ын санал
+
+Зохиогч:
+Цог Намжил / Zcode баг (Chuck.Namujila@gmail.com )
+
+Огноо:
+2026-1-2
+
+Саналын төрөл:
+Техникийн / Кодчиллын загварын өргөтгөл
+
+Зорилтот стандарт:
+ISO/IEC 10646 / Unicode стандарт
+
+1. Саналын хураангуй
+
+Энэхүү санал нь Уламжлалт Монгол бичигт зориулсан параллель, элементэд суурилсан Unicode
+кодчиллын загварт тусгай блок хуваарилахыг хүсэж байна. Энэ загвар нь одоо байгаа Монгол бичгийн
+блок (U+1800 муж)-ыг орлохгүй, харин зэрэгцэн оршин ажиллахаар төлөвлөгдсөн. Зорилго нь 20 гаруй
+жилийн турш тус бичгийн дижитал хэрэглээний чадамжийг саатуулж ирсэн фонтод хэт хамаарах
+байдал, тогтворгүй (детерминист бус) дүрслэл, өгөгдлийн хоёрдмол утга зэрэг системийн
+архитектурын хүндрэлүүдийг шийдвэрлэхэд оршино.
+
+2. Бичгийн тодорхойлолт
+
+     Бичгийн нэр: Уламжлалт Монгол бичиг
+     ISO 15924 код: Mong
+     Бичлэгийн чиглэл: Босоо, дээрээс доош, багана нь зүүнээс баруун тийш
+     Одоогийн Unicode муж: U+1820 – U+1842 (Хийсвэр авиа-зүйн загвар), U+180B – U+180F
+     Санал болгож буй Unicode муж: Нэмэлт Олон Хэлний Талбар (SMP / Plane 1)-д байрлуулахыг
+
+         зорьсон 52 кодын цэгтэй шинэ блок
+
+3. Суурь мэдээлэл
+
+Уламжлалт Монгол бичиг нь Согд бичгээс үүсэлтэй, наалданги, курсив шинжтэй бөгөөд үсэг бүр
+дангаар, эхэнд, дунд, эцэст гэсэн байрлалын онцгой хэлбэрүүдтэй. 2000 оны орчим Unicode-д кодлох
+үед эрдэм шинжилгээний байр суурийн зөрүүгээс болж буулт хийж, Unicode нь зөвхөн “хийсвэр суурь
+үсэг”-ийг кодлон, бодит бичгийн хэлбэрүүдийг сонгон гаргах ажлыг фонтын shaping логик
+(OpenType)-д даатгасан. Гэвч эдгээр бичгийн хувилбарууд нь сонголттой “стиль” биш, харин бичиг
+үсгийн үндсэн зөв бичих шаардлага юм.
+
+Практикт, фонтын shaping логик нь хийсвэр үсгийг бодит бичгийн хэлбэрт “яаж” хувиргах талаар
+хэрэглэгчид, фонт хөгжүүлэгчид, эрдэмтдийн хамт олон хоорондын ил буюу далд зөвшилцөл дээр
+тулгуурлаж ирсэн. Харин ийм зөвшилцөл нь ялангуяа бүс нутаг, платформ, үе үеийн хэрэглэгчдийн
+хүрээнд тогтвортой хүрч тогтоон барихад бэрх байсаар ирсэн. Үүний улмаас дүрслэл нь өнөөг хүртэл
+бутархай, зөрүүтэй хэвээр байна.
+4. Асуудлын тодорхойлолт
+
+Одоогийн “Хийсвэр авиа-зүйн” архитектур нь дараах таван системийн алдааг үүсгэдэг:
+
+    1. Фонт дээрх хэлзүйн/утгын ачаалал: Фонт нь хэл шинжлэлийн ба дүрмийн тайлбар хийж, бараг
+         “стандарт” шиг үүрэг гүйцэтгэхэд хүрдэг (стиль дамжуулагч байх ёстой атал).
+
+    2. Тогтворгүй дүрслэл: Ижил Unicode дараалал нь өөр өөр фонт, үйлдлийн систем, хөтөч дээр
+         өөрөөр харагддаг.
+
+    3. Өгөгдлийн хоёрдмол утга: Текст хадгалагдсан хэлбэрээрээ тухайн фонтыг мэдэхгүйгээр бодит
+         бичгийн утгыг ганцаараа тодорхой илэрхийлж чаддаггүй.
+
+    4. Платформоос хамааралт: Өндөр чанартай дүрслэл хийхэд OpenType-ийн ахисан түвшний
+         дэмжлэг шаардлагатай бөгөөд энэ нь мобайл болон суурилагдсан төхөөрөмжүүд дээр жигд
+         хэрэгжээгүй.
+
+    5. AI/NLP-д тохиромжгүй: Хоёрдмол кодчилол нь корпусын чанарыг муутгаж, хайлт, машин
+         орчуулга, Том Хэлний Загварууд (LLM) зэрэг орчин үеийн хэрэглээнд нийцгүй болгодог.
+
+    6. Хэрэглэгчийн зөвшилцөлөөс хамаарах байдал: Фонтын shaping зөв ажиллах эсэх нь
+         хэрэглэгчид ба фонт хөгжүүлэгчдийн хоорондох дүрмийн тайлбар, бичгийн хэлбэр сонголтын
+         урьдчилсан тохиролцоо-нд тулгуурладаг. Нэгдсэн зөвшилцөл байхгүй үед фонтууд өөр өөр
+         таамаглал кодолж, дүрслэлүүд хоорондоо нийцэхгүй болж, бутрал үргэлжилдэг.
+
+5. Санал болгож буй шийдэл: Элементэд суурилсан загвар
+
+Бид бичигдсэн Монгол хэлбэрийг ил тод төлөөлөх хоёрдогч кодчиллын загвар санал болгож байна.
+Хийсвэр авиа-зүйн ойлголтыг кодлохын оронд, энэ загвар нь бичиг хэрхэн үнэндээ бичигдэж,
+уншигддаг тэр бодит байдлыг тусгах детерминист, элементэд суурилсан архитектурыг ашиглана.
+
+Одоогийн загвараас Z52 загварт шилжих нь дараах 3 тодорхой архитектурын алхам-аар хэрэгжинэ:
+
+Алхам 1 — Хэлбэрт суурилсан кодчилол
+35 хийсвэр авиа-зүйн үсгийг кодлохын оронд, кодчилол нь бичгийн бодит дүр төрхийг шууд
+төлөөлөхийн тулд эхний, дунд, төгсгөлийн бичгийн хэлбэрийн түвшинд ажиллана.
+
+Алхам 2 — Элементчилэн задлах
+236 орчим эх–дунд–эцсийн хувилбарыг тус бүрээр нь бие даасан кодын цэг болгохын оронд, загвар нь
+52 суурь бүтцийн элемент-ийг кодлоно. Эдгээр элементүүдийг детерминист байдлаар нийлүүлж,
+нормчлогдсон 236 хувилбарыг бүтээнэ.
+
+Алхам 3 — IME төвтэй эвлүүлэлт
+Дүрслэх мөчид фонтоор маш нарийн shaping логик ажиллуулахын оронд, IME (оролтын арга) нь 52
+элементээс шаардлагатай хувилбарыг оролтын үед урьдчилан сонгож, угсран бүрдүүлнэ. Ингэснээр
+Unicode кодчилол тогтвортой хэвээр үлдэж, харин фонт хэрэгжүүлэлтийн нарийн төвөг ба ачаалал эрс
+буурна.
+
+Z52 архитектурын хүрээнд зөв ажиллах байдал нь фонтоор эсвэл хэрэглэгчдийн “дараа нь” тохиролцох
+асуудал байхаа болино. Бичгийн хэлбэрүүд нь стандартчилсан элементүүдээр оролтын цэг дээр
+тодорхой угсрагдаж, ижил Unicode дараалал нь үргэлж ижил бичгийн үр дүнг илэрхийлнэ. Тиймээс
+нийцтэй байдал нь зөвшилцлөөр бус, загварын өөрийн баталгаа-гаар хангагдана. Энэ өөрчлөлт нь “зөв
+байх” асуудлыг нийгмийн хэлэлцээрээс техникийн баталгаа болгон хувиргана.
+
+Энэхүү элементэд суурилсан загвар нь Unicode-ийг энгийн, детерминист, тогтвортой байлгаж, харин
+хэлзүй-дүрмийн “ухаан”-ыг ил тод удирдаж болох оролтын давхарга (IME) руу шилжүүлнэ.
+6. Архитектурын зарчмууд
+
+ Бичгийн бодит байдал: Unicode нь бичиг хэрхэн харагддагаар нь шууд кодлох ёстой бөгөөд
+    ингэснээр хадгалагдсан өгөгдөл нь бичгийн бодит дүрслэлтэйгээ таарна.
+
+ Үүргийн салгалт:
+         o Unicode: Тогтвортой, детерминист төлөөлөл өгнө.
+         o Фонт: Хэлзүйн логик хийхгүй, зөвхөн харагдах чанар/стилийн танилцуулга хийнэ.
+         o IME: Дүрэм, бүс нутгийн ялгаа, эрдэм шинжилгээний маргааныг оролтын түвшинд
+             зохицуулж, “ухаан”-ыг өөртөө төвлөрүүлнэ.
+
+ Өгөгдлийн тогтвортой байдал: Ижил бичгийн хэлбэрүүд ижил Unicode дараалалд хөрвөх тул
+    нормчлол ба платформ хоорондын тогтвортой байдал хангагдана.
+
+ Зөвшилцөлгүй нийцтэй байдал: Z52 загвар нь зөв дүрслэлд хэрэглэгч эсвэл фонтын зөвшилцөл
+    шаардахгүй. Бичгийн шийдвэрүүд оролтын үед детерминист байдлаар шийдэгдэж, системүүд
+    харилцан нийцэхийн тулд “адил таамаглал” эсвэл “хэлэлцэж тохирох” шаардлагагүй болно.
+
+Z52 загвар нь бүтцийн төвөгшлийг оролтын үеийн нэг удаагийн урьдчилсан боловсруулалт руу
+шилжүүлж, хэлбэрт суурилсан, элементээр эвлүүлдэг, IME төвтэй архитектурыг хэрэгжүүлнэ. Оролтын
+үед Z52 “lego” мэт элементүүдээр үсгийг угсрах замаар фонтын дизайн, Unicode кодчилол, дүрслэлд
+тавигдах дарамт буурна. Ингэснээр Уламжлалт Монгол бичгийг хөгжүүлэх, арчлах, хэрэглэх нийт
+зардал ба техникийн ачаалал буурч, ялангуяа Z үеийн залуу хэрэглэгчдийн оролцоо, нэвтрэлтийг
+дэмжинэ.
+
+Оруулах арга (IME)        Одоогийн загвар     Z52 загвар
+Фонт                             Дунд             Хүнд
+Unicode                           Хүнд
+Бичигч (input user)               Хүнд          Хөнгөн
+Уншигч (output user)              Хүнд          Хөнгөн
+Хөгжүүлэлт                        Хүнд          Хөнгөн
+Арчилгаа                          Хүнд          Хөнгөн
+Хэрэглэгчийн                      Хүнд          Хөнгөн
+зөвшилцөл                                       Хөнгөн
+                                  Хүнд
+                                                  Тэг
+                                           (шаардлагагүй)
+
+7. Эрхэм зорилго: Техникийн хадгалалт
+
+Дижитал хэврэг байдал нь нийгмийн хоцрогдол руу хөтөлнө. Хэрэв нэг бичиг ухаалаг утсан дээр жигд
+ажиллахгүй, оруулах эсвэл хайх ажиллагаа төвөгтэй бол тэр бичиг залуу үеийн дунд орхигдох
+эрсдэлтэй—энэ нь аль хэдийн ажиглагдаж байна. Zcode (Z52) нь Монгол бичгийг мобайл тооцоолол,
+Хиймэл Оюун, өгөгдлийн эрин үед хамааралтай хэвээр байлгах техникийн хадгалалтын санаачилга юм.
+Эрдэм шинжилгээний зөрчилтэй, үрэлт ихтэй асуудлуудыг IME давхаргад шилжүүлснээр бид Unicode-
+ийн архитектурын тодорхой байдлыг сэргээж, эцсийн хэрэглэгчдийн ашиглахад хялбар байдлыг
+сайжруулна.
+
+8. Техникийн тойм (Z52)
+
+Энэ хэсэг нь 5-р хэсэгт тайлбарласан элементэд суурилсан 3 алхмын архитектурын техникийн
+үндэслэлийг өгч, 52 атом элемент нь бүх бичигдсэн Монгол хэлбэрүүдийг хэрхэн бүрэн, детерминист
+байдлаар үүсгэдгийг харуулна.
+Z52 загвар нь Монгол үсгийн бүтцийг түүхэн ба бүтцийн талаас шинжилж, 52 атом бүрэлдэхүүн-ийг
+тогтооно.
+
+     Одоогийн асуудалтай хүрээ: Одоогийн Unicode загвар нь 35 хийсвэр авиа-зүйн үсэг (U+1820–
+         U+1842) болон 5 удирдлагын тэмдэг—FVS1–4, MVS (U+180B–U+180F)-ийг кодолдог бөгөөд энэ
+         нь бичгийн тогтолцоонд “бичиг-зүйн бус” гадаад удирдлагын механизмыг оруулж ирдэг.
+
+     Үүсэх тэлэлт: Хийсвэр үсэг бүр дангаар/эхэнд/дунд/эцэст гэсэн 4 байрлалын хэлбэр шаардаж,
+         нормчлолын дараа ойролцоогоор 236 ялгаатай бичгийн хувилбар үүснэ.
+
+     Z52 шийдэл: Эдгээр 236 хувилбар нь 52 атом элементтэй хаалттай багцаас детерминист
+         байдлаар угсрагдах боломжтой бөгөөд хийсвэр авиа-зүйн дам тайлбар эсвэл фонтын түвшний
+         утга зүйн тайлбар шаардлагагүй болно.
+
+Тодорхой дараалал:
+Z52 кодчилол нь нэг л зөв дараалалтай, ингэснээр харьцуулалт, хайлт, нормчлол бүрэн тогтвортой болно.
+
+9. Одоогийн стандарттай харилцаа
+
+Энэхүү загвар нь тасалдуулахгүй. Одоогийн Монгол бичгийн блок (U+1800) нь хуучин өгөгдөлд
+хүчинтэй хэвээр байна. Z52 загвар нь өгөгдлийн бүрэн бүтэн байдал, AI нийцтэй байдал шаардсан орчин
+үеийн хэрэглээнд зориулагдана.
+
+10. Дүрслэл ба хэрэгжилт
+
+Дүрслэл нь илүү шулуун, энгийн болно. Энэ нь OpenType-ийн GSUB/GPOS зэрэг нарийн төвөгтэй
+боломжуудын хэрэгцээг бууруулж, Монгол бичиг нь энгийн текст засварлагч, хуучин хөтөч зэрэг
+“энгийн орчин”-д ч зөв харагдах нөхцөлийг бүрдүүлнэ.
+
+Z52 нь фонтын түвшний дараах ахисан механизмүүдээс зайлсхийсэн:
+
+     Холбоост нөхцөлт орлуулалт (calt, ccmp, rlig)
+     Кернинг ба нөхцөлт байршуулалт (kern, GPOS)
+     Нэг тэмдэгт орлуулалт (GSUB Single Substitution)
+     Олон тэмдэгт орлуулалт (GSUB Multiple Substitution)
+     Лигатурын орлуулалт (liga, rlig)
+
+11. Буцах нийцтэй байдал ба шилжилт
+
+Шилжилт нь заавал биш бөгөөд IME-ийн нэвтрэлтээр удирдагдана. Хэрэглэгчид шинэ өгөгдөл
+үүсгэхдээ Z52-д нийцсэн IME ашиглах боломжтой бөгөөд хуучин текстээ өмнөх хэвээр нь хадгалж
+үлдэнэ.
+
+12. Unicode ба ISO/IEC 10646-д өгөх ашиг тус
+
+     Архитектурын зөв байдлыг сэргээх: Монгол бичгийг бусад детерминист бичгүүдтэй ижил
+         зарчимд ойртуулна.
+
+     Зөрчлийг арилгах: Хэлзүйн тайлбарын ачааллыг фонт хөгжүүлэгчдээс салгана.
+     Дэлхийн хайлтыг боломжтой болгох: Бүх платформ дээр 100% хайлтын нарийвчлалд хүргэнэ.
+     Ирээдүйд бэлтгэх: AI/NLP-д хэрэгтэй цэвэр, бүтэцтэй өгөгдлийг хангана.
+     Зөвшилцлөөс хамаарах хамаарлыг арилгах: Зөв дүрслэл нь хэрэглэгч, фонт нийлүүлэгч,
+         платформуудын хооронд байнга зөвшилцөл байгуулах шаардлагагүй болж, урт хугацааны бутрал
+         ба хэрэгжилтийн эрсдэлийг мэдэгдэхүйц бууруулна.
+
+13. Дүгнэлт
+
+Z52 санал нь техникийн хувьд болгоомжтой, буцах нийцтэй, архитектурын хувьд тогтвортой шийдэл
+юм. Хэлзүйн логикийг кодчиллын давхаргаас салган IME-д төвлөрүүлснээр Уламжлалт Монгол бичиг
+Unicode экосистемийн “толгойны өвчин” биш, харин дэлхийн дижитал орчинд идэвхтэй, ажилладаг
+бичиг болж үлдэх нөхцөл бүрдэнэ.
+
+14. Загварын философи ба түүхэн жишээ
+
+Энэхүү санал нь монгол бичгийг хамгийн тогтвортой, задрах боломжгүй бүтэц рүү буцаахыг зорьдог.
+Энэ зарчим нь олон арван жилийн турш амжилттай ашиглагдсан механик монгол бичгийн машин-ы
+туршлагатай нийцнэ.
+
+Unicode нь суурь элементүүдийг кодчилж, бичгийн нарийн логик нь оролтын шатанд шийдэгдэнэ.
+Ингэснээр тогтвортой байдал, харилцан ажиллах чадвар, урт хугацааны ашиглалт хангагдана.
+
+Эцсийн тэмдэглэл:
+Манай саналын үндсэн зорилго нь Zcode-ыг уламжлалт монгол бичгийн кодчилолын
+сайжруулалтын үндсэн архитектурын хүрээ болгон санал болгох явдал юм. Энэхүү арга нь
+элементийн суурьтай, хослуулан бүтээх (compositional) загвар дээр тулгуурладаг тул заавал 52
+элементээр хатуу хязгаарлагдах шаардлагагүй. Z52 загвар нь бүтэц зохион байгуулалтын хувьд илүү
+системтэй, шинжлэх ухаанч бөгөөд ихээхэн хэмжээгээр хялбаршуулсан шийдэл боловч бодит
+хэрэглээний орчин дахь удаан хугацаанд тогтсон бичлэгийн уламжлал, жишээлбэл FangZheng 6.0-д
+тусгагдсан 83 нийтлэг тэмдэг/элементийн жагсаалт нь мөн адил соёлын гүн үндэстэй, зөв бичих
+уламжлалт хэвшлийг илэрхийлдэг гэж бид үзэж байна.
+
+Иймээс Unicode-ийн техникийн хэлэлцүүлгийн хүрээнд, форум болон холбогдох хурлуудаар дамжуулан
+нээлттэй, хангалттай хэлэлцэж, эцэст нь 52 ба 83-ын хооронд байж болох, шинжлэх ухаанч бүтэц ба
+уламжлалт хэрэглээг тэнцвэржүүлсэн стандартчилсан элементийн багцыг тогтоохыг санал болгож
+байна.
+
+Энэхүү саналын гол зорилго нь: уламжлалт монгол бичгийн Unicode кодчилол ба дүрслэлийн
+(rendering) тогтолцоог хялбаршуулах, ингэснээр Unicode стандарт болон фонт хэрэгжүүлэлтийн
+техникийн ачааллыг бууруулах, мөн зөв бичгийн үр дүнд хүрэхийн тулд “хэрэглэгчийн тохиролцоо”
+эсвэл фонтын тайлбарлалт/хамааралд найдах шаардлагыг арилгах явдал юм. Хэлэлцүүлгийн үр дүнд
+хүрсэн аливаа шийдвэр нь үндэслэл, дүрэм журам, шалтгааныг нь хамруулан тодорхой баримтжуулж,
+ирээдүй үеийн хэрэгжүүлэлт, судалгаа, үнэлэлт дүгнэлтийн лавлагаа болох ёстой.

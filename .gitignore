@@ -1,0 +1,12 @@
+.venv/
+.tools/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+data/.z52font_b64.tmp
+
+vendor/eastmod_codeConverter_meco/target/
+vendor/eastmod_codeConverter_meco/.idea/
+vendor/eastmod_codeConverter_meco/*.iml
